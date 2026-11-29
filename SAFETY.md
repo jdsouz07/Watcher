@@ -1,6 +1,6 @@
 # AI safety opportunities (auto-generated)
 
-_27 open item(s). Rebuilt every sweep: 2026-11-28 18:13 UTC. Includes fellowships, residencies and programs, not just internships. Program pages are listed with the date their application text last changed._
+_27 open item(s). Rebuilt every sweep: 2026-11-29 00:22 UTC. Includes fellowships, residencies and programs, not just internships. Program pages are listed with the date their application text last changed._
 
 - 2026-11-28 · [role] [Haize Labs — Software Engineer Intern](https://job-boards.greenhouse.io/haizelabs/jobs/4685944008) — NYC · key:f45a488c27f2
 - 2026-11-26 · [role] [Waymo — Summer Intern - Driver Understanding and Evaluation - Large Model Evaluation](https://careers.withwaymo.com/jobs?gh_jid=8415223) — Mountain View, CA · key:7ada5b2280df
