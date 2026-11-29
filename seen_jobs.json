@@ -3090,7 +3090,7 @@
     "sig": "plexus|intern software development"
   },
   "https://plexus.wd504.myworkdayjobs.com/en-us/plexus_careers/job/raleigh-nc/intern---software-engineer--summer-2027-_r040424": {
-    "title": "Intern - Software Engineer - Summer 2027",
+    "title": "Intern - Software Engineer (Summer 2027)",
     "url": "https://plexus.wd504.myworkdayjobs.com/en-US/plexus_careers/job/Raleigh-NC/Intern---Software-Engineer--Summer-2027-_R040424",
     "sig": "plexus|intern software engineer"
   },
@@ -32358,11 +32358,9 @@
       "Arrowstreet Capital": {
         "since": "2026-10-01",
         "ats": "workday",
-        "ok": "2026-11-26",
+        "ok": "2026-11-29",
         "n": 6,
-        "nz": "2026-11-26",
-        "err": "429 Client Error: Too Many Requests for url: https://arrowstreetcapital.wd5.myworkdayjobs.com/wday/cxs/arrowstreetcapital/Campus_Careers/job",
-        "ef": "2026-11-26"
+        "nz": "2026-11-29"
       },
       "NVIDIA": {
         "since": "2026-10-01",
@@ -32513,7 +32511,7 @@
         "since": "2026-10-01",
         "ats": "autodiscover",
         "ok": "2026-11-29",
-        "n": 68042,
+        "n": 69410,
         "nz": "2026-11-29"
       },
       "USAJOBS (NASA / DOE labs / NSA / federal research)": {
@@ -32547,7 +32545,7 @@
         "since": "2026-10-01",
         "ats": "github_json",
         "ok": "2026-11-29",
-        "n": 2189,
+        "n": 2191,
         "nz": "2026-11-29"
       },
       "Tracker: NUFT Quant (auto-discovers open boards)": {
@@ -33100,7 +33098,7 @@
         "ats": "greenhouse",
         "token": "brex",
         "ok": "2026-11-29",
-        "n": 266,
+        "n": 262,
         "nz": "2026-11-29"
       },
       "Quant/Tech: Cohere": {
@@ -33766,20 +33764,16 @@
       "Quant SPA: Volant Trading": {
         "since": "2026-10-01",
         "ats": "pagewatch",
-        "ok": "2026-11-28",
+        "ok": "2026-11-29",
         "n": 1,
-        "nz": "2026-11-28",
-        "err": "403 Client Error: Forbidden for url: https://volanttrading.com/",
-        "ef": "2026-11-28"
+        "nz": "2026-11-29"
       },
       "Quant SPA: Archelon": {
         "since": "2026-10-01",
         "ats": "pagewatch",
-        "ok": "2026-11-28",
+        "ok": "2026-11-29",
         "n": 1,
-        "nz": "2026-11-28",
-        "err": "403 Client Error: Forbidden for url: https://www.archelon-group.com/",
-        "ef": "2026-11-28"
+        "nz": "2026-11-29"
       },
       "Quant SPA: Bluefin Capital Management": {
         "since": "2026-10-01",
@@ -33840,11 +33834,9 @@
       "Quant SPA: Fulcrum Asset Management": {
         "since": "2026-10-01",
         "ats": "pagewatch",
-        "ok": "2026-11-28",
+        "ok": "2026-11-29",
         "n": 1,
-        "nz": "2026-11-28",
-        "err": "403 Client Error: Forbidden for url: https://www.fulcrumasset.com/",
-        "ef": "2026-11-28"
+        "nz": "2026-11-29"
       },
       "Quant SPA: Flowdesk": {
         "since": "2026-10-01",
@@ -34479,11 +34471,9 @@
       "Quant SPA: Adaptive Financial Consulting": {
         "since": "2026-10-01",
         "ats": "pagewatch",
-        "ok": "2026-11-28",
+        "ok": "2026-11-29",
         "n": 1,
-        "nz": "2026-11-28",
-        "err": "403 Client Error: Forbidden for url: https://weareadaptive.com/careers/",
-        "ef": "2026-11-28"
+        "nz": "2026-11-29"
       },
       "Quant SPA: Beacon Platform": {
         "since": "2026-10-01",
@@ -34592,11 +34582,9 @@
       "Quant SPA: Geneva Trading (open positions)": {
         "since": "2026-10-01",
         "ats": "pagewatch",
-        "ok": "2026-11-28",
+        "ok": "2026-11-29",
         "n": 1,
-        "nz": "2026-11-28",
-        "err": "403 Client Error: Forbidden for url: https://www.genevatrading.com/careers-open-positions/",
-        "ef": "2026-11-28"
+        "nz": "2026-11-29"
       },
       "Cyber: Cloudflare": {
         "since": "2026-10-01",
@@ -34973,11 +34961,9 @@
       "Safety: PIBBSS Fellowship": {
         "since": "2026-11-19",
         "ats": "pagewatch",
-        "ok": "2026-11-28",
+        "ok": "2026-11-29",
         "n": 1,
-        "nz": "2026-11-28",
-        "err": "403 Client Error: Forbidden for url: https://princint.ai/",
-        "ef": "2026-11-28"
+        "nz": "2026-11-29"
       },
       "Safety: LASR Labs": {
         "since": "2026-11-19",
@@ -44869,9 +44855,9 @@
     "sig": "wise|data science intern"
   },
   "https://manh.wd5.myworkdayjobs.com/en-us/campus/job/us---home-office/ai-developer-co-op--boston--ma-_17046": {
-    "title": "A.I. Developer Co-Op (Boston, MA)",
+    "title": "A.I. Developer Co-Op - Boston - MA",
     "url": "https://manh.wd5.myworkdayjobs.com/en-US/campus/job/US---Home-Office/AI-Developer-Co-Op--Boston--MA-_17046",
-    "sig": "manh|a i developer coop boston ma"
+    "sig": "manhattanassociates|a i developer coop boston ma"
   },
   "https://marvell.wd1.myworkdayjobs.com/marvellcareers2/job/santa-clara-ca/ai-data-science-intern--ms---summer-2027_2603846": {
     "title": "AI Data Science Intern",
@@ -57797,7 +57783,7 @@
     "sig": "tecsys|intern developer"
   },
   "https://plexus.wd504.myworkdayjobs.com/en-us/plexus_careers/job/neenah-wi/intern---software-engineer--fall-2026-_r035782": {
-    "title": "Intern - Software Engineer - Summer 2027",
+    "title": "Intern - Software Engineer (Summer 2027)",
     "url": "https://plexus.wd504.myworkdayjobs.com/en-US/plexus_careers/job/Neenah-WI/Intern---Software-Engineer--Fall-2026-_R035782",
     "sig": "plexus|intern software engineer"
   },
@@ -58942,8 +58928,8 @@
   },
   "https://boseallaboutme.wd503.myworkdayjobs.com/en-us/bose_careers/job/us-ma---framingham/software-dsp-research-engineer-co-op_r29369": {
     "title": "Software/DSP Research Engineer Co-op",
-    "url": "https://boseallaboutme.wd503.myworkdayjobs.com/en-US/bose_careers/job/US-MA---Framingham/Software-DSP-Research-Engineer-Co-op_R29369",
-    "sig": "bose|software dsp research engineer coop"
+    "url": "https://boseallaboutme.wd503.myworkdayjobs.com/en-US/Bose_Careers/job/US-MA---Framingham/Software-DSP-Research-Engineer-Co-op_R29369",
+    "sig": "boseallaboutme|software dsp research engineer coop"
   },
   "https://job-boards.greenhouse.io/schonfeld/jobs/8350719": {
     "title": "2027 Emerging Markets and Delta One Quantitative Researcher/Strat Intern",
@@ -65183,8 +65169,8 @@
   },
   "https://boseallaboutme.wd503.myworkdayjobs.com/en-us/bose_careers/job/us-ma---framingham/digital-signal-processing-ml-software-development-co-op_r29372": {
     "title": "Digital Signal Processing ML Software Development Co-op",
-    "url": "https://boseallaboutme.wd503.myworkdayjobs.com/en-US/bose_careers/job/US-MA---Framingham/Digital-Signal-Processing-ML-Software-Development-Co-op_R29372",
-    "sig": "bose|digital signal processing ml software development coop"
+    "url": "https://boseallaboutme.wd503.myworkdayjobs.com/en-US/Bose_Careers/job/US-MA---Framingham/Digital-Signal-Processing-ML-Software-Development-Co-op_R29372",
+    "sig": "boseallaboutme|digital signal processing ml software development coop"
   },
   "https://thermofisher.wd5.myworkdayjobs.com/en-us/thermofishercareers/job/brno-czechia/intern---business-intelligence---analytics_r-01374051": {
     "title": "Intern - Business Intelligence & Analytics",
@@ -67635,9 +67621,9 @@
     "sig": "cai|gis software developer intern"
   },
   "https://go.vansh.nyc/1dk": {
-    "title": "Software Engineer Intern",
-    "url": "https://go.vansh.nyc/1dK",
-    "sig": "arrowstreetcapital|software engineer intern"
+    "title": "Data Engineering Intern",
+    "url": "https://go.vansh.nyc/1Dk",
+    "sig": "lutron|data engineering intern"
   },
   "https://go.vansh.nyc/1e9": {
     "title": "Technology Intern, Software Engineering",
@@ -69015,8 +69001,8 @@
   },
   "https://boseallaboutme.wd503.myworkdayjobs.com/en-us/bose_careers/job/us-ma---framingham/software-engineer-co-op_r29387": {
     "title": "Software Engineer Co-op",
-    "url": "https://boseallaboutme.wd503.myworkdayjobs.com/en-US/bose_careers/job/US-MA---Framingham/Software-Engineer-Co-op_R29387",
-    "sig": "bose|software engineer coop"
+    "url": "https://boseallaboutme.wd503.myworkdayjobs.com/en-US/Bose_Careers/job/US-MA---Framingham/Software-Engineer-Co-op_R29387",
+    "sig": "boseallaboutme|software engineer coop"
   },
   "https://job-boards.greenhouse.io/truveta/jobs/6249810004": {
     "title": "Winter Software Engineering Intern",
@@ -72962,5 +72948,35 @@
   "health::2026-W48": {
     "title": "health report checked",
     "url": ""
+  },
+  "https://rehlko.wd12.myworkdayjobs.com/en-us/reh/job/kohlerwi/product-engineering-intern-2027_r05241": {
+    "title": "Product Engineering Intern 2027",
+    "url": "https://rehlko.wd12.myworkdayjobs.com/en-US/Reh/job/KohlerWI/Product-Engineering-Intern-2027_R05241",
+    "sig": "rehlko|product engineering intern"
+  },
+  "https://xboxgaming.wd1.myworkdayjobs.com/en-us/blizzard_external_careers/job/irvine---blizzard---blizzard-way/blizzard-2027-summer-internships---card-design_r028379": {
+    "title": "Blizzard 2027 Summer Internships - Game Design (Card Design)",
+    "url": "https://xboxgaming.wd1.myworkdayjobs.com/en-US/Blizzard_External_Careers/job/Irvine---Blizzard---Blizzard-Way/Blizzard-2027-Summer-Internships---Card-Design_R028379",
+    "sig": "xboxgaming|blizzard intern game design card design"
+  },
+  "https://xboxgaming.wd1.myworkdayjobs.com/en-us/blizzard_external_careers/job/irvine---blizzard---blizzard-way/blizzard-2027-summer-internships---game-design--systems-design-_r028377": {
+    "title": "Blizzard 2027 Summer Internships - Game Design (Systems Design)",
+    "url": "https://xboxgaming.wd1.myworkdayjobs.com/en-US/Blizzard_External_Careers/job/Irvine---Blizzard---Blizzard-Way/Blizzard-2027-Summer-Internships---Game-Design--Systems-Design-_R028377",
+    "sig": "xboxgaming|blizzard intern game design systems design"
+  },
+  "https://xboxgaming.wd1.myworkdayjobs.com/en-us/blizzard_external_careers/job/irvine---blizzard---blizzard-way/blizzard-2027-summer-internships---data-platform-engineering_r028358": {
+    "title": "Blizzard 2027 Summer Internships - Data Platform Engineering",
+    "url": "https://xboxgaming.wd1.myworkdayjobs.com/en-US/Blizzard_External_Careers/job/Irvine---Blizzard---Blizzard-Way/Blizzard-2027-Summer-Internships---Data-Platform-Engineering_R028358",
+    "sig": "xboxgaming|blizzard intern data platform engineering"
+  },
+  "https://ttmtech.wd5.myworkdayjobs.com/jobs/job/farmingdale-ny/software-engineering-internship_r17948": {
+    "title": "Software Engineer Intern",
+    "url": "https://ttmtech.wd5.myworkdayjobs.com/jobs/job/Farmingdale-NY/Software-Engineering-Internship_R17948",
+    "sig": "ttm|software engineer intern"
+  },
+  "https://ttmtech.wd5.myworkdayjobs.com/jobs/job/syracuse-ny/software-engineering-intern---summer-2027_r18253": {
+    "title": "Software Engineer Intern",
+    "url": "https://ttmtech.wd5.myworkdayjobs.com/jobs/job/Syracuse-NY/Software-Engineering-Intern---Summer-2027_R18253",
+    "sig": "ttm|software engineer intern"
   }
 }
