@@ -1,8 +1,9 @@
 # AI safety opportunities (auto-generated)
 
-_29 open item(s). Rebuilt every sweep: 2026-12-03 10:04 UTC. Includes fellowships, residencies and programs, not just internships. Program pages are listed with the date their application text last changed._
+_30 open item(s). Rebuilt every sweep: 2026-12-04 07:12 UTC. Includes fellowships, residencies and programs, not just internships. Program pages are listed with the date their application text last changed._
 
-- 2026-12-03 · [role] [PPL — AI Governance & Automation Intern](https://careers.pplweb.com/jobs/15403?icims=1&lang=en-us) — Louisville, KY, Providence, RI, Allentown, PA · key:e740139785d5
+- 2026-12-04 · [role] [tri — Automated Driving Advanced Development Intern, Pre-training and Interpretability](https://jobs.lever.co/tri/435ea809-bafe-4fa8-99ae-f8b9668f3374) — Los Altos, CA · key:6fa78e11b736
+- 2026-12-02 · [role] [PPL — AI Governance & Automation Intern](https://go.vansh.nyc/1Ow) — Louisville, KY, Providence, RI, Allentown, PA · key:f0fce5e027b4
 - 2026-11-28 · [role] [Haize Labs — Software Engineer Intern](https://job-boards.greenhouse.io/haizelabs/jobs/4685944008) — NYC · key:f45a488c27f2
 - 2026-11-26 · [role] [Waymo — Summer Intern - Driver Understanding and Evaluation - Large Model Evaluation](https://careers.withwaymo.com/jobs?gh_jid=8415223) — Mountain View, CA · key:7ada5b2280df
 - 2026-11-26 · [program page changed] [Pivotal Research Fellowship — check for new applications](https://www.pivotal-research.org/) · key:4c841e90285e
