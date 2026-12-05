@@ -1391,7 +1391,7 @@
   "https://job-boards.greenhouse.io/radixuniversity/jobs/8500265002": {
     "title": "Quantitative Technologist (C++ Intern) ",
     "url": "https://job-boards.greenhouse.io/radixuniversity/jobs/8500265002",
-    "sig": "radixuniversity|quantitative technologist c++ intern"
+    "sig": "quantradixtrading|quantitative technologist c++ intern"
   },
   "https://jobs.lever.co/shyftlabs/4f389ea7-9b98-4ed0-99c2-b25ea8cc2dcd": {
     "title": "AI Engineer Intern",
@@ -19109,7 +19109,7 @@
   },
   "https://walmart.wd504.myworkdayjobs.com/en-us/walmartexternal/job/usa-isd-office---dgtc-ar-bentonville-home-office/summer-2027-intern---software-engineer-ii_r-2630029-1": {
     "title": "Summer 2027 Intern:: Software Engineer II",
-    "url": "https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/USA-ISD-Office---DGTC-AR-BENTONVILLE-Home-Office/Summer-2027-Intern---Software-Engineer-II_R-2630029-1",
+    "url": "https://walmart.wd504.myworkdayjobs.com/en-US/walmartexternal/job/USA-ISD-Office---DGTC-AR-BENTONVILLE-Home-Office/Summer-2027-Intern---Software-Engineer-II_R-2630029-1",
     "sig": "walmart|intern software engineer ii"
   },
   "https://jobs.ashbyhq.com/swarmaero/7b82c290-036e-4444-8407-e7f6ce583c52": {
@@ -26785,7 +26785,7 @@
   },
   "https://symbotic.wd504.myworkdayjobs.com/en-us/symbotic/job/usa-wilmington--ma---hq/software-engineer_r7963": {
     "title": "Intern- Software Engineer",
-    "url": "https://symbotic.wd504.myworkdayjobs.com/en-US/Symbotic/job/USA-Wilmington--MA---HQ/Software-Engineer_R7963",
+    "url": "https://symbotic.wd504.myworkdayjobs.com/en-US/symbotic/job/USA-Wilmington--MA---HQ/Software-Engineer_R7963",
     "sig": "symbotic|intern software engineer"
   },
   "https://symbotic.wd504.myworkdayjobs.com/en-us/symbotic/job/usa-wilmington--ma---hq/data-engineer_r7967": {
@@ -27374,7 +27374,7 @@
   },
   "https://symbotic.wd504.myworkdayjobs.com/en-us/symbotic/job/usa-wilmington--ma---hq/co-op---software-engineer_r8111": {
     "title": "Co-op - Software Engineer",
-    "url": "https://symbotic.wd504.myworkdayjobs.com/en-US/Symbotic/job/USA-Wilmington--MA---HQ/Co-op---Software-Engineer_R8111",
+    "url": "https://symbotic.wd504.myworkdayjobs.com/en-US/symbotic/job/USA-Wilmington--MA---HQ/Co-op---Software-Engineer_R8111",
     "sig": "symbotic|coop software engineer"
   },
   "https://ing.wd3.myworkdayjobs.com/en-us/icsgblcor/job/cdr-amsterdam---cedar/engineering-intern---agentic-ai-domain_req-10121542-2": {
@@ -32376,7 +32376,9 @@
         "ats": "workday",
         "ok": "2026-12-05",
         "n": 6,
-        "nz": "2026-12-05"
+        "nz": "2026-12-05",
+        "err": "429 Client Error: Too Many Requests for url: https://arrowstreetcapital.wd5.myworkdayjobs.com/wday/cxs/arrowstreetcapital/Campus_Careers/job",
+        "ef": "2026-12-05"
       },
       "NVIDIA": {
         "since": "2026-10-01",
@@ -32425,7 +32427,7 @@
         "ats": "greenhouse",
         "token": "anthropic",
         "ok": "2026-12-05",
-        "n": 668,
+        "n": 667,
         "nz": "2026-12-05"
       },
       "Databricks": {
@@ -32505,7 +32507,9 @@
         "ats": "pagewatch",
         "ok": "2026-12-05",
         "n": 1,
-        "nz": "2026-12-05"
+        "nz": "2026-12-05",
+        "err": "HTTPSConnectionPool(host='careers.gatech.edu', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(h",
+        "ef": "2026-12-05"
       },
       "Flow Traders": {
         "since": "2026-10-01",
@@ -32527,7 +32531,7 @@
         "since": "2026-10-01",
         "ats": "autodiscover",
         "ok": "2026-12-05",
-        "n": 72489,
+        "n": 72206,
         "nz": "2026-12-05"
       },
       "USAJOBS (NASA / DOE labs / NSA / federal research)": {
@@ -32547,21 +32551,21 @@
         "since": "2026-10-01",
         "ats": "github_md",
         "ok": "2026-12-05",
-        "n": 775,
+        "n": 765,
         "nz": "2026-12-05"
       },
       "Tracker: vanshb03 Summer2027": {
         "since": "2026-10-01",
         "ats": "github_json",
         "ok": "2026-12-05",
-        "n": 2161,
+        "n": 2163,
         "nz": "2026-12-05"
       },
       "Tracker: SimplifyJobs Summer2027 (Simplify + Pitt CSC)": {
         "since": "2026-10-01",
         "ats": "github_json",
         "ok": "2026-12-05",
-        "n": 2098,
+        "n": 2093,
         "nz": "2026-12-05"
       },
       "Tracker: NUFT Quant (auto-discovers open boards)": {
@@ -32922,7 +32926,9 @@
         "ats": "pagewatch",
         "ok": "2026-12-05",
         "n": 1,
-        "nz": "2026-12-05"
+        "nz": "2026-12-05",
+        "err": "HTTPSConnectionPool(host='group1.com', port=443): Read timed out. (read timeout=15)",
+        "ef": "2026-12-05"
       },
       "Quant SPA: Wolverine Trading": {
         "since": "2026-10-01",
@@ -33092,7 +33098,7 @@
         "ats": "greenhouse",
         "token": "robinhood",
         "ok": "2026-12-05",
-        "n": 181,
+        "n": 179,
         "nz": "2026-12-05"
       },
       "Quant/Tech: Scale AI": {
@@ -33116,7 +33122,7 @@
         "ats": "greenhouse",
         "token": "brex",
         "ok": "2026-12-05",
-        "n": 262,
+        "n": 260,
         "nz": "2026-12-05"
       },
       "Quant/Tech: Cohere": {
@@ -34109,7 +34115,9 @@
         "ats": "pagewatch",
         "ok": "2026-12-05",
         "n": 1,
-        "nz": "2026-12-05"
+        "nz": "2026-12-05",
+        "err": "HTTPSConnectionPool(host='www.bostonenergygroup.com', port=443): Read timed out. (read timeout=15)",
+        "ef": "2026-12-05"
       },
       "Quant SPA: Statar Capital": {
         "since": "2026-10-01",
@@ -34697,7 +34705,7 @@
         "ats": "ashby",
         "token": "harvey",
         "ok": "2026-12-05",
-        "n": 367,
+        "n": 366,
         "nz": "2026-12-05"
       },
       "Startup: Glean": {
@@ -47024,9 +47032,9 @@
     "sig": "nvidia|ai agent engineer intern ai enablement process"
   },
   "https://globalhr.wd5.myworkdayjobs.com/en-us/rec_rtx_ext_gateway/job/us-co-aurora-s77--16470-e-hughes-dr--bldg-s77/part-time-software-engineer-co-op-remote-_01883451": {
-    "title": "Part-Time Software Engineer Co-op(Remote)",
-    "url": "https://globalhr.wd5.myworkdayjobs.com/en-US/REC_RTX_Ext_Gateway/job/US-CO-AURORA-S77--16470-E-Hughes-Dr--BLDG-S77/Part-Time-Software-Engineer-Co-op-Remote-_01883451",
-    "sig": "rtx|part time software engineer coop remote"
+    "title": "Part-Time Software Engineer Co-op- Remote",
+    "url": "https://globalhr.wd5.myworkdayjobs.com/en-US/rec_rtx_ext_gateway/job/US-CO-AURORA-S77--16470-E-Hughes-Dr--BLDG-S77/Part-Time-Software-Engineer-Co-op-Remote-_01883451",
+    "sig": "raytheon|part time software engineer coop remote"
   },
   "https://globalhr.wd5.myworkdayjobs.com/en-us/rec_rtx_ext_gateway/job/us-co-aurora-s77--16470-e-hughes-dr--bldg-s77/software-engineering--intern--summer-2027-_01881520": {
     "title": "Software Engineering Intern - Summer 2027",
@@ -53998,12 +54006,12 @@
   },
   "https://chathamfinancial.wd501.myworkdayjobs.com/en-us/chathamfinancial/job/kennett-square/xmlname-2027-software-engineering-intern_r-100348": {
     "title": "2027 Software Engineering Intern",
-    "url": "https://chathamfinancial.wd501.myworkdayjobs.com/en-US/chathamfinancial/job/Kennett-Square/XMLNAME-2027-Software-Engineering-Intern_R-100348",
+    "url": "https://chathamfinancial.wd501.myworkdayjobs.com/en-US/ChathamFinancial/job/Kennett-Square/XMLNAME-2027-Software-Engineering-Intern_R-100348",
     "sig": "chathamfinancial|software engineering intern"
   },
   "https://chathamfinancial.wd501.myworkdayjobs.com/en-us/chathamfinancial/job/denver/xmlname-2027-software-engineering-intern_r-100349": {
     "title": "2027 Software Engineering Intern",
-    "url": "https://chathamfinancial.wd501.myworkdayjobs.com/en-US/chathamfinancial/job/Denver/XMLNAME-2027-Software-Engineering-Intern_R-100349",
+    "url": "https://chathamfinancial.wd501.myworkdayjobs.com/en-US/ChathamFinancial/job/Denver/XMLNAME-2027-Software-Engineering-Intern_R-100349",
     "sig": "chathamfinancial|software engineering intern"
   },
   "https://careers-gdms.icims.com/jobs/75626/software-engineer---intern/job": {
@@ -58946,8 +58954,8 @@
   },
   "https://boseallaboutme.wd503.myworkdayjobs.com/en-us/bose_careers/job/us-ma---framingham/software-dsp-research-engineer-co-op_r29369": {
     "title": "Software/DSP Research Engineer Co-op",
-    "url": "https://boseallaboutme.wd503.myworkdayjobs.com/en-US/Bose_Careers/job/US-MA---Framingham/Software-DSP-Research-Engineer-Co-op_R29369",
-    "sig": "boseallaboutme|software dsp research engineer coop"
+    "url": "https://boseallaboutme.wd503.myworkdayjobs.com/en-US/bose_careers/job/US-MA---Framingham/Software-DSP-Research-Engineer-Co-op_R29369",
+    "sig": "bose|software dsp research engineer coop"
   },
   "https://job-boards.greenhouse.io/schonfeld/jobs/8350719": {
     "title": "2027 Emerging Markets and Delta One Quantitative Researcher/Strat Intern",
@@ -65016,9 +65024,9 @@
     "sig": "capitalderecherchetower|machine learning intern"
   },
   "https://go.vansh.nyc/1tf": {
-    "title": "Data and Analytics Intern",
-    "url": "https://go.vansh.nyc/1tf",
-    "sig": "redwingshoe|data and analytics intern"
+    "title": "Data Science Intern",
+    "url": "https://go.vansh.nyc/1Tf",
+    "sig": "reyescocacolabottling|data science intern"
   },
   "https://go.vansh.nyc/1ti": {
     "title": "Data and Analytics Intern",
@@ -65187,8 +65195,8 @@
   },
   "https://boseallaboutme.wd503.myworkdayjobs.com/en-us/bose_careers/job/us-ma---framingham/digital-signal-processing-ml-software-development-co-op_r29372": {
     "title": "Digital Signal Processing ML Software Development Co-op",
-    "url": "https://boseallaboutme.wd503.myworkdayjobs.com/en-US/Bose_Careers/job/US-MA---Framingham/Digital-Signal-Processing-ML-Software-Development-Co-op_R29372",
-    "sig": "boseallaboutme|digital signal processing ml software development coop"
+    "url": "https://boseallaboutme.wd503.myworkdayjobs.com/en-US/bose_careers/job/US-MA---Framingham/Digital-Signal-Processing-ML-Software-Development-Co-op_R29372",
+    "sig": "bose|digital signal processing ml software development coop"
   },
   "https://thermofisher.wd5.myworkdayjobs.com/en-us/thermofishercareers/job/brno-czechia/intern---business-intelligence---analytics_r-01374051": {
     "title": "Intern - Business Intelligence & Analytics",
@@ -67639,9 +67647,9 @@
     "sig": "cai|gis software developer intern"
   },
   "https://go.vansh.nyc/1dk": {
-    "title": "Data Engineering Intern",
-    "url": "https://go.vansh.nyc/1Dk",
-    "sig": "lutron|data engineering intern"
+    "title": "Software Engineer Intern",
+    "url": "https://go.vansh.nyc/1dK",
+    "sig": "arrowstreetcapital|software engineer intern"
   },
   "https://go.vansh.nyc/1e9": {
     "title": "Technology Intern, Software Engineering",
@@ -67649,9 +67657,9 @@
     "sig": "cas|technology intern software engineering"
   },
   "https://go.vansh.nyc/1hj": {
-    "title": "Firmware Engineering Intern, Advanced Development",
-    "url": "https://go.vansh.nyc/1HJ",
-    "sig": "sharkninja|firmware engineering intern advanced development"
+    "title": "Software Engineering Co-op",
+    "url": "https://go.vansh.nyc/1Hj",
+    "sig": "saab|software engineering coop"
   },
   "https://go.vansh.nyc/1hm": {
     "title": "Data Science Intern",
@@ -69019,8 +69027,8 @@
   },
   "https://boseallaboutme.wd503.myworkdayjobs.com/en-us/bose_careers/job/us-ma---framingham/software-engineer-co-op_r29387": {
     "title": "Software Engineer Co-op",
-    "url": "https://boseallaboutme.wd503.myworkdayjobs.com/en-US/Bose_Careers/job/US-MA---Framingham/Software-Engineer-Co-op_R29387",
-    "sig": "boseallaboutme|software engineer coop"
+    "url": "https://boseallaboutme.wd503.myworkdayjobs.com/en-US/bose_careers/job/US-MA---Framingham/Software-Engineer-Co-op_R29387",
+    "sig": "bose|software engineer coop"
   },
   "https://job-boards.greenhouse.io/truveta/jobs/6249810004": {
     "title": "Winter Software Engineering Intern",
@@ -75358,8 +75366,8 @@
     "sig": "spotify|research scientist intern content platform"
   },
   "https://oclc.wd1.myworkdayjobs.com/en-us/oclc_careers/job/dublin-oh--hybrid/software-engineer-summer-intern_r0003982": {
-    "title": "Software Engineer Intern",
-    "url": "https://oclc.wd1.myworkdayjobs.com/en-US/OCLC_Careers/job/Dublin-OH--Hybrid/Software-Engineer-Summer-Intern_R0003982",
+    "title": "Software Engineer Summer Intern",
+    "url": "https://oclc.wd1.myworkdayjobs.com/en-US/oclc_careers/job/Dublin-OH--Hybrid/Software-Engineer-Summer-Intern_R0003982",
     "sig": "oclc|software engineer intern"
   },
   "https://jobs.lever.co/spotify/47c5651e-c37c-4bcd-bee5-2a1e701b0c94/apply": {
@@ -75416,5 +75424,95 @@
     "title": "Machine Learning Engineer - Summer Intern",
     "url": "https://job-boards.greenhouse.io/sevenresearch/jobs/5503416008",
     "sig": "sevenresearch|machine learning engineer intern"
+  },
+  "https://jobs.ashbyhq.com/clera/ddc1ed01-e5b9-4952-9823-8a1d5cb6aacc": {
+    "title": "Product Engineer Intern, Mobile",
+    "url": "https://jobs.ashbyhq.com/Clera/ddc1ed01-e5b9-4952-9823-8a1d5cb6aacc",
+    "sig": "clera|product engineer intern mobile"
+  },
+  "https://jobs.smartrecruiters.com/outsurance/744000165250624": {
+    "title": "eLearning Content Developer & Administrator Support Internship ",
+    "url": "https://jobs.smartrecruiters.com/OUTsurance/744000165250624",
+    "sig": "outsurance|elearning content developer administrator support intern"
+  },
+  "https://careers-i3-corps.icims.com/jobs/5819/software-engineering-internship/job": {
+    "title": "Software Engineering Internship",
+    "url": "https://careers-i3-corps.icims.com/jobs/5819/software-engineering-internship/job",
+    "sig": "i3corps|software engineering intern"
+  },
+  "https://uscareers-idemia.icims.com/jobs/8647/software-engineering-internship---enrollment-and-credentialing-services/job": {
+    "title": "Software Engineering Internship - Enrollment and Credentialing Services",
+    "url": "https://uscareers-idemia.icims.com/jobs/8647/software-engineering-internship---enrollment-and-credentialing-services/job",
+    "sig": "idemia|software engineering intern enrollment and credentialing services"
+  },
+  "https://jobs.jobvite.com/mckinstry/job/ovobbfwp": {
+    "title": "AI Software Development Intern",
+    "url": "https://jobs.jobvite.com/mckinstry/job/oVobBfwP",
+    "sig": "mckinstry|ai software development intern"
+  },
+  "https://careers-chickfila.icims.com/jobs/20561/job": {
+    "title": "Digital Transformation & Technology Software Engineer Intern - Summer 2027",
+    "url": "https://careers-chickfila.icims.com/jobs/20561/job",
+    "sig": "chickfila|digital transformation technology software engineer intern"
+  },
+  "https://cranecompany.wd5.myworkdayjobs.com/en-us/careers/job/lynnwood-washington/software-engineering-intern_jr103036": {
+    "title": "Software Engineering Intern",
+    "url": "https://cranecompany.wd5.myworkdayjobs.com/en-US/careers/job/Lynnwood-Washington/Software-Engineering-Intern_JR103036",
+    "sig": "crane|software engineering intern"
+  },
+  "https://ncr.wd1.myworkdayjobs.com/en-us/ext_us/job/atlanta-ga-usa/software-engineer-intern--_r0158553-3": {
+    "title": "Software Engineer Intern",
+    "url": "https://ncr.wd1.myworkdayjobs.com/en-US/ext_us/job/ATLANTA-GA-USA/Software-Engineer-Intern--_R0158553-3",
+    "sig": "ncr|software engineer intern"
+  },
+  "https://tmobile.wd1.myworkdayjobs.com/en-us/external/job/bellevue-washington/summer-2027-software-engineering--ai---data-intelligence-internship_req384364": {
+    "title": "Summer 2027 Software Engineering - AI & Data Intelligence Internship",
+    "url": "https://tmobile.wd1.myworkdayjobs.com/en-US/external/job/Bellevue-Washington/Summer-2027-Software-Engineering--AI---Data-Intelligence-Internship_REQ384364",
+    "sig": "tmobile|software engineering ai data intelligence intern"
+  },
+  "https://tmobile.wd1.myworkdayjobs.com/en-us/external/job/atlanta-georgia/summer-2027-software-engineering-intern_req384169": {
+    "title": "Summer 2027 Software Engineering Intern",
+    "url": "https://tmobile.wd1.myworkdayjobs.com/en-US/external/job/Atlanta-Georgia/Summer-2027-Software-Engineering-Intern_REQ384169",
+    "sig": "tmobile|software engineering intern"
+  },
+  "https://trekbikes.wd1.myworkdayjobs.com/en-us/trek/job/waterloo-wisconsin/software-delivery-intern_trek116085": {
+    "title": "Software Delivery Intern",
+    "url": "https://trekbikes.wd1.myworkdayjobs.com/en-US/trek/job/Waterloo-Wisconsin/Software-Delivery-Intern_Trek116085",
+    "sig": "trekbicycle|software delivery intern"
+  },
+  "https://usfoods.wd1.myworkdayjobs.com/en-us/usfoodscareersexternal/job/rosemont-il/intern---application-developer--hybrid--onsite---remote-_r284447": {
+    "title": "Intern - Application Developer - Hybrid: Onsite & Remote",
+    "url": "https://usfoods.wd1.myworkdayjobs.com/en-US/usfoodscareersexternal/job/Rosemont-IL/Intern---Application-Developer--Hybrid--Onsite---Remote-_R284447",
+    "sig": "usfoods|intern application developer hybrid onsite remote"
+  },
+  "https://globalhr.wd5.myworkdayjobs.com/en-us/rec_rtx_ext_gateway/job/us-ct-east-hartford-etc--400-main-st--bldg-etc/intern-summer-2027----engineering---agile-software-development---onsite_01884052": {
+    "title": "Intern Summer 2027 - Engineering - Agile Software Development - Onsite",
+    "url": "https://globalhr.wd5.myworkdayjobs.com/en-US/rec_rtx_ext_gateway/job/US-CT-EAST-HARTFORD-ETC--400-Main-St--BLDG-ETC/Intern-Summer-2027----Engineering---Agile-Software-Development---Onsite_01884052",
+    "sig": "raytheon|intern engineering agile software development onsite"
+  },
+  "https://globalhr.wd5.myworkdayjobs.com/en-us/rec_rtx_ext_gateway/job/us-tx-richardson-c17--1717-cityline-dr--cityline-c17/part-time-co-op---software-engineer---remote-_01893003": {
+    "title": "Part Time Co-op - Software Engineer - Remote",
+    "url": "https://globalhr.wd5.myworkdayjobs.com/en-US/rec_rtx_ext_gateway/job/US-TX-RICHARDSON-C17--1717-Cityline-Dr--CITYLINE-C17/Part-Time-Co-op---Software-Engineer---Remote-_01893003",
+    "sig": "raytheon|part time coop software engineer remote"
+  },
+  "https://globalhr.wd5.myworkdayjobs.com/en-us/rec_rtx_ext_gateway/job/us-ct-east-hartford-etc--400-main-st--bldg-etc/engineering-intern-summer-2027---agile-software-development---onsite_01885359": {
+    "title": "Engineering Intern Summer 2027 - Agile Software Development - Onsite",
+    "url": "https://globalhr.wd5.myworkdayjobs.com/en-US/rec_rtx_ext_gateway/job/US-CT-EAST-HARTFORD-ETC--400-Main-St--BLDG-ETC/Engineering-Intern-Summer-2027---Agile-Software-Development---Onsite_01885359",
+    "sig": "raytheon|engineering intern agile software development onsite"
+  },
+  "https://tmobile.wd1.myworkdayjobs.com/en-us/external/job/overland-park-kansas/summer-2027-software-engineering-internship_req383981": {
+    "title": "Summer 2027 Software Engineering Internship",
+    "url": "https://tmobile.wd1.myworkdayjobs.com/en-US/external/job/Overland-Park-Kansas/Summer-2027-Software-Engineering-Internship_REQ383981",
+    "sig": "tmobile|software engineering intern"
+  },
+  "https://go.vansh.nyc/17t": {
+    "title": "Frontend Engineer Intern, Ads Interface",
+    "url": "https://go.vansh.nyc/17T",
+    "sig": "tiktok|frontend engineer intern ads interface"
+  },
+  "https://apply.workable.com/j/8f247f916e": {
+    "title": "Intern - FIX Onboarding Electronic Trading Engineer",
+    "url": "https://apply.workable.com/j/8F247F916E",
+    "sig": "quantbestexresearch|intern fix onboarding electronic trading engineer"
   }
 }
