@@ -3091,7 +3091,7 @@
     "sig": "plexus|intern software development"
   },
   "https://plexus.wd504.myworkdayjobs.com/en-us/plexus_careers/job/raleigh-nc/intern---software-engineer--summer-2027-_r040424": {
-    "title": "Intern - Software Engineer - Summer 2027",
+    "title": "Intern - Software Engineer (Summer 2027)",
     "url": "https://plexus.wd504.myworkdayjobs.com/en-US/plexus_careers/job/Raleigh-NC/Intern---Software-Engineer--Summer-2027-_R040424",
     "sig": "plexus|intern software engineer"
   },
@@ -5028,8 +5028,9 @@
     "sig": "sevenresearch|core developer intern"
   },
   "https://job-boards.greenhouse.io/sevenresearch/jobs/4895007008": {
-    "title": "Deep Learning Researcher - Intern",
-    "url": "https://job-boards.greenhouse.io/sevenresearch/jobs/4895007008"
+    "title": "Deep Learning Researcher - Summer Intern",
+    "url": "https://job-boards.greenhouse.io/sevenresearch/jobs/4895007008",
+    "sig": "sevenresearch|deep learning researcher intern"
   },
   "https://job-boards.greenhouse.io/sevenresearch/jobs/4894946008": {
     "title": "Quantitative Researcher - Summer Intern",
@@ -19108,7 +19109,7 @@
   },
   "https://walmart.wd504.myworkdayjobs.com/en-us/walmartexternal/job/usa-isd-office---dgtc-ar-bentonville-home-office/summer-2027-intern---software-engineer-ii_r-2630029-1": {
     "title": "Summer 2027 Intern:: Software Engineer II",
-    "url": "https://walmart.wd504.myworkdayjobs.com/en-US/walmartexternal/job/USA-ISD-Office---DGTC-AR-BENTONVILLE-Home-Office/Summer-2027-Intern---Software-Engineer-II_R-2630029-1",
+    "url": "https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/USA-ISD-Office---DGTC-AR-BENTONVILLE-Home-Office/Summer-2027-Intern---Software-Engineer-II_R-2630029-1",
     "sig": "walmart|intern software engineer ii"
   },
   "https://jobs.ashbyhq.com/swarmaero/7b82c290-036e-4444-8407-e7f6ce583c52": {
@@ -26784,7 +26785,7 @@
   },
   "https://symbotic.wd504.myworkdayjobs.com/en-us/symbotic/job/usa-wilmington--ma---hq/software-engineer_r7963": {
     "title": "Intern- Software Engineer",
-    "url": "https://symbotic.wd504.myworkdayjobs.com/en-US/symbotic/job/USA-Wilmington--MA---HQ/Software-Engineer_R7963",
+    "url": "https://symbotic.wd504.myworkdayjobs.com/en-US/Symbotic/job/USA-Wilmington--MA---HQ/Software-Engineer_R7963",
     "sig": "symbotic|intern software engineer"
   },
   "https://symbotic.wd504.myworkdayjobs.com/en-us/symbotic/job/usa-wilmington--ma---hq/data-engineer_r7967": {
@@ -27373,7 +27374,7 @@
   },
   "https://symbotic.wd504.myworkdayjobs.com/en-us/symbotic/job/usa-wilmington--ma---hq/co-op---software-engineer_r8111": {
     "title": "Co-op - Software Engineer",
-    "url": "https://symbotic.wd504.myworkdayjobs.com/en-US/symbotic/job/USA-Wilmington--MA---HQ/Co-op---Software-Engineer_R8111",
+    "url": "https://symbotic.wd504.myworkdayjobs.com/en-US/Symbotic/job/USA-Wilmington--MA---HQ/Co-op---Software-Engineer_R8111",
     "sig": "symbotic|coop software engineer"
   },
   "https://ing.wd3.myworkdayjobs.com/en-us/icsgblcor/job/cdr-amsterdam---cedar/engineering-intern---agentic-ai-domain_req-10121542-2": {
@@ -32373,11 +32374,9 @@
       "Arrowstreet Capital": {
         "since": "2026-10-01",
         "ats": "workday",
-        "ok": "2026-11-29",
+        "ok": "2026-12-05",
         "n": 6,
-        "nz": "2026-11-29",
-        "err": "429 Client Error: Too Many Requests for url: https://arrowstreetcapital.wd5.myworkdayjobs.com/wday/cxs/arrowstreetcapital/Campus_Careers/job",
-        "ef": "2026-11-29"
+        "nz": "2026-12-05"
       },
       "NVIDIA": {
         "since": "2026-10-01",
@@ -32410,7 +32409,7 @@
         "since": "2026-10-01",
         "ats": "amazon",
         "ok": "2026-12-05",
-        "n": 494,
+        "n": 495,
         "nz": "2026-12-05"
       },
       "OpenAI": {
@@ -32528,7 +32527,7 @@
         "since": "2026-10-01",
         "ats": "autodiscover",
         "ok": "2026-12-05",
-        "n": 72261,
+        "n": 72489,
         "nz": "2026-12-05"
       },
       "USAJOBS (NASA / DOE labs / NSA / federal research)": {
@@ -32555,21 +32554,21 @@
         "since": "2026-10-01",
         "ats": "github_json",
         "ok": "2026-12-05",
-        "n": 2170,
+        "n": 2161,
         "nz": "2026-12-05"
       },
       "Tracker: SimplifyJobs Summer2027 (Simplify + Pitt CSC)": {
         "since": "2026-10-01",
         "ats": "github_json",
         "ok": "2026-12-05",
-        "n": 2102,
+        "n": 2098,
         "nz": "2026-12-05"
       },
       "Tracker: NUFT Quant (auto-discovers open boards)": {
         "since": "2026-10-01",
         "ats": "nuft",
         "ok": "2026-12-05",
-        "n": 122,
+        "n": 125,
         "nz": "2026-12-05"
       },
       "Startup: YC events": {
@@ -33093,7 +33092,7 @@
         "ats": "greenhouse",
         "token": "robinhood",
         "ok": "2026-12-05",
-        "n": 182,
+        "n": 181,
         "nz": "2026-12-05"
       },
       "Quant/Tech: Scale AI": {
@@ -33259,7 +33258,7 @@
         "ats": "greenhouse",
         "token": "sevenresearch",
         "ok": "2026-12-05",
-        "n": 13,
+        "n": 16,
         "nz": "2026-12-05"
       },
       "Quant: Bracebridge Capital": {
@@ -57802,7 +57801,7 @@
     "sig": "tecsys|intern developer"
   },
   "https://plexus.wd504.myworkdayjobs.com/en-us/plexus_careers/job/neenah-wi/intern---software-engineer--fall-2026-_r035782": {
-    "title": "Intern - Software Engineer - Summer 2027",
+    "title": "Intern - Software Engineer (Summer 2027)",
     "url": "https://plexus.wd504.myworkdayjobs.com/en-US/plexus_careers/job/Neenah-WI/Intern---Software-Engineer--Fall-2026-_R035782",
     "sig": "plexus|intern software engineer"
   },
@@ -63412,9 +63411,9 @@
     "sig": "nbcuniversal|cybersecurity governance security engineering intern media tech"
   },
   "https://go.vansh.nyc/1oe": {
-    "title": "Data, AI & Machine Learning Intern, Media Tech",
-    "url": "https://go.vansh.nyc/1oE",
-    "sig": "nbcuniversal|data ai machine learning intern media tech"
+    "title": "Pharmacy Services Data Analytics Intern",
+    "url": "https://go.vansh.nyc/1Oe",
+    "sig": "centene|pharmacy services data analytics intern"
   },
   "https://go.vansh.nyc/1oo": {
     "title": "Data Science Intern, Advertising & Partnerships",
@@ -63427,9 +63426,9 @@
     "sig": "johnshopkinsapl|artificial intelligence intern information fusion"
   },
   "https://go.vansh.nyc/1or": {
-    "title": "IT Security Intern",
-    "url": "https://go.vansh.nyc/1oR",
-    "sig": "citizensenergy|it security intern"
+    "title": "Data Science Intern",
+    "url": "https://go.vansh.nyc/1Or",
+    "sig": "breezeairways|data science intern"
   },
   "https://go.vansh.nyc/1os": {
     "title": "AI Engineering Intern, Python & Agentic AI",
@@ -65805,9 +65804,9 @@
     "sig": "zotecpartners|database engineer intern"
   },
   "https://go.vansh.nyc/1vv": {
-    "title": "Software Engineer Intern",
-    "url": "https://go.vansh.nyc/1vv",
-    "sig": "nbcuniversal|software engineer intern"
+    "title": "Research Intern",
+    "url": "https://go.vansh.nyc/1vV",
+    "sig": "rhodaai|research intern"
   },
   "https://go.vansh.nyc/1vw": {
     "title": "Software Engineer Intern",
@@ -67640,9 +67639,9 @@
     "sig": "cai|gis software developer intern"
   },
   "https://go.vansh.nyc/1dk": {
-    "title": "Software Engineer Intern",
-    "url": "https://go.vansh.nyc/1dK",
-    "sig": "arrowstreetcapital|software engineer intern"
+    "title": "Data Engineering Intern",
+    "url": "https://go.vansh.nyc/1Dk",
+    "sig": "lutron|data engineering intern"
   },
   "https://go.vansh.nyc/1e9": {
     "title": "Technology Intern, Software Engineering",
@@ -75412,5 +75411,10 @@
     "title": "Agentic AI Engineer Intern - Summer 2027",
     "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Agentic-AI-Engineer-Intern---Summer-2027_JR2028524",
     "sig": "nvidia|agentic ai engineer intern"
+  },
+  "https://job-boards.greenhouse.io/sevenresearch/jobs/5503416008": {
+    "title": "Machine Learning Engineer - Summer Intern",
+    "url": "https://job-boards.greenhouse.io/sevenresearch/jobs/5503416008",
+    "sig": "sevenresearch|machine learning engineer intern"
   }
 }
