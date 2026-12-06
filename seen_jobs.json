@@ -3091,7 +3091,7 @@
     "sig": "plexus|intern software development"
   },
   "https://plexus.wd504.myworkdayjobs.com/en-us/plexus_careers/job/raleigh-nc/intern---software-engineer--summer-2027-_r040424": {
-    "title": "Intern - Software Engineer - Summer 2027",
+    "title": "Intern - Software Engineer (Summer 2027)",
     "url": "https://plexus.wd504.myworkdayjobs.com/en-US/plexus_careers/job/Raleigh-NC/Intern---Software-Engineer--Summer-2027-_R040424",
     "sig": "plexus|intern software engineer"
   },
@@ -10905,7 +10905,7 @@
   "https://jobs.lever.co/crestoperations/e012721c-e731-483d-a4e3-1a240c48bfbd": {
     "title": "Developer Intern",
     "url": "https://jobs.lever.co/crestoperations/e012721c-e731-483d-a4e3-1a240c48bfbd",
-    "sig": "crestindustries|developer intern"
+    "sig": "crestoperations|developer intern"
   },
   "https://jobs.lever.co/crestoperations/c0be0317-9219-454b-bb32-f2cd471a3efd": {
     "title": "Security Intern",
@@ -32374,11 +32374,9 @@
       "Arrowstreet Capital": {
         "since": "2026-10-01",
         "ats": "workday",
-        "ok": "2026-12-05",
+        "ok": "2026-12-06",
         "n": 6,
-        "nz": "2026-12-05",
-        "err": "429 Client Error: Too Many Requests for url: https://arrowstreetcapital.wd5.myworkdayjobs.com/wday/cxs/arrowstreetcapital/Campus_Careers/job",
-        "ef": "2026-12-05"
+        "nz": "2026-12-06"
       },
       "NVIDIA": {
         "since": "2026-10-01",
@@ -32427,7 +32425,7 @@
         "ats": "greenhouse",
         "token": "anthropic",
         "ok": "2026-12-06",
-        "n": 667,
+        "n": 666,
         "nz": "2026-12-06"
       },
       "Databricks": {
@@ -32435,7 +32433,7 @@
         "ats": "greenhouse",
         "token": "databricks",
         "ok": "2026-12-06",
-        "n": 846,
+        "n": 845,
         "nz": "2026-12-06"
       },
       "Page: Microsoft Careers": {
@@ -32450,7 +32448,7 @@
         "ats": "greenhouse",
         "token": "andurilindustries",
         "ok": "2026-12-06",
-        "n": 2603,
+        "n": 2601,
         "nz": "2026-12-06"
       },
       "Palantir": {
@@ -32529,7 +32527,7 @@
         "since": "2026-10-01",
         "ats": "autodiscover",
         "ok": "2026-12-06",
-        "n": 71986,
+        "n": 72916,
         "nz": "2026-12-06"
       },
       "USAJOBS (NASA / DOE labs / NSA / federal research)": {
@@ -32549,21 +32547,21 @@
         "since": "2026-10-01",
         "ats": "github_md",
         "ok": "2026-12-06",
-        "n": 765,
+        "n": 763,
         "nz": "2026-12-06"
       },
       "Tracker: vanshb03 Summer2027": {
         "since": "2026-10-01",
         "ats": "github_json",
         "ok": "2026-12-06",
-        "n": 2169,
+        "n": 2176,
         "nz": "2026-12-06"
       },
       "Tracker: SimplifyJobs Summer2027 (Simplify + Pitt CSC)": {
         "since": "2026-10-01",
         "ats": "github_json",
         "ok": "2026-12-06",
-        "n": 2099,
+        "n": 2094,
         "nz": "2026-12-06"
       },
       "Tracker: NUFT Quant (auto-discovers open boards)": {
@@ -32974,11 +32972,9 @@
       "Quant SPA: Cboe": {
         "since": "2026-10-01",
         "ats": "pagewatch",
-        "ok": "2026-11-29",
+        "ok": "2026-12-06",
         "n": 1,
-        "nz": "2026-11-29",
-        "err": "429 Client Error: Too Many Requests for url: https://cboe.wd1.myworkdayjobs.com/External",
-        "ef": "2026-11-29"
+        "nz": "2026-12-06"
       },
       "Quant SPA: Radix Trading": {
         "since": "2026-10-01",
@@ -33012,7 +33008,7 @@
         "ats": "greenhouse",
         "token": "simplextrading",
         "ok": "2026-12-06",
-        "n": 6,
+        "n": 5,
         "nz": "2026-12-06"
       },
       "Quant/Tech: Winton": {
@@ -34000,9 +33996,7 @@
         "ats": "pagewatch",
         "ok": "2026-12-06",
         "n": 1,
-        "nz": "2026-12-06",
-        "err": "HTTPSConnectionPool(host='www.acadian-asset.com', port=443): Read timed out. (read timeout=15)",
-        "ef": "2026-12-06"
+        "nz": "2026-12-06"
       },
       "Quant SPA: AQR Capital Management": {
         "since": "2026-10-01",
@@ -34613,7 +34607,7 @@
         "ats": "greenhouse",
         "token": "cloudflare",
         "ok": "2026-12-06",
-        "n": 539,
+        "n": 540,
         "nz": "2026-12-06"
       },
       "Cyber: Datadog": {
@@ -34701,7 +34695,7 @@
         "ats": "ashby",
         "token": "harvey",
         "ok": "2026-12-06",
-        "n": 366,
+        "n": 367,
         "nz": "2026-12-06"
       },
       "Startup: Glean": {
@@ -34963,7 +34957,7 @@
         "ats": "lever",
         "token": "apolloresearch",
         "ok": "2026-12-06",
-        "n": 9,
+        "n": 10,
         "nz": "2026-12-06"
       },
       "Safety: SPAR": {
@@ -38901,7 +38895,7 @@
   },
   "https://modmed.wd501.myworkdayjobs.com/en-us/modmed12/job/boca-raton-fl/software-engineering-intern_r5148": {
     "title": "Software Engineering Intern",
-    "url": "https://modmed.wd501.myworkdayjobs.com/en-US/ModMed12/job/Boca-Raton-FL/Software-Engineering-Intern_R5148",
+    "url": "https://modmed.wd501.myworkdayjobs.com/en-US/modmed12/job/Boca-Raton-FL/Software-Engineering-Intern_R5148",
     "sig": "modmed|software engineering intern"
   },
   "https://jobs.lever.co/genbio/7d0b5764-48ce-4d06-93d2-431742d35604": {
@@ -57805,7 +57799,7 @@
     "sig": "tecsys|intern developer"
   },
   "https://plexus.wd504.myworkdayjobs.com/en-us/plexus_careers/job/neenah-wi/intern---software-engineer--fall-2026-_r035782": {
-    "title": "Intern - Software Engineer - Summer 2027",
+    "title": "Intern - Software Engineer (Summer 2027)",
     "url": "https://plexus.wd504.myworkdayjobs.com/en-US/plexus_careers/job/Neenah-WI/Intern---Software-Engineer--Fall-2026-_R035782",
     "sig": "plexus|intern software engineer"
   },
@@ -65085,9 +65079,9 @@
     "sig": "abbvie|business technology solutions intern cloud engineering"
   },
   "https://go.vansh.nyc/1tw": {
-    "title": "Business Technology Solutions Intern - Data & Software Engineering",
-    "url": "https://go.vansh.nyc/1tw",
-    "sig": "abbvie|business technology solutions intern data software engineering"
+    "title": "Software Developer Intern",
+    "url": "https://go.vansh.nyc/1Tw",
+    "sig": "squarepointcapital|software developer intern"
   },
   "https://go.vansh.nyc/1ty": {
     "title": "Security Analyst Intern",
@@ -65100,9 +65094,9 @@
     "sig": "wing|data scientist intern"
   },
   "https://go.vansh.nyc/1td": {
-    "title": "Data Infrastructure Software Engineering Intern",
-    "url": "https://go.vansh.nyc/1tD",
-    "sig": "wing|data infrastructure software engineering intern"
+    "title": "IT Intern, Security, Governance, Risk, & Compliance",
+    "url": "https://go.vansh.nyc/1TD",
+    "sig": "cintas|it intern security governance risk compliance"
   },
   "https://go.vansh.nyc/1th": {
     "title": "Machine Learning Engineering Intern",
@@ -67643,9 +67637,9 @@
     "sig": "cai|gis software developer intern"
   },
   "https://go.vansh.nyc/1dk": {
-    "title": "Software Engineer Intern",
-    "url": "https://go.vansh.nyc/1dK",
-    "sig": "arrowstreetcapital|software engineer intern"
+    "title": "Data Engineering Intern",
+    "url": "https://go.vansh.nyc/1Dk",
+    "sig": "lutron|data engineering intern"
   },
   "https://go.vansh.nyc/1e9": {
     "title": "Technology Intern, Software Engineering",
@@ -67663,9 +67657,9 @@
     "sig": "ncratleos|data science intern"
   },
   "https://go.vansh.nyc/1p3": {
-    "title": "FPGA Design Verification Intern",
-    "url": "https://go.vansh.nyc/1p3",
-    "sig": "altera|fpga design verification intern"
+    "title": "Software Engineering Intern",
+    "url": "https://go.vansh.nyc/1P3",
+    "sig": "publicisgroupe|software engineering intern"
   },
   "https://go.vansh.nyc/1pg": {
     "title": "Programmer Intern",
@@ -75633,5 +75627,55 @@
   "rss::0ef5bb8b50e1d869": {
     "title": "New comment by Affitor in \"Ask HN: Who is hiring? (December 2026)\"",
     "url": "https://news.ycombinator.com/item?id=50716810"
+  },
+  "https://altera.wd1.myworkdayjobs.com/en-us/altera/job/toronto-ontario-canada/infrastructure-and-devops-engineer--intern_r03546": {
+    "title": "Infrastructure and DevOps Engineer- Intern",
+    "url": "https://altera.wd1.myworkdayjobs.com/en-US/altera/job/Toronto-Ontario-Canada/Infrastructure-and-DevOps-Engineer--Intern_R03546",
+    "sig": "altera|infrastructure and devops engineer intern"
+  },
+  "https://altera.wd1.myworkdayjobs.com/en-us/altera/job/toronto-ontario-canada/embedded-solutions-intern_r03512": {
+    "title": "Embedded Solutions Intern",
+    "url": "https://altera.wd1.myworkdayjobs.com/en-US/altera/job/Toronto-Ontario-Canada/Embedded-Solutions-Intern_R03512",
+    "sig": "altera|embedded solutions intern"
+  },
+  "https://gi.wd1.myworkdayjobs.com/en-us/global_infrastructure/job/us--pa--philadelphia---1700-market-street/project-controls-intern_6839": {
+    "title": "Project Controls Intern",
+    "url": "https://gi.wd1.myworkdayjobs.com/en-US/Global_Infrastructure/job/US--PA--Philadelphia---1700-Market-Street/Project-Controls-Intern_6839",
+    "sig": "gi|project controls intern"
+  },
+  "https://gi.wd1.myworkdayjobs.com/en-us/global_infrastructure/job/us--ny--new-york---32-old-slip/project-controls-intern_6837": {
+    "title": "Project Controls Intern",
+    "url": "https://gi.wd1.myworkdayjobs.com/en-US/Global_Infrastructure/job/US--NY--New-York---32-Old-Slip/Project-Controls-Intern_6837",
+    "sig": "gi|project controls intern"
+  },
+  "https://rockwellautomation.wd1.myworkdayjobs.com/en-us/external_rockwell_automation/job/united-states-of-america-mayfield-heights/spring-2027-co-op--embedded-software-engineer--january-2027---august-2027-_r26-3473-1": {
+    "title": "Co-op - Embedded Software Engineer - Jun - Dec 2027",
+    "url": "https://rockwellautomation.wd1.myworkdayjobs.com/en-US/external_rockwell_automation/job/United-States-of-America-Mayfield-Heights/Spring-2027-Co-op--Embedded-Software-Engineer--January-2027---August-2027-_R26-3473-1",
+    "sig": "rockwellautomation|coop embedded software engineer jun dec"
+  },
+  "https://kla.wd1.myworkdayjobs.com/en-us/ur/job/milpitas-ca/software-engineering-intern_2643462": {
+    "title": "Software Engineering Intern",
+    "url": "https://kla.wd1.myworkdayjobs.com/en-US/ur/job/Milpitas-CA/Software-Engineering-Intern_2643462",
+    "sig": "kla|software engineering intern"
+  },
+  "https://ncr.wd1.myworkdayjobs.com/en-us/ext_intern/job/atlanta-ga-usa/software-engineer-intern--_r0158553-2": {
+    "title": "Software Engineer Intern",
+    "url": "https://ncr.wd1.myworkdayjobs.com/en-US/ext_intern/job/ATLANTA-GA-USA/Software-Engineer-Intern--_R0158553-2",
+    "sig": "ncr|software engineer intern"
+  },
+  "https://lockheedmartin.eightfold.ai/careers/job/996477971944": {
+    "title": "Software Engineer - Intern",
+    "url": "https://lockheedmartin.eightfold.ai/careers/job/996477971944",
+    "sig": "lockheedmartin|software engineer intern"
+  },
+  "https://go.vansh.nyc/1tx": {
+    "title": "AI-Assisted Development Intern",
+    "url": "https://go.vansh.nyc/1Tx",
+    "sig": "capitalbluecross|ai assisted development intern"
+  },
+  "https://go.vansh.nyc/1tc": {
+    "title": "Cybersecurity Intern",
+    "url": "https://go.vansh.nyc/1TC",
+    "sig": "americowereinthisforlife|cybersecurity intern"
   }
 }
