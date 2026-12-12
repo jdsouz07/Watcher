@@ -16511,7 +16511,8 @@
   },
   "https://careers.jhuapl.edu/jobs/59843?icims=1": {
     "title": "Software Development Intern - Multi-Mission Planning Development",
-    "url": "https://careers.jhuapl.edu/jobs/59843?icims=1"
+    "url": "https://careers.jhuapl.edu/jobs/59843?icims=1",
+    "sig": "johnshopkinsappliedphysicslaboratory|software development intern multi mission planning development"
   },
   "https://careers.jhuapl.edu/jobs/59564?icims=1": {
     "title": "Software Developer Intern - Tactical System Prototyping and Deployment",
@@ -25375,12 +25376,12 @@
     "url": "https://jobs.smartrecruiters.com/RRSGroup/744000150509779"
   },
   "https://priceline.wd1.myworkdayjobs.com/en-us/priceline-collegehiring/job/new-york/software-engineering---full-stack--northeastern-co-op-_r5822": {
-    "title": "Software Engineering - Full Stack (Northeastern Co-op)",
+    "title": "Software Engineering - Full Stack - Northeastern Co-op",
     "url": "https://priceline.wd1.myworkdayjobs.com/en-US/priceline-collegehiring/job/New-York/Software-Engineering---Full-Stack--Northeastern-Co-op-_R5822",
     "sig": "priceline|software engineering full stack northeastern coop"
   },
   "https://priceline.wd1.myworkdayjobs.com/en-us/priceline-collegehiring/job/new-york/software-engineering---web-javascript--northeastern-co-op-_r5818": {
-    "title": "Software Engineering - Web/Javascript (Northeastern Co-op)",
+    "title": "Software Engineering - Web/Javascript - Northeastern Co-op",
     "url": "https://priceline.wd1.myworkdayjobs.com/en-US/priceline-collegehiring/job/New-York/Software-Engineering---Web-Javascript--Northeastern-Co-op-_R5818",
     "sig": "priceline|software engineering web javascript northeastern coop"
   },
@@ -26789,7 +26790,7 @@
   },
   "https://symbotic.wd504.myworkdayjobs.com/en-us/symbotic/job/usa-wilmington--ma---hq/software-engineer_r7963": {
     "title": "Intern- Software Engineer",
-    "url": "https://symbotic.wd504.myworkdayjobs.com/en-US/symbotic/job/USA-Wilmington--MA---HQ/Software-Engineer_R7963",
+    "url": "https://symbotic.wd504.myworkdayjobs.com/en-US/Symbotic/job/USA-Wilmington--MA---HQ/Software-Engineer_R7963",
     "sig": "symbotic|intern software engineer"
   },
   "https://symbotic.wd504.myworkdayjobs.com/en-us/symbotic/job/usa-wilmington--ma---hq/data-engineer_r7967": {
@@ -32199,9 +32200,9 @@
     "sig": "nordson|software intern"
   },
   "https://nordsonhcm.wd501.myworkdayjobs.com/en-us/nordsoncareers/job/usa---rhode-island---east-providence/intern--software-engineering-_req53006": {
-    "title": "Intern (Software Engineering)",
+    "title": "Intern - Software Engineering",
     "url": "https://nordsonhcm.wd501.myworkdayjobs.com/en-US/nordsoncareers/job/USA---Rhode-Island---East-Providence/Intern--Software-Engineering-_REQ53006",
-    "sig": "nordsonhcm|intern software engineering"
+    "sig": "nordson|intern software engineering"
   },
   "https://costar.wd1.myworkdayjobs.com/en-us/costar_campus/job/sunnyvale-us/embedded-software-engineering-intern_r39950": {
     "title": "Embedded Software Engineering Intern",
@@ -32291,63 +32292,63 @@
         "since": "2026-10-01",
         "ats": "greenhouse",
         "token": "aquaticcapitalmanagement",
-        "ok": "2026-12-11",
+        "ok": "2026-12-12",
         "n": 9,
-        "nz": "2026-12-11"
+        "nz": "2026-12-12"
       },
       "Tudor Investment Group": {
         "since": "2026-10-01",
         "ats": "greenhouse",
         "token": "tudorgroup",
-        "ok": "2026-12-11",
+        "ok": "2026-12-12",
         "n": 5,
-        "nz": "2026-12-11"
+        "nz": "2026-12-12"
       },
       "Blackedge Capital": {
         "since": "2026-10-01",
         "ats": "greenhouse",
         "token": "blackedgecapital",
-        "ok": "2026-12-11",
+        "ok": "2026-12-12",
         "n": 2,
-        "nz": "2026-12-11"
+        "nz": "2026-12-12"
       },
       "Akuna Capital": {
         "since": "2026-10-01",
         "ats": "greenhouse",
         "token": "akunacapital",
-        "ok": "2026-12-11",
+        "ok": "2026-12-12",
         "n": 32,
-        "nz": "2026-12-11"
+        "nz": "2026-12-12"
       },
       "Hudson River Trading": {
         "since": "2026-10-01",
         "ats": "greenhouse",
         "token": "wehrtyou",
-        "ok": "2026-12-11",
-        "n": 83,
-        "nz": "2026-12-11"
+        "ok": "2026-12-12",
+        "n": 84,
+        "nz": "2026-12-12"
       },
       "Optiver (US)": {
         "since": "2026-10-01",
         "ats": "greenhouse",
         "token": "optiverus",
-        "ok": "2026-12-11",
-        "n": 135,
-        "nz": "2026-12-11"
+        "ok": "2026-12-12",
+        "n": 138,
+        "nz": "2026-12-12"
       },
       "Optiver (Campus)": {
         "since": "2026-10-01",
         "ats": "greenhouse",
         "token": "optiverprivate",
-        "ok": "2026-12-11",
+        "ok": "2026-12-12",
         "n": 7,
-        "nz": "2026-12-11"
+        "nz": "2026-12-12"
       },
       "Walleye (Quantic)": {
         "since": "2026-10-01",
         "ats": "greenhouse",
         "token": "walleyecapital-external-students",
-        "ok": "2026-12-11",
+        "ok": "2026-12-12",
         "n": 0,
         "nz": "2026-12-04"
       },
@@ -32355,17 +32356,17 @@
         "since": "2026-10-01",
         "ats": "greenhouse",
         "token": "transmarketgroup",
-        "ok": "2026-12-11",
+        "ok": "2026-12-12",
         "n": 17,
-        "nz": "2026-12-11"
+        "nz": "2026-12-12"
       },
       "Ansatz Capital": {
         "since": "2026-10-01",
         "ats": "lever",
         "token": "ansatzcapital",
-        "ok": "2026-12-11",
+        "ok": "2026-12-12",
         "n": 5,
-        "nz": "2026-12-11"
+        "nz": "2026-12-12"
       },
       "HAP Capital": {
         "since": "2026-10-01",
@@ -32415,78 +32416,78 @@
       "Amazon (AWS / Robotics / all)": {
         "since": "2026-10-01",
         "ats": "amazon",
-        "ok": "2026-12-11",
-        "n": 499,
-        "nz": "2026-12-11"
+        "ok": "2026-12-12",
+        "n": 502,
+        "nz": "2026-12-12"
       },
       "OpenAI": {
         "since": "2026-10-01",
         "ats": "ashby",
         "token": "openai",
-        "ok": "2026-12-11",
-        "n": 904,
-        "nz": "2026-12-11"
+        "ok": "2026-12-12",
+        "n": 905,
+        "nz": "2026-12-12"
       },
       "Anthropic": {
         "since": "2026-10-01",
         "ats": "greenhouse",
         "token": "anthropic",
-        "ok": "2026-12-11",
-        "n": 704,
-        "nz": "2026-12-11"
+        "ok": "2026-12-12",
+        "n": 718,
+        "nz": "2026-12-12"
       },
       "Databricks": {
         "since": "2026-10-01",
         "ats": "greenhouse",
         "token": "databricks",
-        "ok": "2026-12-11",
-        "n": 809,
-        "nz": "2026-12-11"
+        "ok": "2026-12-12",
+        "n": 802,
+        "nz": "2026-12-12"
       },
       "Page: Microsoft Careers": {
         "since": "2026-10-01",
         "ats": "pagewatch",
-        "ok": "2026-12-11",
+        "ok": "2026-12-12",
         "n": 1,
-        "nz": "2026-12-11"
+        "nz": "2026-12-12"
       },
       "Anduril": {
         "since": "2026-10-01",
         "ats": "greenhouse",
         "token": "andurilindustries",
-        "ok": "2026-12-11",
-        "n": 2644,
-        "nz": "2026-12-11"
+        "ok": "2026-12-12",
+        "n": 2635,
+        "nz": "2026-12-12"
       },
       "Palantir": {
         "since": "2026-10-01",
         "ats": "lever",
         "token": "palantir",
-        "ok": "2026-12-11",
+        "ok": "2026-12-12",
         "n": 309,
-        "nz": "2026-12-11"
+        "nz": "2026-12-12"
       },
       "Shield AI": {
         "since": "2026-10-01",
         "ats": "lever",
         "token": "shieldai",
-        "ok": "2026-12-11",
+        "ok": "2026-12-12",
         "n": 0,
         "nz": "2026-11-13"
       },
       "Page: Lockheed Martin (search)": {
         "since": "2026-10-01",
         "ats": "pagewatch",
-        "ok": "2026-12-11",
+        "ok": "2026-12-12",
         "n": 1,
-        "nz": "2026-12-11"
+        "nz": "2026-12-12"
       },
       "Page: L3Harris (new grads & interns)": {
         "since": "2026-10-01",
         "ats": "pagewatch",
-        "ok": "2026-12-11",
+        "ok": "2026-12-12",
         "n": 1,
-        "nz": "2026-12-11"
+        "nz": "2026-12-12"
       },
       "Page: Leidos careers": {
         "since": "2026-10-01",
@@ -32497,9 +32498,9 @@
       "Page: Booz Allen careers": {
         "since": "2026-10-01",
         "ats": "pagewatch",
-        "ok": "2026-12-11",
+        "ok": "2026-12-12",
         "n": 1,
-        "nz": "2026-12-11"
+        "nz": "2026-12-12"
       },
       "Page: General Dynamics Mission Systems": {
         "since": "2026-10-01",
@@ -32510,32 +32511,32 @@
       "Page: GTRI student assistant roles": {
         "since": "2026-10-01",
         "ats": "pagewatch",
-        "ok": "2026-12-11",
+        "ok": "2026-12-12",
         "n": 1,
-        "nz": "2026-12-11"
+        "nz": "2026-12-12"
       },
       "Flow Traders": {
         "since": "2026-10-01",
         "ats": "greenhouse",
         "token": "flowtraders",
-        "ok": "2026-12-11",
-        "n": 41,
-        "nz": "2026-12-11"
+        "ok": "2026-12-12",
+        "n": 43,
+        "nz": "2026-12-12"
       },
       "IMC Trading": {
         "since": "2026-10-01",
         "ats": "greenhouse",
         "token": "imc",
-        "ok": "2026-12-11",
+        "ok": "2026-12-12",
         "n": 138,
-        "nz": "2026-12-11"
+        "nz": "2026-12-12"
       },
       "AUTO-DISCOVER (all boards found in trackers)": {
         "since": "2026-10-01",
         "ats": "autodiscover",
-        "ok": "2026-12-11",
-        "n": 71705,
-        "nz": "2026-12-11"
+        "ok": "2026-12-12",
+        "n": 71371,
+        "nz": "2026-12-12"
       },
       "USAJOBS (NASA / DOE labs / NSA / federal research)": {
         "since": "2026-10-01",
@@ -32546,37 +32547,37 @@
       "Tracker: sndsh404 Summer2027 (quant-heavy)": {
         "since": "2026-10-01",
         "ats": "github_md",
-        "ok": "2026-12-11",
+        "ok": "2026-12-12",
         "n": 137,
-        "nz": "2026-12-11"
+        "nz": "2026-12-12"
       },
       "Tracker: speedyapply 2027 SWE (US)": {
         "since": "2026-10-01",
         "ats": "github_md",
-        "ok": "2026-12-11",
-        "n": 776,
-        "nz": "2026-12-11"
+        "ok": "2026-12-12",
+        "n": 769,
+        "nz": "2026-12-12"
       },
       "Tracker: vanshb03 Summer2027": {
         "since": "2026-10-01",
         "ats": "github_json",
-        "ok": "2026-12-11",
-        "n": 2252,
-        "nz": "2026-12-11"
+        "ok": "2026-12-12",
+        "n": 2266,
+        "nz": "2026-12-12"
       },
       "Tracker: SimplifyJobs Summer2027 (Simplify + Pitt CSC)": {
         "since": "2026-10-01",
         "ats": "github_json",
-        "ok": "2026-12-11",
-        "n": 2099,
-        "nz": "2026-12-11"
+        "ok": "2026-12-12",
+        "n": 2113,
+        "nz": "2026-12-12"
       },
       "Tracker: NUFT Quant (auto-discovers open boards)": {
         "since": "2026-10-01",
         "ats": "nuft",
-        "ok": "2026-12-11",
+        "ok": "2026-12-12",
         "n": 114,
-        "nz": "2026-12-11"
+        "nz": "2026-12-12"
       },
       "Startup: YC events": {
         "since": "2026-10-01",
@@ -32587,17 +32588,17 @@
       "Trackers: underclassmen + research programs (zapplyjobs, JGCL)": {
         "since": "2026-10-01",
         "ats": "github_md",
-        "ok": "2026-12-11",
+        "ok": "2026-12-12",
         "n": 5,
-        "nz": "2026-12-11"
+        "nz": "2026-12-12"
       },
       "Da Vinci Derivatives (Amsterdam quant)": {
         "since": "2026-10-01",
         "ats": "greenhouse",
         "token": "davinciderivatives",
-        "ok": "2026-12-11",
+        "ok": "2026-12-12",
         "n": 16,
-        "nz": "2026-12-11"
+        "nz": "2026-12-12"
       },
       "Bessemer Fellows (relaunch detector)": {
         "since": "2026-10-01",
@@ -32610,9 +32611,9 @@
         "since": "2026-10-01",
         "ats": "ashby",
         "token": "kleinerperkinsfellows",
-        "ok": "2026-12-11",
+        "ok": "2026-12-12",
         "n": 3,
-        "nz": "2026-12-11"
+        "nz": "2026-12-12"
       },
       "zapplyjobs research internships tracker": {
         "since": "2026-10-01",
@@ -32623,135 +32624,135 @@
       "underclassmen opportunities (deadlines)": {
         "since": "2026-10-01",
         "ats": "github_md",
-        "ok": "2026-12-11",
+        "ok": "2026-12-12",
         "n": 134,
-        "nz": "2026-12-11"
+        "nz": "2026-12-12"
       },
       "Quant: 3Red Partners": {
         "since": "2026-10-01",
         "ats": "greenhouse",
         "token": "3redpartners",
-        "ok": "2026-12-11",
+        "ok": "2026-12-12",
         "n": 5,
-        "nz": "2026-12-11"
+        "nz": "2026-12-12"
       },
       "Quant: AQR": {
         "since": "2026-10-01",
         "ats": "greenhouse",
         "token": "aqr",
-        "ok": "2026-12-11",
-        "n": 48,
-        "nz": "2026-12-11"
+        "ok": "2026-12-12",
+        "n": 49,
+        "nz": "2026-12-12"
       },
       "Quant: Belvedere Trading": {
         "since": "2026-10-01",
         "ats": "lever",
         "token": "belvederetrading",
-        "ok": "2026-12-11",
+        "ok": "2026-12-12",
         "n": 10,
-        "nz": "2026-12-11"
+        "nz": "2026-12-12"
       },
       "Quant: Chicago Trading (CTC)": {
         "since": "2026-10-01",
         "ats": "greenhouse",
         "token": "chicagotrading",
-        "ok": "2026-12-11",
+        "ok": "2026-12-12",
         "n": 20,
-        "nz": "2026-12-11"
+        "nz": "2026-12-12"
       },
       "Quant: DRW": {
         "since": "2026-10-01",
         "ats": "greenhouse",
         "token": "drweng",
-        "ok": "2026-12-11",
-        "n": 143,
-        "nz": "2026-12-11"
+        "ok": "2026-12-12",
+        "n": 144,
+        "nz": "2026-12-12"
       },
       "Quant: DV Trading": {
         "since": "2026-10-01",
         "ats": "greenhouse",
         "token": "dvtrading",
-        "ok": "2026-12-11",
+        "ok": "2026-12-12",
         "n": 66,
-        "nz": "2026-12-11"
+        "nz": "2026-12-12"
       },
       "Quant: ExodusPoint": {
         "since": "2026-10-01",
         "ats": "greenhouse",
         "token": "exoduspoint",
-        "ok": "2026-12-11",
+        "ok": "2026-12-12",
         "n": 4,
-        "nz": "2026-12-11"
+        "nz": "2026-12-12"
       },
       "Quant: Five Rings": {
         "since": "2026-10-01",
         "ats": "greenhouse",
         "token": "fiveringsllc",
-        "ok": "2026-12-11",
+        "ok": "2026-12-12",
         "n": 21,
-        "nz": "2026-12-11"
+        "nz": "2026-12-12"
       },
       "Quant: GSA Capital": {
         "since": "2026-10-01",
         "ats": "greenhouse",
         "token": "gsacapital",
-        "ok": "2026-12-11",
+        "ok": "2026-12-12",
         "n": 10,
-        "nz": "2026-12-11"
+        "nz": "2026-12-12"
       },
       "Quant: Geneva Trading": {
         "since": "2026-10-01",
         "ats": "greenhouse",
         "token": "genevatrading",
-        "ok": "2026-12-11",
+        "ok": "2026-12-12",
         "n": 10,
-        "nz": "2026-12-11"
+        "nz": "2026-12-12"
       },
       "Quant: Grasshopper": {
         "since": "2026-10-01",
         "ats": "greenhouse",
         "token": "grasshopperasia",
-        "ok": "2026-12-11",
+        "ok": "2026-12-12",
         "n": 4,
-        "nz": "2026-12-11"
+        "nz": "2026-12-12"
       },
       "Quant: Jane Street": {
         "since": "2026-10-01",
         "ats": "greenhouse",
         "token": "janestreet",
-        "ok": "2026-12-11",
+        "ok": "2026-12-12",
         "n": 220,
-        "nz": "2026-12-11"
+        "nz": "2026-12-12"
       },
       "Quant: Jump Trading": {
         "since": "2026-10-01",
         "ats": "greenhouse",
         "token": "jumptrading",
-        "ok": "2026-12-11",
-        "n": 74,
-        "nz": "2026-12-11"
+        "ok": "2026-12-12",
+        "n": 71,
+        "nz": "2026-12-12"
       },
       "Quant: Mako Trading": {
         "since": "2026-10-01",
         "ats": "greenhouse",
         "token": "mako",
-        "ok": "2026-12-11",
+        "ok": "2026-12-12",
         "n": 3,
-        "nz": "2026-12-11"
+        "nz": "2026-12-12"
       },
       "Quant: Man Group": {
         "since": "2026-10-01",
         "ats": "greenhouse",
         "token": "mangroup",
-        "ok": "2026-12-11",
+        "ok": "2026-12-12",
         "n": 55,
-        "nz": "2026-12-11"
+        "nz": "2026-12-12"
       },
       "Quant: Marshall Wace": {
         "since": "2026-10-01",
         "ats": "greenhouse",
         "token": "marshallwace",
-        "ok": "2026-12-11",
+        "ok": "2026-12-12",
         "n": 0,
         "nz": "2026-11-10"
       },
@@ -32759,9 +32760,9 @@
         "since": "2026-10-01",
         "ats": "ashby",
         "token": "old-mission-capital",
-        "ok": "2026-12-11",
+        "ok": "2026-12-12",
         "n": 38,
-        "nz": "2026-12-11"
+        "nz": "2026-12-12"
       },
       "Quant: Optiver": {
         "since": "2026-10-01",
@@ -32774,73 +32775,73 @@
         "since": "2026-10-01",
         "ats": "greenhouse",
         "token": "pdtpartners",
-        "ok": "2026-12-11",
+        "ok": "2026-12-12",
         "n": 15,
-        "nz": "2026-12-11"
+        "nz": "2026-12-12"
       },
       "Quant: Point72 / Cubist": {
         "since": "2026-10-01",
         "ats": "greenhouse",
         "token": "point72",
-        "ok": "2026-12-11",
+        "ok": "2026-12-12",
         "n": 199,
-        "nz": "2026-12-11"
+        "nz": "2026-12-12"
       },
       "Quant: Qube RT": {
         "since": "2026-10-01",
         "ats": "greenhouse",
         "token": "quberesearchandtechnologies",
-        "ok": "2026-12-11",
-        "n": 212,
-        "nz": "2026-12-11"
+        "ok": "2026-12-12",
+        "n": 211,
+        "nz": "2026-12-12"
       },
       "Quant: Schonfeld": {
         "since": "2026-10-01",
         "ats": "greenhouse",
         "token": "schonfeld",
-        "ok": "2026-12-11",
+        "ok": "2026-12-12",
         "n": 64,
-        "nz": "2026-12-11"
+        "nz": "2026-12-12"
       },
       "Quant: Squarepoint": {
         "since": "2026-10-01",
         "ats": "greenhouse",
         "token": "squarepointcapital",
-        "ok": "2026-12-11",
+        "ok": "2026-12-12",
         "n": 86,
-        "nz": "2026-12-11"
+        "nz": "2026-12-12"
       },
       "Quant: Tower Research": {
         "since": "2026-10-01",
         "ats": "greenhouse",
         "token": "towerresearchcapital",
-        "ok": "2026-12-11",
+        "ok": "2026-12-12",
         "n": 90,
-        "nz": "2026-12-11"
+        "nz": "2026-12-12"
       },
       "Quant: Vatic Labs": {
         "since": "2026-10-01",
         "ats": "greenhouse",
         "token": "vaticlabs",
-        "ok": "2026-12-11",
+        "ok": "2026-12-12",
         "n": 4,
-        "nz": "2026-12-11"
+        "nz": "2026-12-12"
       },
       "Quant: Virtu": {
         "since": "2026-10-01",
         "ats": "greenhouse",
         "token": "virtu",
-        "ok": "2026-12-11",
+        "ok": "2026-12-12",
         "n": 39,
-        "nz": "2026-12-11"
+        "nz": "2026-12-12"
       },
       "Quant: Voloridge": {
         "since": "2026-10-01",
         "ats": "greenhouse",
         "token": "voloridgeinvestmentmanagement",
-        "ok": "2026-12-11",
+        "ok": "2026-12-12",
         "n": 8,
-        "nz": "2026-12-11"
+        "nz": "2026-12-12"
       },
       "Quant: Walleye": {
         "since": "2026-10-01",
@@ -32853,33 +32854,33 @@
         "since": "2026-10-01",
         "ats": "greenhouse",
         "token": "weissassetmanagement",
-        "ok": "2026-12-11",
+        "ok": "2026-12-12",
         "n": 3,
-        "nz": "2026-12-11"
+        "nz": "2026-12-12"
       },
       "Quant: WorldQuant": {
         "since": "2026-10-01",
         "ats": "greenhouse",
         "token": "worldquant",
-        "ok": "2026-12-11",
+        "ok": "2026-12-12",
         "n": 81,
-        "nz": "2026-12-11"
+        "nz": "2026-12-12"
       },
       "Quant: HRT (talent community)": {
         "since": "2026-10-01",
         "ats": "greenhouse",
         "token": "hrttalentcommunity",
-        "ok": "2026-12-11",
+        "ok": "2026-12-12",
         "n": 3,
-        "nz": "2026-12-11"
+        "nz": "2026-12-12"
       },
       "Quant: XTX Markets": {
         "since": "2026-10-01",
         "ats": "greenhouse",
         "token": "xtxmarketstechnologies",
-        "ok": "2026-12-11",
+        "ok": "2026-12-12",
         "n": 8,
-        "nz": "2026-12-11"
+        "nz": "2026-12-12"
       },
       "Quant SPA: Balyasny": {
         "since": "2026-10-01",
@@ -32920,23 +32921,23 @@
       "Quant SPA: Peak6": {
         "since": "2026-10-01",
         "ats": "pagewatch",
-        "ok": "2026-12-11",
+        "ok": "2026-12-12",
         "n": 1,
-        "nz": "2026-12-11"
+        "nz": "2026-12-12"
       },
       "Quant SPA: Group One Trading": {
         "since": "2026-10-01",
         "ats": "pagewatch",
-        "ok": "2026-12-11",
+        "ok": "2026-12-12",
         "n": 1,
-        "nz": "2026-12-11"
+        "nz": "2026-12-12"
       },
       "Quant SPA: Wolverine Trading": {
         "since": "2026-10-01",
         "ats": "pagewatch",
-        "ok": "2026-12-11",
+        "ok": "2026-12-12",
         "n": 1,
-        "nz": "2026-12-11"
+        "nz": "2026-12-12"
       },
       "Quant SPA: Maven Securities": {
         "since": "2026-10-01",
@@ -32953,16 +32954,16 @@
       "Quant SPA: GTS": {
         "since": "2026-10-01",
         "ats": "pagewatch",
-        "ok": "2026-12-11",
+        "ok": "2026-12-12",
         "n": 1,
-        "nz": "2026-12-11"
+        "nz": "2026-12-12"
       },
       "Quant SPA: Bridgewater": {
         "since": "2026-10-01",
         "ats": "pagewatch",
-        "ok": "2026-12-11",
+        "ok": "2026-12-12",
         "n": 1,
-        "nz": "2026-12-11"
+        "nz": "2026-12-12"
       },
       "Quant SPA: Allston Trading": {
         "since": "2026-10-01",
@@ -32994,39 +32995,39 @@
       "Quant SPA: Headlands Tech": {
         "since": "2026-10-01",
         "ats": "pagewatch",
-        "ok": "2026-12-11",
+        "ok": "2026-12-12",
         "n": 1,
-        "nz": "2026-12-11"
+        "nz": "2026-12-12"
       },
       "Quant SPA: Cumberland (DRW)": {
         "since": "2026-10-01",
         "ats": "pagewatch",
-        "ok": "2026-12-11",
+        "ok": "2026-12-12",
         "n": 1,
-        "nz": "2026-12-11"
+        "nz": "2026-12-12"
       },
       "Quant SPA: Wintermute": {
         "since": "2026-10-01",
         "ats": "pagewatch",
-        "ok": "2026-12-11",
+        "ok": "2026-12-12",
         "n": 1,
-        "nz": "2026-12-11"
+        "nz": "2026-12-12"
       },
       "Quant/Tech: Simplex Trading": {
         "since": "2026-10-01",
         "ats": "greenhouse",
         "token": "simplextrading",
-        "ok": "2026-12-11",
-        "n": 6,
-        "nz": "2026-12-11"
+        "ok": "2026-12-12",
+        "n": 5,
+        "nz": "2026-12-12"
       },
       "Quant/Tech: Winton": {
         "since": "2026-10-01",
         "ats": "greenhouse",
         "token": "winton",
-        "ok": "2026-12-11",
+        "ok": "2026-12-12",
         "n": 9,
-        "nz": "2026-12-11"
+        "nz": "2026-12-12"
       },
       "Startup: Apollo": {
         "since": "2026-10-01",
@@ -33042,128 +33043,128 @@
         "since": "2026-10-01",
         "ats": "lever",
         "token": "ambergroup",
-        "ok": "2026-12-11",
+        "ok": "2026-12-12",
         "n": 3,
-        "nz": "2026-12-11"
+        "nz": "2026-12-12"
       },
       "Quant/Tech: Galaxy": {
         "since": "2026-10-01",
         "ats": "greenhouse",
         "token": "galaxydigitalservices",
-        "ok": "2026-12-11",
-        "n": 58,
-        "nz": "2026-12-11"
+        "ok": "2026-12-12",
+        "n": 59,
+        "nz": "2026-12-12"
       },
       "Quant/Tech: B2C2": {
         "since": "2026-10-01",
         "ats": "greenhouse",
         "token": "b2c2",
-        "ok": "2026-12-11",
+        "ok": "2026-12-12",
         "n": 3,
-        "nz": "2026-12-11"
+        "nz": "2026-12-12"
       },
       "Quant/Tech: Keyrock": {
         "since": "2026-10-01",
         "ats": "ashby",
         "token": "keyrock",
-        "ok": "2026-12-11",
+        "ok": "2026-12-12",
         "n": 14,
-        "nz": "2026-12-11"
+        "nz": "2026-12-12"
       },
       "Startup: Kraken": {
         "since": "2026-10-01",
         "ats": "ashby",
         "token": "kraken.com",
-        "ok": "2026-12-11",
-        "n": 45,
-        "nz": "2026-12-11"
+        "ok": "2026-12-12",
+        "n": 46,
+        "nz": "2026-12-12"
       },
       "Startup: Ramp": {
         "since": "2026-10-01",
         "ats": "ashby",
         "token": "ramp",
-        "ok": "2026-12-11",
+        "ok": "2026-12-12",
         "n": 185,
-        "nz": "2026-12-11"
+        "nz": "2026-12-12"
       },
       "Quant/Tech: Modal Labs": {
         "since": "2026-10-01",
         "ats": "ashby",
         "token": "modal",
-        "ok": "2026-12-11",
+        "ok": "2026-12-12",
         "n": 63,
-        "nz": "2026-12-11"
+        "nz": "2026-12-12"
       },
       "Startup: Robinhood": {
         "since": "2026-10-01",
         "ats": "greenhouse",
         "token": "robinhood",
-        "ok": "2026-12-11",
+        "ok": "2026-12-12",
         "n": 188,
-        "nz": "2026-12-11"
+        "nz": "2026-12-12"
       },
       "Quant/Tech: Scale AI": {
         "since": "2026-10-01",
         "ats": "greenhouse",
         "token": "scaleai",
-        "ok": "2026-12-11",
+        "ok": "2026-12-12",
         "n": 162,
-        "nz": "2026-12-11"
+        "nz": "2026-12-12"
       },
       "Quant/Tech: Anyscale": {
         "since": "2026-10-01",
         "ats": "ashby",
         "token": "anyscale",
-        "ok": "2026-12-11",
+        "ok": "2026-12-12",
         "n": 24,
-        "nz": "2026-12-11"
+        "nz": "2026-12-12"
       },
       "Startup: Brex": {
         "since": "2026-10-01",
         "ats": "greenhouse",
         "token": "brex",
-        "ok": "2026-12-11",
-        "n": 278,
-        "nz": "2026-12-11"
+        "ok": "2026-12-12",
+        "n": 285,
+        "nz": "2026-12-12"
       },
       "Quant/Tech: Cohere": {
         "since": "2026-10-01",
         "ats": "ashby",
         "token": "cohere",
-        "ok": "2026-12-11",
-        "n": 109,
-        "nz": "2026-12-11"
+        "ok": "2026-12-12",
+        "n": 114,
+        "nz": "2026-12-12"
       },
       "Startup: Sierra": {
         "since": "2026-10-01",
         "ats": "ashby",
         "token": "sierra",
-        "ok": "2026-12-11",
-        "n": 198,
-        "nz": "2026-12-11"
+        "ok": "2026-12-12",
+        "n": 201,
+        "nz": "2026-12-12"
       },
       "Startup: Notion": {
         "since": "2026-10-01",
         "ats": "ashby",
         "token": "notion",
-        "ok": "2026-12-11",
+        "ok": "2026-12-12",
         "n": 172,
-        "nz": "2026-12-11"
+        "nz": "2026-12-12"
       },
       "Startup: Vercel": {
         "since": "2026-10-01",
         "ats": "greenhouse",
         "token": "vercel",
-        "ok": "2026-12-11",
-        "n": 78,
-        "nz": "2026-12-11"
+        "ok": "2026-12-12",
+        "n": 77,
+        "nz": "2026-12-12"
       },
       "Firm SPA: Goldman Sachs": {
         "since": "2026-10-01",
         "ats": "pagewatch",
-        "ok": "2026-12-11",
+        "ok": "2026-12-12",
         "n": 1,
-        "nz": "2026-12-11"
+        "nz": "2026-12-12"
       },
       "Firm SPA: Bloomberg": {
         "since": "2026-10-01",
@@ -33174,9 +33175,9 @@
       "Firm SPA: Capital One": {
         "since": "2026-10-01",
         "ats": "pagewatch",
-        "ok": "2026-12-11",
+        "ok": "2026-12-12",
         "n": 1,
-        "nz": "2026-12-11"
+        "nz": "2026-12-12"
       },
       "Firm SPA: BlackRock": {
         "since": "2026-10-01",
@@ -33187,9 +33188,9 @@
       "Firm SPA: Apollo Global": {
         "since": "2026-10-01",
         "ats": "pagewatch",
-        "ok": "2026-12-11",
+        "ok": "2026-12-12",
         "n": 1,
-        "nz": "2026-12-11"
+        "nz": "2026-12-12"
       },
       "Firm SPA: RBC Capital Markets": {
         "since": "2026-10-01",
@@ -33200,117 +33201,117 @@
       "Firm SPA: Salesforce Futureforce": {
         "since": "2026-10-01",
         "ats": "pagewatch",
-        "ok": "2026-12-11",
+        "ok": "2026-12-12",
         "n": 1,
-        "nz": "2026-12-11"
+        "nz": "2026-12-12"
       },
       "Quant: Gelber Group": {
         "since": "2026-10-01",
         "ats": "greenhouse",
         "token": "gelbergroup",
-        "ok": "2026-12-11",
+        "ok": "2026-12-12",
         "n": 14,
-        "nz": "2026-12-11"
+        "nz": "2026-12-12"
       },
       "Quant: Radix Trading": {
         "since": "2026-10-01",
         "ats": "greenhouse",
         "token": "radixuniversity",
-        "ok": "2026-12-11",
+        "ok": "2026-12-12",
         "n": 3,
-        "nz": "2026-12-11"
+        "nz": "2026-12-12"
       },
       "Quant: Valkyrie Trading": {
         "since": "2026-10-01",
         "ats": "lever",
         "token": "valkyrietrading",
-        "ok": "2026-12-11",
+        "ok": "2026-12-12",
         "n": 4,
-        "nz": "2026-12-11"
+        "nz": "2026-12-12"
       },
       "Quant: Headlands Technologies": {
         "since": "2026-10-01",
         "ats": "greenhouse",
         "token": "headlandstechnologiesllc",
-        "ok": "2026-12-11",
+        "ok": "2026-12-12",
         "n": 8,
-        "nz": "2026-12-11"
+        "nz": "2026-12-12"
       },
       "Quant: Maven Securities": {
         "since": "2026-10-01",
         "ats": "greenhouse",
         "token": "mavensecuritiesholdingltd",
-        "ok": "2026-12-11",
+        "ok": "2026-12-12",
         "n": 33,
-        "nz": "2026-12-11"
+        "nz": "2026-12-12"
       },
       "Quant: Eagle Seven": {
         "since": "2026-10-01",
         "ats": "workable",
         "token": "eagle-seven",
-        "ok": "2026-12-11",
+        "ok": "2026-12-12",
         "n": 6,
-        "nz": "2026-12-11"
+        "nz": "2026-12-12"
       },
       "Quant: Xantium": {
         "since": "2026-10-01",
         "ats": "greenhouse",
         "token": "xantium",
-        "ok": "2026-12-11",
+        "ok": "2026-12-12",
         "n": 10,
-        "nz": "2026-12-11"
+        "nz": "2026-12-12"
       },
       "Quant: Seven Research": {
         "since": "2026-10-01",
         "ats": "greenhouse",
         "token": "sevenresearch",
-        "ok": "2026-12-11",
+        "ok": "2026-12-12",
         "n": 16,
-        "nz": "2026-12-11"
+        "nz": "2026-12-12"
       },
       "Quant: Bracebridge Capital": {
         "since": "2026-10-01",
         "ats": "greenhouse",
         "token": "bracebridgecapital",
-        "ok": "2026-12-11",
+        "ok": "2026-12-12",
         "n": 1,
-        "nz": "2026-12-11"
+        "nz": "2026-12-12"
       },
       "Quant: Numerai": {
         "since": "2026-10-01",
         "ats": "workable",
         "token": "numerai",
-        "ok": "2026-12-11",
+        "ok": "2026-12-12",
         "n": 0
       },
       "Quant: Universa": {
         "since": "2026-10-01",
         "ats": "workable",
         "token": "universa",
-        "ok": "2026-12-11",
+        "ok": "2026-12-12",
         "n": 0
       },
       "Quant: Tanius Technology": {
         "since": "2026-10-01",
         "ats": "greenhouse",
         "token": "tanius",
-        "ok": "2026-12-11",
+        "ok": "2026-12-12",
         "n": 8,
-        "nz": "2026-12-11"
+        "nz": "2026-12-12"
       },
       "Quant: tastytrade (IG US)": {
         "since": "2026-10-01",
         "ats": "greenhouse",
         "token": "tastytrade",
-        "ok": "2026-12-11",
+        "ok": "2026-12-12",
         "n": 19,
-        "nz": "2026-12-11"
+        "nz": "2026-12-12"
       },
       "Quant: Gelber Group (Handshake board)": {
         "since": "2026-10-01",
         "ats": "greenhouse",
         "token": "gelberhandshake",
-        "ok": "2026-12-11",
+        "ok": "2026-12-12",
         "n": 0,
         "nz": "2026-12-07"
       },
@@ -33318,17 +33319,17 @@
         "since": "2026-10-01",
         "ats": "greenhouse",
         "token": "quadraturecapital",
-        "ok": "2026-12-11",
+        "ok": "2026-12-12",
         "n": 3,
-        "nz": "2026-12-11"
+        "nz": "2026-12-12"
       },
       "Quant: Capula Investment Management": {
         "since": "2026-10-01",
         "ats": "workable",
         "token": "capula-investment-management-ltd",
-        "ok": "2026-12-11",
+        "ok": "2026-12-12",
         "n": 17,
-        "nz": "2026-12-11"
+        "nz": "2026-12-12"
       },
       "Quant: BlueCrest Capital Management": {
         "since": "2026-10-01",
@@ -33344,204 +33345,204 @@
         "since": "2026-10-01",
         "ats": "greenhouse",
         "token": "cfm",
-        "ok": "2026-12-11",
+        "ok": "2026-12-12",
         "n": 9,
-        "nz": "2026-12-11"
+        "nz": "2026-12-12"
       },
       "Quant: OxFORD Asset Management": {
         "since": "2026-10-01",
         "ats": "greenhouse",
         "token": "oxam",
-        "ok": "2026-12-11",
+        "ok": "2026-12-12",
         "n": 0
       },
       "Quant: Smarkets": {
         "since": "2026-10-01",
         "ats": "ashby",
         "token": "smarkets",
-        "ok": "2026-12-11",
+        "ok": "2026-12-12",
         "n": 7,
-        "nz": "2026-12-11"
+        "nz": "2026-12-12"
       },
       "Quant: Wintermute": {
         "since": "2026-10-01",
         "ats": "lever",
         "token": "wintermute-trading",
-        "ok": "2026-12-11",
+        "ok": "2026-12-12",
         "n": 21,
-        "nz": "2026-12-11"
+        "nz": "2026-12-12"
       },
       "Quant: GSR": {
         "since": "2026-10-01",
         "ats": "greenhouse",
         "token": "gsrmarkets",
-        "ok": "2026-12-11",
+        "ok": "2026-12-12",
         "n": 8,
-        "nz": "2026-12-11"
+        "nz": "2026-12-12"
       },
       "Quant: Maverick Derivatives": {
         "since": "2026-10-01",
         "ats": "greenhouse",
         "token": "maverickderivatives",
-        "ok": "2026-12-11",
+        "ok": "2026-12-12",
         "n": 3,
-        "nz": "2026-12-11"
+        "nz": "2026-12-12"
       },
       "Quant: Tibra Capital": {
         "since": "2026-10-01",
         "ats": "workable",
         "token": "tibra",
-        "ok": "2026-12-11",
+        "ok": "2026-12-12",
         "n": 0
       },
       "Quant: Wincent": {
         "since": "2026-10-01",
         "ats": "ashby",
         "token": "wincent",
-        "ok": "2026-12-11",
+        "ok": "2026-12-12",
         "n": 14,
-        "nz": "2026-12-11"
+        "nz": "2026-12-12"
       },
       "Quant: FalconX": {
         "since": "2026-10-01",
         "ats": "greenhouse",
         "token": "falconx",
-        "ok": "2026-12-11",
-        "n": 19,
-        "nz": "2026-12-11"
+        "ok": "2026-12-12",
+        "n": 20,
+        "nz": "2026-12-12"
       },
       "Quant: Anchorage Digital": {
         "since": "2026-10-01",
         "ats": "lever",
         "token": "anchorage",
-        "ok": "2026-12-11",
+        "ok": "2026-12-12",
         "n": 10,
-        "nz": "2026-12-11"
+        "nz": "2026-12-12"
       },
       "Quant: Auros": {
         "since": "2026-10-01",
         "ats": "greenhouse",
         "token": "aurosglobal",
-        "ok": "2026-12-11",
+        "ok": "2026-12-12",
         "n": 3,
-        "nz": "2026-12-11"
+        "nz": "2026-12-12"
       },
       "Quant: Talos": {
         "since": "2026-10-01",
         "ats": "ashby",
         "token": "Talos-Trading",
-        "ok": "2026-12-11",
+        "ok": "2026-12-12",
         "n": 20,
-        "nz": "2026-12-11"
+        "nz": "2026-12-12"
       },
       "Quant: Gemini": {
         "since": "2026-10-01",
         "ats": "greenhouse",
         "token": "gemini",
-        "ok": "2026-12-11",
-        "n": 6,
-        "nz": "2026-12-11"
+        "ok": "2026-12-12",
+        "n": 5,
+        "nz": "2026-12-12"
       },
       "Quant: Polymarket": {
         "since": "2026-10-01",
         "ats": "ashby",
         "token": "polymarket",
-        "ok": "2026-12-11",
-        "n": 29,
-        "nz": "2026-12-11"
+        "ok": "2026-12-12",
+        "n": 28,
+        "nz": "2026-12-12"
       },
       "Quant: Gauntlet": {
         "since": "2026-10-01",
         "ats": "lever",
         "token": "gauntlet",
-        "ok": "2026-12-11",
+        "ok": "2026-12-12",
         "n": 4,
-        "nz": "2026-12-11"
+        "nz": "2026-12-12"
       },
       "Quant: Grayscale Investments": {
         "since": "2026-10-01",
         "ats": "greenhouse",
         "token": "grayscaleinvestments",
-        "ok": "2026-12-11",
+        "ok": "2026-12-12",
         "n": 4,
-        "nz": "2026-12-11"
+        "nz": "2026-12-12"
       },
       "Quant: Uniswap Labs": {
         "since": "2026-10-01",
         "ats": "ashby",
         "token": "uniswap",
-        "ok": "2026-12-11",
+        "ok": "2026-12-12",
         "n": 7,
-        "nz": "2026-12-11"
+        "nz": "2026-12-12"
       },
       "Quant: Engineers Gate": {
         "since": "2026-10-01",
         "ats": "greenhouse",
         "token": "engineersgate",
-        "ok": "2026-12-11",
+        "ok": "2026-12-12",
         "n": 9,
-        "nz": "2026-12-11"
+        "nz": "2026-12-12"
       },
       "Quant: Capstone Investment Advisors": {
         "since": "2026-10-01",
         "ats": "greenhouse",
         "token": "capstoneinvestmentadvisors",
-        "ok": "2026-12-11",
+        "ok": "2026-12-12",
         "n": 7,
-        "nz": "2026-12-11"
+        "nz": "2026-12-12"
       },
       "Quant: Graham Capital Management": {
         "since": "2026-10-01",
         "ats": "greenhouse",
         "token": "grahamcapitalmanagement",
-        "ok": "2026-12-11",
+        "ok": "2026-12-12",
         "n": 12,
-        "nz": "2026-12-11"
+        "nz": "2026-12-12"
       },
       "Quant: Quantbot Technologies": {
         "since": "2026-10-01",
         "ats": "greenhouse",
         "token": "quantbot-technologies",
-        "ok": "2026-12-11",
+        "ok": "2026-12-12",
         "n": 2,
-        "nz": "2026-12-11"
+        "nz": "2026-12-12"
       },
       "Quant: TGS Management": {
         "since": "2026-10-01",
         "ats": "lever",
         "token": "tgsmc",
-        "ok": "2026-12-11",
+        "ok": "2026-12-12",
         "n": 0
       },
       "Quant: Voleon Group": {
         "since": "2026-10-01",
         "ats": "ashby",
         "token": "voleon",
-        "ok": "2026-12-11",
-        "n": 63,
-        "nz": "2026-12-11"
+        "ok": "2026-12-12",
+        "n": 61,
+        "nz": "2026-12-12"
       },
       "Quant: Engelhart (incl. Trailstone)": {
         "since": "2026-10-01",
         "ats": "greenhouse",
         "token": "engelhart",
-        "ok": "2026-12-11",
+        "ok": "2026-12-12",
         "n": 7,
-        "nz": "2026-12-11"
+        "nz": "2026-12-12"
       },
       "Quant: Gridmatic": {
         "since": "2026-10-01",
         "ats": "greenhouse",
         "token": "gridmaticinc",
-        "ok": "2026-12-11",
-        "n": 10,
-        "nz": "2026-12-11"
+        "ok": "2026-12-12",
+        "n": 11,
+        "nz": "2026-12-12"
       },
       "Quant: Spearmint Energy": {
         "since": "2026-10-01",
         "ats": "greenhouse",
         "token": "spearmintenergy",
-        "ok": "2026-12-11",
+        "ok": "2026-12-12",
         "n": 0,
         "nz": "2026-10-26"
       },
@@ -33549,86 +33550,86 @@
         "since": "2026-10-01",
         "ats": "ashby",
         "token": "tyba",
-        "ok": "2026-12-11",
-        "n": 4,
-        "nz": "2026-12-11"
+        "ok": "2026-12-12",
+        "n": 3,
+        "nz": "2026-12-12"
       },
       "Quant: Habitat Energy": {
         "since": "2026-10-01",
         "ats": "workable",
         "token": "habitat-energy",
-        "ok": "2026-12-11",
+        "ok": "2026-12-12",
         "n": 10,
-        "nz": "2026-12-11"
+        "nz": "2026-12-12"
       },
       "Quant: Modo Energy": {
         "since": "2026-10-01",
         "ats": "greenhouse",
         "token": "modoenergy",
-        "ok": "2026-12-11",
+        "ok": "2026-12-12",
         "n": 4,
-        "nz": "2026-12-11"
+        "nz": "2026-12-12"
       },
       "Quant: Yes Energy": {
         "since": "2026-10-01",
         "ats": "greenhouse",
         "token": "yesenergy",
-        "ok": "2026-12-11",
-        "n": 11,
-        "nz": "2026-12-11"
+        "ok": "2026-12-12",
+        "n": 10,
+        "nz": "2026-12-12"
       },
       "Quant: Amperon": {
         "since": "2026-10-01",
         "ats": "greenhouse",
         "token": "amperon",
-        "ok": "2026-12-11",
+        "ok": "2026-12-12",
         "n": 1,
-        "nz": "2026-12-11"
+        "nz": "2026-12-12"
       },
       "Quant: Kpler": {
         "since": "2026-10-01",
         "ats": "lever",
         "token": "kpler",
-        "ok": "2026-12-11",
-        "n": 99,
-        "nz": "2026-12-11"
+        "ok": "2026-12-12",
+        "n": 98,
+        "nz": "2026-12-12"
       },
       "Quant: Onyx Capital Group": {
         "since": "2026-10-01",
         "ats": "workable",
         "token": "onyx-capital-group",
-        "ok": "2026-12-11",
+        "ok": "2026-12-12",
         "n": 3,
-        "nz": "2026-12-11"
+        "nz": "2026-12-12"
       },
       "Quant: Trillium Trading": {
         "since": "2026-10-01",
         "ats": "greenhouse",
         "token": "trillium",
-        "ok": "2026-12-11",
+        "ok": "2026-12-12",
         "n": 10,
-        "nz": "2026-12-11"
+        "nz": "2026-12-12"
       },
       "Quant: Laurion Capital Management": {
         "since": "2026-10-01",
         "ats": "greenhouse",
         "token": "laurioncapitalmanagement",
-        "ok": "2026-12-11",
+        "ok": "2026-12-12",
         "n": 0
       },
       "Quant: Clear Street": {
         "since": "2026-10-01",
         "ats": "greenhouse",
         "token": "clearstreet",
-        "ok": "2026-12-11",
+        "ok": "2026-12-12",
         "n": 27,
-        "nz": "2026-12-11"
+        "nz": "2026-12-12"
       },
       "Quant: Chimera Securities": {
         "since": "2026-10-01",
         "ats": "workable",
         "token": "chimera-securities-llc",
-        "ok": "2026-12-11",
+        "ok": "2026-12-12",
         "n": 0,
         "nz": "2026-10-22"
       },
@@ -33636,48 +33637,48 @@
         "since": "2026-10-01",
         "ats": "greenhouse",
         "token": "gardacp",
-        "ok": "2026-12-11",
+        "ok": "2026-12-12",
         "n": 6,
-        "nz": "2026-12-11"
+        "nz": "2026-12-12"
       },
       "Quant: Symmetry Investments": {
         "since": "2026-10-01",
         "ats": "lever",
         "token": "symmetryinvestments",
-        "ok": "2026-12-11",
+        "ok": "2026-12-12",
         "n": 0
       },
       "Quant: Crabel Capital Management": {
         "since": "2026-10-01",
         "ats": "greenhouse",
         "token": "crabel",
-        "ok": "2026-12-11",
+        "ok": "2026-12-12",
         "n": 1,
-        "nz": "2026-12-11"
+        "nz": "2026-12-12"
       },
       "Quant: Databento": {
         "since": "2026-10-01",
         "ats": "greenhouse",
         "token": "databento",
-        "ok": "2026-12-11",
+        "ok": "2026-12-12",
         "n": 16,
-        "nz": "2026-12-11"
+        "nz": "2026-12-12"
       },
       "Quant: IEX Group": {
         "since": "2026-10-01",
         "ats": "greenhouse",
         "token": "iex",
-        "ok": "2026-12-11",
+        "ok": "2026-12-12",
         "n": 10,
-        "nz": "2026-12-11"
+        "nz": "2026-12-12"
       },
       "Quant: MEMX": {
         "since": "2026-10-01",
         "ats": "greenhouse",
         "token": "memx",
-        "ok": "2026-12-11",
+        "ok": "2026-12-12",
         "n": 5,
-        "nz": "2026-12-11"
+        "nz": "2026-12-12"
       },
       "Quant: DriveWealth": {
         "since": "2026-10-01",
@@ -33693,15 +33694,15 @@
         "since": "2026-10-01",
         "ats": "greenhouse",
         "token": "alpaca",
-        "ok": "2026-12-11",
-        "n": 70,
-        "nz": "2026-12-11"
+        "ok": "2026-12-12",
+        "n": 68,
+        "nz": "2026-12-12"
       },
       "Quant: Trumid": {
         "since": "2026-10-01",
         "ats": "greenhouse",
         "token": "trumid",
-        "ok": "2026-12-11",
+        "ok": "2026-12-12",
         "n": 0,
         "nz": "2026-11-12"
       },
@@ -33709,7 +33710,7 @@
         "since": "2026-10-01",
         "ats": "workable",
         "token": "bmlltech",
-        "ok": "2026-12-11",
+        "ok": "2026-12-12",
         "n": 0,
         "nz": "2026-12-08"
       },
@@ -33717,25 +33718,25 @@
         "since": "2026-10-01",
         "ats": "greenhouse",
         "token": "picoquantitativetrading",
-        "ok": "2026-12-11",
+        "ok": "2026-12-12",
         "n": 40,
-        "nz": "2026-12-11"
+        "nz": "2026-12-12"
       },
       "Quant: OneChronos": {
         "since": "2026-10-01",
         "ats": "ashby",
         "token": "onechronos",
-        "ok": "2026-12-11",
+        "ok": "2026-12-12",
         "n": 1,
-        "nz": "2026-12-11"
+        "nz": "2026-12-12"
       },
       "Quant: BestEx Research": {
         "since": "2026-10-01",
         "ats": "workable",
         "token": "bestex-research",
-        "ok": "2026-12-11",
+        "ok": "2026-12-12",
         "n": 11,
-        "nz": "2026-12-11"
+        "nz": "2026-12-12"
       },
       "Quant SPA: XR Trading": {
         "since": "2026-10-01",
@@ -33746,23 +33747,23 @@
       "Quant SPA: Sumo Capital": {
         "since": "2026-10-01",
         "ats": "pagewatch",
-        "ok": "2026-12-11",
+        "ok": "2026-12-12",
         "n": 1,
-        "nz": "2026-12-11"
+        "nz": "2026-12-12"
       },
       "Quant SPA: WH Trading": {
         "since": "2026-10-01",
         "ats": "pagewatch",
-        "ok": "2026-12-11",
+        "ok": "2026-12-12",
         "n": 1,
-        "nz": "2026-12-11"
+        "nz": "2026-12-12"
       },
       "Quant SPA: Hard Eight Trading": {
         "since": "2026-10-01",
         "ats": "pagewatch",
-        "ok": "2026-12-11",
+        "ok": "2026-12-12",
         "n": 1,
-        "nz": "2026-12-11"
+        "nz": "2026-12-12"
       },
       "Quant SPA: Prime Trading": {
         "since": "2026-10-01",
@@ -33791,100 +33792,100 @@
       "Quant SPA: Volant Trading": {
         "since": "2026-10-01",
         "ats": "pagewatch",
-        "ok": "2026-12-11",
+        "ok": "2026-12-12",
         "n": 1,
-        "nz": "2026-12-11"
+        "nz": "2026-12-12"
       },
       "Quant SPA: Archelon": {
         "since": "2026-10-01",
         "ats": "pagewatch",
-        "ok": "2026-12-11",
+        "ok": "2026-12-12",
         "n": 1,
-        "nz": "2026-12-11"
+        "nz": "2026-12-12"
       },
       "Quant SPA: Bluefin Capital Management": {
         "since": "2026-10-01",
         "ats": "pagewatch",
-        "ok": "2026-12-11",
+        "ok": "2026-12-12",
         "n": 1,
-        "nz": "2026-12-11"
+        "nz": "2026-12-12"
       },
       "Quant SPA: Marquette Partners": {
         "since": "2026-10-01",
         "ats": "pagewatch",
-        "ok": "2026-12-11",
+        "ok": "2026-12-12",
         "n": 1,
-        "nz": "2026-12-11"
+        "nz": "2026-12-12"
       },
       "Quant SPA: Blue Trading Systems": {
         "since": "2026-10-01",
         "ats": "pagewatch",
-        "ok": "2026-12-11",
+        "ok": "2026-12-12",
         "n": 1,
-        "nz": "2026-12-11"
+        "nz": "2026-12-12"
       },
       "Quant SPA: G-Research": {
         "since": "2026-10-01",
         "ats": "pagewatch",
-        "ok": "2026-12-11",
+        "ok": "2026-12-12",
         "n": 1,
-        "nz": "2026-12-11"
+        "nz": "2026-12-12"
       },
       "Quant SPA: Aspect Capital": {
         "since": "2026-10-01",
         "ats": "pagewatch",
-        "ok": "2026-12-11",
+        "ok": "2026-12-12",
         "n": 1,
-        "nz": "2026-12-11"
+        "nz": "2026-12-12"
       },
       "Quant SPA: Systematica Investments": {
         "since": "2026-10-01",
         "ats": "pagewatch",
-        "ok": "2026-12-11",
+        "ok": "2026-12-12",
         "n": 1,
-        "nz": "2026-12-11"
+        "nz": "2026-12-12"
       },
       "Quant SPA: Man AHL (Man Group)": {
         "since": "2026-10-01",
         "ats": "pagewatch",
-        "ok": "2026-12-11",
+        "ok": "2026-12-12",
         "n": 1,
-        "nz": "2026-12-11"
+        "nz": "2026-12-12"
       },
       "Quant SPA: LMR Partners": {
         "since": "2026-10-01",
         "ats": "pagewatch",
-        "ok": "2026-12-11",
+        "ok": "2026-12-12",
         "n": 1,
-        "nz": "2026-12-11"
+        "nz": "2026-12-12"
       },
       "Quant SPA: Fulcrum Asset Management": {
         "since": "2026-10-01",
         "ats": "pagewatch",
-        "ok": "2026-12-11",
+        "ok": "2026-12-12",
         "n": 1,
-        "nz": "2026-12-11"
+        "nz": "2026-12-12"
       },
       "Quant SPA: Flowdesk": {
         "since": "2026-10-01",
         "ats": "pagewatch",
-        "ok": "2026-12-11",
+        "ok": "2026-12-12",
         "n": 1,
-        "nz": "2026-12-11"
+        "nz": "2026-12-12"
       },
       "Quant SPA: QuantCube Technology": {
         "since": "2026-10-01",
         "ats": "pagewatch",
-        "ok": "2026-12-11",
+        "ok": "2026-12-12",
         "n": 1,
-        "nz": "2026-12-11"
+        "nz": "2026-12-12"
       },
       "Quant SPA: Quantica Capital": {
         "since": "2026-10-01",
         "ats": "pagewatch",
-        "ok": "2026-12-11",
+        "ok": "2026-12-12",
         "n": 1,
-        "nz": "2026-12-11"
+        "nz": "2026-12-12"
       },
       "Quant SPA: swissQuant Group": {
         "since": "2026-10-01",
@@ -33898,16 +33899,16 @@
       "Quant SPA: All Options": {
         "since": "2026-10-01",
         "ats": "pagewatch",
-        "ok": "2026-12-11",
+        "ok": "2026-12-12",
         "n": 1,
-        "nz": "2026-12-11"
+        "nz": "2026-12-12"
       },
       "Quant SPA: WEBB Traders": {
         "since": "2026-10-01",
         "ats": "pagewatch",
-        "ok": "2026-12-11",
+        "ok": "2026-12-12",
         "n": 1,
-        "nz": "2026-12-11"
+        "nz": "2026-12-12"
       },
       "Quant SPA: Deep Blue Capital": {
         "since": "2026-10-01",
@@ -33927,9 +33928,9 @@
       "Quant SPA: XBTO": {
         "since": "2026-10-01",
         "ats": "pagewatch",
-        "ok": "2026-12-11",
+        "ok": "2026-12-12",
         "n": 1,
-        "nz": "2026-12-11"
+        "nz": "2026-12-12"
       },
       "Quant SPA: Nonco": {
         "since": "2026-10-01",
@@ -33949,86 +33950,86 @@
       "Quant SPA: Chaos Labs": {
         "since": "2026-10-01",
         "ats": "pagewatch",
-        "ok": "2026-12-11",
+        "ok": "2026-12-12",
         "n": 1,
-        "nz": "2026-12-11"
+        "nz": "2026-12-12"
       },
       "Quant SPA: Pantera Capital": {
         "since": "2026-10-01",
         "ats": "pagewatch",
-        "ok": "2026-12-11",
+        "ok": "2026-12-12",
         "n": 1,
-        "nz": "2026-12-11"
+        "nz": "2026-12-12"
       },
       "Quant SPA: BlockFills": {
         "since": "2026-10-01",
         "ats": "pagewatch",
-        "ok": "2026-12-11",
+        "ok": "2026-12-12",
         "n": 1,
-        "nz": "2026-12-11"
+        "nz": "2026-12-12"
       },
       "Quant SPA: Trexquant Investment": {
         "since": "2026-10-01",
         "ats": "pagewatch",
-        "ok": "2026-12-11",
+        "ok": "2026-12-12",
         "n": 1,
-        "nz": "2026-12-11"
+        "nz": "2026-12-12"
       },
       "Quant SPA: Stevens Capital Management": {
         "since": "2026-10-01",
         "ats": "pagewatch",
-        "ok": "2026-12-11",
+        "ok": "2026-12-12",
         "n": 1,
-        "nz": "2026-12-11"
+        "nz": "2026-12-12"
       },
       "Quant SPA: Tradebot Systems": {
         "since": "2026-10-01",
         "ats": "pagewatch",
-        "ok": "2026-12-11",
+        "ok": "2026-12-12",
         "n": 1,
-        "nz": "2026-12-11"
+        "nz": "2026-12-12"
       },
       "Quant SPA: Verition Fund Management": {
         "since": "2026-10-01",
         "ats": "pagewatch",
-        "ok": "2026-12-11",
+        "ok": "2026-12-12",
         "n": 1,
-        "nz": "2026-12-11"
+        "nz": "2026-12-12"
       },
       "Quant SPA: Renaissance Technologies": {
         "since": "2026-10-01",
         "ats": "pagewatch",
-        "ok": "2026-12-11",
+        "ok": "2026-12-12",
         "n": 1,
-        "nz": "2026-12-11"
+        "nz": "2026-12-12"
       },
       "Quant SPA: Acadian Asset Management": {
         "since": "2026-10-01",
         "ats": "pagewatch",
-        "ok": "2026-12-11",
+        "ok": "2026-12-12",
         "n": 1,
-        "nz": "2026-12-11"
+        "nz": "2026-12-12"
       },
       "Quant SPA: AQR Capital Management": {
         "since": "2026-10-01",
         "ats": "pagewatch",
-        "ok": "2026-12-11",
+        "ok": "2026-12-12",
         "n": 1,
-        "nz": "2026-12-11"
+        "nz": "2026-12-12"
       },
       "Quant SPA: Campbell & Company": {
         "since": "2026-10-01",
         "ats": "pagewatch",
-        "ok": "2026-12-11",
+        "ok": "2026-12-12",
         "n": 1,
-        "nz": "2026-12-11"
+        "nz": "2026-12-12"
       },
       "Quant SPA: Squarepoint Capital": {
         "since": "2026-10-01",
         "ats": "pagewatch",
-        "ok": "2026-12-11",
+        "ok": "2026-12-12",
         "n": 1,
-        "nz": "2026-12-11"
+        "nz": "2026-12-12"
       },
       "Quant SPA: Qube Research & Technologies": {
         "since": "2026-10-01",
@@ -34042,23 +34043,23 @@
       "Quant SPA: DC Energy": {
         "since": "2026-10-01",
         "ats": "pagewatch",
-        "ok": "2026-12-11",
+        "ok": "2026-12-12",
         "n": 1,
-        "nz": "2026-12-11"
+        "nz": "2026-12-12"
       },
       "Quant SPA: e360 Power": {
         "since": "2026-10-01",
         "ats": "pagewatch",
-        "ok": "2026-12-11",
+        "ok": "2026-12-12",
         "n": 1,
-        "nz": "2026-12-11"
+        "nz": "2026-12-12"
       },
       "Quant SPA: Appian Way Energy Partners": {
         "since": "2026-10-01",
         "ats": "pagewatch",
-        "ok": "2026-12-11",
+        "ok": "2026-12-12",
         "n": 1,
-        "nz": "2026-12-11"
+        "nz": "2026-12-12"
       },
       "Quant SPA: SESCO Enterprises": {
         "since": "2026-10-01",
@@ -34069,9 +34070,9 @@
       "Quant SPA: Elmagin Capital": {
         "since": "2026-10-01",
         "ats": "pagewatch",
-        "ok": "2026-12-11",
+        "ok": "2026-12-12",
         "n": 1,
-        "nz": "2026-12-11"
+        "nz": "2026-12-12"
       },
       "Quant SPA: Mercuria Energy America": {
         "since": "2026-10-01",
@@ -34082,9 +34083,9 @@
       "Quant SPA: Freepoint Commodities": {
         "since": "2026-10-01",
         "ats": "pagewatch",
-        "ok": "2026-12-11",
+        "ok": "2026-12-12",
         "n": 1,
-        "nz": "2026-12-11"
+        "nz": "2026-12-12"
       },
       "Quant SPA: Hartree Partners": {
         "since": "2026-10-01",
@@ -34095,37 +34096,37 @@
       "Quant SPA: Tenaska (Power Services)": {
         "since": "2026-10-01",
         "ats": "pagewatch",
-        "ok": "2026-12-11",
+        "ok": "2026-12-12",
         "n": 1,
-        "nz": "2026-12-11"
+        "nz": "2026-12-12"
       },
       "Quant SPA: The Energy Authority": {
         "since": "2026-10-01",
         "ats": "pagewatch",
-        "ok": "2026-12-11",
+        "ok": "2026-12-12",
         "n": 1,
-        "nz": "2026-12-11"
+        "nz": "2026-12-12"
       },
       "Quant SPA: Boston Energy Trading and Marketing (BETM)": {
         "since": "2026-10-01",
         "ats": "pagewatch",
-        "ok": "2026-12-11",
+        "ok": "2026-12-12",
         "n": 1,
-        "nz": "2026-12-11"
+        "nz": "2026-12-12"
       },
       "Quant SPA: Boston Energy Group": {
         "since": "2026-10-01",
         "ats": "pagewatch",
-        "ok": "2026-12-11",
+        "ok": "2026-12-12",
         "n": 1,
-        "nz": "2026-12-11"
+        "nz": "2026-12-12"
       },
       "Quant SPA: Statar Capital": {
         "since": "2026-10-01",
         "ats": "pagewatch",
-        "ok": "2026-12-11",
+        "ok": "2026-12-12",
         "n": 1,
-        "nz": "2026-12-11"
+        "nz": "2026-12-12"
       },
       "Quant SPA: Skylar Capital Management": {
         "since": "2026-10-01",
@@ -34145,16 +34146,16 @@
       "Quant SPA: Twin Eagle Resource Management": {
         "since": "2026-10-01",
         "ats": "pagewatch",
-        "ok": "2026-12-11",
+        "ok": "2026-12-12",
         "n": 1,
-        "nz": "2026-12-11"
+        "nz": "2026-12-12"
       },
       "Quant SPA: InCommodities North America": {
         "since": "2026-10-01",
         "ats": "pagewatch",
-        "ok": "2026-12-11",
+        "ok": "2026-12-12",
         "n": 1,
-        "nz": "2026-12-11"
+        "nz": "2026-12-12"
       },
       "Quant SPA: HC Tech (HC Technologies)": {
         "since": "2026-10-01",
@@ -34165,16 +34166,16 @@
       "Quant SPA: XO Energy": {
         "since": "2026-10-01",
         "ats": "pagewatch",
-        "ok": "2026-12-11",
+        "ok": "2026-12-12",
         "n": 1,
-        "nz": "2026-12-11"
+        "nz": "2026-12-12"
       },
       "Quant SPA: AEGIS Hedging": {
         "since": "2026-10-01",
         "ats": "pagewatch",
-        "ok": "2026-12-11",
+        "ok": "2026-12-12",
         "n": 1,
-        "nz": "2026-12-11"
+        "nz": "2026-12-12"
       },
       "Quant SPA: ACES Power": {
         "since": "2026-10-01",
@@ -34185,23 +34186,23 @@
       "Quant SPA: Nodal Exchange": {
         "since": "2026-10-01",
         "ats": "pagewatch",
-        "ok": "2026-12-11",
+        "ok": "2026-12-12",
         "n": 1,
-        "nz": "2026-12-11"
+        "nz": "2026-12-12"
       },
       "Quant SPA: PCI Energy Solutions": {
         "since": "2026-10-01",
         "ats": "pagewatch",
-        "ok": "2026-12-11",
+        "ok": "2026-12-12",
         "n": 1,
-        "nz": "2026-12-11"
+        "nz": "2026-12-12"
       },
       "Quant SPA: Aurora Energy Research": {
         "since": "2026-10-01",
         "ats": "pagewatch",
-        "ok": "2026-12-11",
+        "ok": "2026-12-12",
         "n": 1,
-        "nz": "2026-12-11"
+        "nz": "2026-12-12"
       },
       "Quant SPA: Seven Eight Capital": {
         "since": "2026-10-01",
@@ -34212,72 +34213,72 @@
       "Quant SPA: Jain Global": {
         "since": "2026-10-01",
         "ats": "pagewatch",
-        "ok": "2026-12-11",
+        "ok": "2026-12-12",
         "n": 1,
-        "nz": "2026-12-11"
+        "nz": "2026-12-12"
       },
       "Quant SPA: Hudson Bay Capital": {
         "since": "2026-10-01",
         "ats": "pagewatch",
-        "ok": "2026-12-11",
+        "ok": "2026-12-12",
         "n": 1,
-        "nz": "2026-12-11"
+        "nz": "2026-12-12"
       },
       "Quant SPA: Saba Capital Management": {
         "since": "2026-10-01",
         "ats": "pagewatch",
-        "ok": "2026-12-11",
+        "ok": "2026-12-12",
         "n": 1,
-        "nz": "2026-12-11"
+        "nz": "2026-12-12"
       },
       "Quant SPA: Kepos Capital": {
         "since": "2026-10-01",
         "ats": "pagewatch",
-        "ok": "2026-12-11",
+        "ok": "2026-12-12",
         "n": 1,
-        "nz": "2026-12-11"
+        "nz": "2026-12-12"
       },
       "Quant SPA: Dark Forest Capital Management": {
         "since": "2026-10-01",
         "ats": "pagewatch",
-        "ok": "2026-12-11",
+        "ok": "2026-12-12",
         "n": 1,
-        "nz": "2026-12-11"
+        "nz": "2026-12-12"
       },
       "Quant SPA: Quantitative Brokers": {
         "since": "2026-10-01",
         "ats": "pagewatch",
-        "ok": "2026-12-11",
+        "ok": "2026-12-12",
         "n": 1,
-        "nz": "2026-12-11"
+        "nz": "2026-12-12"
       },
       "Quant SPA: SMB Capital": {
         "since": "2026-10-01",
         "ats": "pagewatch",
-        "ok": "2026-12-11",
+        "ok": "2026-12-12",
         "n": 1,
-        "nz": "2026-12-11"
+        "nz": "2026-12-12"
       },
       "Quant SPA: T3 Trading Group": {
         "since": "2026-10-01",
         "ats": "pagewatch",
-        "ok": "2026-12-11",
+        "ok": "2026-12-12",
         "n": 1,
-        "nz": "2026-12-11"
+        "nz": "2026-12-12"
       },
       "Quant SPA: Seven Points Capital": {
         "since": "2026-10-01",
         "ats": "pagewatch",
-        "ok": "2026-12-11",
+        "ok": "2026-12-12",
         "n": 1,
-        "nz": "2026-12-11"
+        "nz": "2026-12-12"
       },
       "Quant SPA: First New York (FNY)": {
         "since": "2026-10-01",
         "ats": "pagewatch",
-        "ok": "2026-12-11",
+        "ok": "2026-12-12",
         "n": 1,
-        "nz": "2026-12-11"
+        "nz": "2026-12-12"
       },
       "Quant SPA: Marathon Trading Investment Management": {
         "since": "2026-10-01",
@@ -34288,58 +34289,58 @@
       "Quant SPA: Tradition (Compagnie Financiere Tradition / TFS)": {
         "since": "2026-10-01",
         "ats": "pagewatch",
-        "ok": "2026-12-11",
+        "ok": "2026-12-12",
         "n": 1,
-        "nz": "2026-12-11"
+        "nz": "2026-12-12"
       },
       "Quant SPA: Proof Trading": {
         "since": "2026-10-01",
         "ats": "pagewatch",
-        "ok": "2026-12-11",
+        "ok": "2026-12-12",
         "n": 1,
-        "nz": "2026-12-11"
+        "nz": "2026-12-12"
       },
       "Quant SPA: Quantitative Investment Management (QIM)": {
         "since": "2026-10-01",
         "ats": "pagewatch",
-        "ok": "2026-12-11",
+        "ok": "2026-12-12",
         "n": 1,
-        "nz": "2026-12-11"
+        "nz": "2026-12-12"
       },
       "Quant SPA: Fort LP": {
         "since": "2026-10-01",
         "ats": "pagewatch",
-        "ok": "2026-12-11",
+        "ok": "2026-12-12",
         "n": 1,
-        "nz": "2026-12-11"
+        "nz": "2026-12-12"
       },
       "Quant SPA: Freestone Grove Partners": {
         "since": "2026-10-01",
         "ats": "pagewatch",
-        "ok": "2026-12-11",
+        "ok": "2026-12-12",
         "n": 1,
-        "nz": "2026-12-11"
+        "nz": "2026-12-12"
       },
       "Quant SPA: PanAgora Asset Management": {
         "since": "2026-10-01",
         "ats": "pagewatch",
-        "ok": "2026-12-11",
+        "ok": "2026-12-12",
         "n": 1,
-        "nz": "2026-12-11"
+        "nz": "2026-12-12"
       },
       "Quant SPA: GMO": {
         "since": "2026-10-01",
         "ats": "pagewatch",
-        "ok": "2026-12-11",
+        "ok": "2026-12-12",
         "n": 1,
-        "nz": "2026-12-11"
+        "nz": "2026-12-12"
       },
       "Quant SPA: Geode Capital Management": {
         "since": "2026-10-01",
         "ats": "pagewatch",
-        "ok": "2026-12-11",
+        "ok": "2026-12-12",
         "n": 1,
-        "nz": "2026-12-11"
+        "nz": "2026-12-12"
       },
       "Quant SPA: Millburn Ridgefield": {
         "since": "2026-10-01",
@@ -34350,30 +34351,30 @@
       "Quant SPA: Welton Investment Partners": {
         "since": "2026-10-01",
         "ats": "pagewatch",
-        "ok": "2026-12-11",
+        "ok": "2026-12-12",
         "n": 1,
-        "nz": "2026-12-11"
+        "nz": "2026-12-12"
       },
       "Quant SPA: Research Affiliates": {
         "since": "2026-10-01",
         "ats": "pagewatch",
-        "ok": "2026-12-11",
+        "ok": "2026-12-12",
         "n": 1,
-        "nz": "2026-12-11"
+        "nz": "2026-12-12"
       },
       "Quant SPA: Los Angeles Capital Management": {
         "since": "2026-10-01",
         "ats": "pagewatch",
-        "ok": "2026-12-11",
+        "ok": "2026-12-12",
         "n": 1,
-        "nz": "2026-12-11"
+        "nz": "2026-12-12"
       },
       "Quant SPA: Jacobs Levy Equity Management": {
         "since": "2026-10-01",
         "ats": "pagewatch",
-        "ok": "2026-12-11",
+        "ok": "2026-12-12",
         "n": 1,
-        "nz": "2026-12-11"
+        "nz": "2026-12-12"
       },
       "Quant SPA: Intech Investment Management": {
         "since": "2026-10-01",
@@ -34387,23 +34388,23 @@
       "Quant SPA: Coatue Management": {
         "since": "2026-10-01",
         "ats": "pagewatch",
-        "ok": "2026-12-11",
+        "ok": "2026-12-12",
         "n": 1,
-        "nz": "2026-12-11"
+        "nz": "2026-12-12"
       },
       "Quant SPA: Quantedge Capital": {
         "since": "2026-10-01",
         "ats": "pagewatch",
-        "ok": "2026-12-11",
+        "ok": "2026-12-12",
         "n": 1,
-        "nz": "2026-12-11"
+        "nz": "2026-12-12"
       },
       "Quant SPA: Massive (formerly Polygon.io)": {
         "since": "2026-10-01",
         "ats": "pagewatch",
-        "ok": "2026-12-11",
+        "ok": "2026-12-12",
         "n": 1,
-        "nz": "2026-12-11"
+        "nz": "2026-12-12"
       },
       "Quant SPA: OTC Markets Group": {
         "since": "2026-10-01",
@@ -34417,30 +34418,30 @@
       "Quant SPA: MIAX (Miami International Holdings)": {
         "since": "2026-10-01",
         "ats": "pagewatch",
-        "ok": "2026-12-11",
+        "ok": "2026-12-12",
         "n": 1,
-        "nz": "2026-12-11"
+        "nz": "2026-12-12"
       },
       "Quant SPA: TXSE Group (Texas Stock Exchange)": {
         "since": "2026-10-01",
         "ats": "pagewatch",
-        "ok": "2026-12-11",
+        "ok": "2026-12-12",
         "n": 1,
-        "nz": "2026-12-11"
+        "nz": "2026-12-12"
       },
       "Quant SPA: Apex Fintech Solutions": {
         "since": "2026-10-01",
         "ats": "pagewatch",
-        "ok": "2026-12-11",
+        "ok": "2026-12-12",
         "n": 1,
-        "nz": "2026-12-11"
+        "nz": "2026-12-12"
       },
       "Quant SPA: MarketAxess": {
         "since": "2026-10-01",
         "ats": "pagewatch",
-        "ok": "2026-12-11",
+        "ok": "2026-12-12",
         "n": 1,
-        "nz": "2026-12-11"
+        "nz": "2026-12-12"
       },
       "Quant SPA: Tradeweb": {
         "since": "2026-10-01",
@@ -34460,65 +34461,65 @@
       "Quant SPA: Exegy": {
         "since": "2026-10-01",
         "ats": "pagewatch",
-        "ok": "2026-12-11",
+        "ok": "2026-12-12",
         "n": 1,
-        "nz": "2026-12-11"
+        "nz": "2026-12-12"
       },
       "Quant SPA: Options Technology": {
         "since": "2026-10-01",
         "ats": "pagewatch",
-        "ok": "2026-12-11",
+        "ok": "2026-12-12",
         "n": 1,
-        "nz": "2026-12-11"
+        "nz": "2026-12-12"
       },
       "Quant SPA: Deephaven Data Labs": {
         "since": "2026-10-01",
         "ats": "pagewatch",
-        "ok": "2026-12-11",
+        "ok": "2026-12-12",
         "n": 1,
-        "nz": "2026-12-11"
+        "nz": "2026-12-12"
       },
       "Quant SPA: OneMarketData (OneTick)": {
         "since": "2026-10-01",
         "ats": "pagewatch",
-        "ok": "2026-12-11",
+        "ok": "2026-12-12",
         "n": 1,
-        "nz": "2026-12-11"
+        "nz": "2026-12-12"
       },
       "Quant SPA: oneZero Financial Systems": {
         "since": "2026-10-01",
         "ats": "pagewatch",
-        "ok": "2026-12-11",
+        "ok": "2026-12-12",
         "n": 1,
-        "nz": "2026-12-11"
+        "nz": "2026-12-12"
       },
       "Quant SPA: LMAX Group": {
         "since": "2026-10-01",
         "ats": "pagewatch",
-        "ok": "2026-12-11",
+        "ok": "2026-12-12",
         "n": 1,
-        "nz": "2026-12-11"
+        "nz": "2026-12-12"
       },
       "Quant SPA: Adaptive Financial Consulting": {
         "since": "2026-10-01",
         "ats": "pagewatch",
-        "ok": "2026-12-11",
+        "ok": "2026-12-12",
         "n": 1,
-        "nz": "2026-12-11"
+        "nz": "2026-12-12"
       },
       "Quant SPA: Beacon Platform": {
         "since": "2026-10-01",
         "ats": "pagewatch",
-        "ok": "2026-12-11",
+        "ok": "2026-12-12",
         "n": 1,
-        "nz": "2026-12-11"
+        "nz": "2026-12-12"
       },
       "Quant SPA: Trading Technologies": {
         "since": "2026-10-01",
         "ats": "pagewatch",
-        "ok": "2026-12-11",
+        "ok": "2026-12-12",
         "n": 1,
-        "nz": "2026-12-11"
+        "nz": "2026-12-12"
       },
       "Quant SPA: CQG": {
         "since": "2026-10-01",
@@ -34529,51 +34530,51 @@
       "Quant SPA: Barchart": {
         "since": "2026-10-01",
         "ats": "pagewatch",
-        "ok": "2026-12-11",
+        "ok": "2026-12-12",
         "n": 1,
-        "nz": "2026-12-11"
+        "nz": "2026-12-12"
       },
       "Quant SPA: SpiderRock": {
         "since": "2026-10-01",
         "ats": "pagewatch",
-        "ok": "2026-12-11",
+        "ok": "2026-12-12",
         "n": 1,
-        "nz": "2026-12-11"
+        "nz": "2026-12-12"
       },
       "Quant SPA: Sterling Trading Tech": {
         "since": "2026-10-01",
         "ats": "pagewatch",
-        "ok": "2026-12-11",
+        "ok": "2026-12-12",
         "n": 1,
-        "nz": "2026-12-11"
+        "nz": "2026-12-12"
       },
       "Quant SPA: Eventus": {
         "since": "2026-10-01",
         "ats": "pagewatch",
-        "ok": "2026-12-11",
+        "ok": "2026-12-12",
         "n": 1,
-        "nz": "2026-12-11"
+        "nz": "2026-12-12"
       },
       "Quant SPA: Ridgeline": {
         "since": "2026-10-01",
         "ats": "pagewatch",
-        "ok": "2026-12-11",
+        "ok": "2026-12-12",
         "n": 1,
-        "nz": "2026-12-11"
+        "nz": "2026-12-12"
       },
       "Quant SPA: McKay Brothers / Quincy Data": {
         "since": "2026-10-01",
         "ats": "pagewatch",
-        "ok": "2026-12-11",
+        "ok": "2026-12-12",
         "n": 1,
-        "nz": "2026-12-11"
+        "nz": "2026-12-12"
       },
       "Quant SPA: Connamara Technologies": {
         "since": "2026-10-01",
         "ats": "pagewatch",
-        "ok": "2026-12-11",
+        "ok": "2026-12-12",
         "n": 1,
-        "nz": "2026-12-11"
+        "nz": "2026-12-12"
       },
       "Quant SPA: Aquis Exchange": {
         "since": "2026-10-01",
@@ -34593,16 +34594,16 @@
       "Quant SPA: FlexTrade Systems": {
         "since": "2026-10-01",
         "ats": "pagewatch",
-        "ok": "2026-12-11",
+        "ok": "2026-12-12",
         "n": 1,
-        "nz": "2026-12-11"
+        "nz": "2026-12-12"
       },
       "Quant SPA: MayStreet": {
         "since": "2026-10-01",
         "ats": "pagewatch",
-        "ok": "2026-12-11",
+        "ok": "2026-12-12",
         "n": 1,
-        "nz": "2026-12-11"
+        "nz": "2026-12-12"
       },
       "Quant SPA: Hudson Fintech": {
         "since": "2026-10-01",
@@ -34613,121 +34614,121 @@
       "Quant SPA: Geneva Trading (open positions)": {
         "since": "2026-10-01",
         "ats": "pagewatch",
-        "ok": "2026-12-11",
+        "ok": "2026-12-12",
         "n": 1,
-        "nz": "2026-12-11"
+        "nz": "2026-12-12"
       },
       "Cyber: Cloudflare": {
         "since": "2026-10-01",
         "ats": "greenhouse",
         "token": "cloudflare",
-        "ok": "2026-12-11",
-        "n": 552,
-        "nz": "2026-12-11"
+        "ok": "2026-12-12",
+        "n": 553,
+        "nz": "2026-12-12"
       },
       "Cyber: Datadog": {
         "since": "2026-10-01",
         "ats": "greenhouse",
         "token": "datadog",
-        "ok": "2026-12-11",
-        "n": 397,
-        "nz": "2026-12-11"
+        "ok": "2026-12-12",
+        "n": 405,
+        "nz": "2026-12-12"
       },
       "Startup: Figma": {
         "since": "2026-10-01",
         "ats": "greenhouse",
         "token": "figma",
-        "ok": "2026-12-11",
-        "n": 150,
-        "nz": "2026-12-11"
+        "ok": "2026-12-12",
+        "n": 147,
+        "nz": "2026-12-12"
       },
       "Startup: Discord": {
         "since": "2026-10-01",
         "ats": "greenhouse",
         "token": "discord",
-        "ok": "2026-12-11",
-        "n": 31,
-        "nz": "2026-12-11"
+        "ok": "2026-12-12",
+        "n": 28,
+        "nz": "2026-12-12"
       },
       "Startup: Stripe": {
         "since": "2026-10-01",
         "ats": "greenhouse",
         "token": "stripe",
-        "ok": "2026-12-11",
-        "n": 727,
-        "nz": "2026-12-11"
+        "ok": "2026-12-12",
+        "n": 734,
+        "nz": "2026-12-12"
       },
       "Startup: Mercury": {
         "since": "2026-10-01",
         "ats": "greenhouse",
         "token": "mercury",
-        "ok": "2026-12-11",
-        "n": 64,
-        "nz": "2026-12-11"
+        "ok": "2026-12-12",
+        "n": 65,
+        "nz": "2026-12-12"
       },
       "Startup: Linear": {
         "since": "2026-10-01",
         "ats": "ashby",
         "token": "linear",
-        "ok": "2026-12-11",
-        "n": 31,
-        "nz": "2026-12-11"
+        "ok": "2026-12-12",
+        "n": 30,
+        "nz": "2026-12-12"
       },
       "Startup: Vanta": {
         "since": "2026-10-01",
         "ats": "ashby",
         "token": "vanta",
-        "ok": "2026-12-11",
-        "n": 50,
-        "nz": "2026-12-11"
+        "ok": "2026-12-12",
+        "n": 49,
+        "nz": "2026-12-12"
       },
       "Startup: Replit": {
         "since": "2026-10-01",
         "ats": "ashby",
         "token": "replit",
-        "ok": "2026-12-11",
+        "ok": "2026-12-12",
         "n": 36,
-        "nz": "2026-12-11"
+        "nz": "2026-12-12"
       },
       "Startup: Perplexity": {
         "since": "2026-10-01",
         "ats": "ashby",
         "token": "perplexity",
-        "ok": "2026-12-11",
+        "ok": "2026-12-12",
         "n": 146,
-        "nz": "2026-12-11"
+        "nz": "2026-12-12"
       },
       "Startup: ElevenLabs": {
         "since": "2026-10-01",
         "ats": "ashby",
         "token": "elevenlabs",
-        "ok": "2026-12-11",
-        "n": 83,
-        "nz": "2026-12-11"
+        "ok": "2026-12-12",
+        "n": 84,
+        "nz": "2026-12-12"
       },
       "Startup: Harvey": {
         "since": "2026-10-01",
         "ats": "ashby",
         "token": "harvey",
-        "ok": "2026-12-11",
-        "n": 343,
-        "nz": "2026-12-11"
+        "ok": "2026-12-12",
+        "n": 337,
+        "nz": "2026-12-12"
       },
       "Startup: Glean": {
         "since": "2026-10-01",
         "ats": "greenhouse",
         "token": "gleanwork",
-        "ok": "2026-12-11",
-        "n": 110,
-        "nz": "2026-12-11"
+        "ok": "2026-12-12",
+        "n": 108,
+        "nz": "2026-12-12"
       },
       "Startup: Baseten": {
         "since": "2026-10-01",
         "ats": "ashby",
         "token": "baseten",
-        "ok": "2026-12-11",
-        "n": 111,
-        "nz": "2026-12-11"
+        "ok": "2026-12-12",
+        "n": 112,
+        "nz": "2026-12-12"
       },
       "Startup: Cerebras": {
         "since": "2026-10-01",
@@ -34754,25 +34755,25 @@
         "since": "2026-10-01",
         "ats": "ashby",
         "token": "supabase",
-        "ok": "2026-12-11",
+        "ok": "2026-12-12",
         "n": 80,
-        "nz": "2026-12-11"
+        "nz": "2026-12-12"
       },
       "Startup: Clerk": {
         "since": "2026-10-01",
         "ats": "ashby",
         "token": "clerk",
-        "ok": "2026-12-11",
+        "ok": "2026-12-12",
         "n": 2,
-        "nz": "2026-12-11"
+        "nz": "2026-12-12"
       },
       "Startup: PostHog": {
         "since": "2026-10-01",
         "ats": "ashby",
         "token": "posthog",
-        "ok": "2026-12-11",
+        "ok": "2026-12-12",
         "n": 11,
-        "nz": "2026-12-11"
+        "nz": "2026-12-12"
       },
       "Startup: Sentry": {
         "since": "2026-10-01",
@@ -34785,9 +34786,9 @@
         "since": "2026-10-01",
         "ats": "greenhouse",
         "token": "tailscale",
-        "ok": "2026-12-11",
-        "n": 88,
-        "nz": "2026-12-11"
+        "ok": "2026-12-12",
+        "n": 90,
+        "nz": "2026-12-12"
       },
       "Startup: Rippling": {
         "since": "2026-10-01",
@@ -34807,33 +34808,33 @@
         "since": "2026-10-01",
         "ats": "ashby",
         "token": "moderntreasury",
-        "ok": "2026-12-11",
+        "ok": "2026-12-12",
         "n": 3,
-        "nz": "2026-12-11"
+        "nz": "2026-12-12"
       },
       "Startup: Kalshi": {
         "since": "2026-10-01",
         "ats": "ashby",
         "token": "kalshi",
-        "ok": "2026-12-11",
-        "n": 42,
-        "nz": "2026-12-11"
+        "ok": "2026-12-12",
+        "n": 45,
+        "nz": "2026-12-12"
       },
       "Startup: Cognition": {
         "since": "2026-10-01",
         "ats": "ashby",
         "token": "cognition",
-        "ok": "2026-12-11",
-        "n": 136,
-        "nz": "2026-12-11"
+        "ok": "2026-12-12",
+        "n": 147,
+        "nz": "2026-12-12"
       },
       "Startup: Decagon": {
         "since": "2026-10-01",
         "ats": "ashby",
         "token": "decagon",
-        "ok": "2026-12-11",
-        "n": 89,
-        "nz": "2026-12-11"
+        "ok": "2026-12-12",
+        "n": 88,
+        "nz": "2026-12-12"
       },
       "Startup: Applied Intuition": {
         "since": "2026-10-01",
@@ -34846,232 +34847,232 @@
         "since": "2026-10-01",
         "ats": "greenhouse",
         "token": "flyzipline",
-        "ok": "2026-12-11",
-        "n": 291,
-        "nz": "2026-12-11"
+        "ok": "2026-12-12",
+        "n": 286,
+        "nz": "2026-12-12"
       },
       "Startup: Physical Intelligence": {
         "since": "2026-10-01",
         "ats": "ashby",
         "token": "physicalintelligence",
-        "ok": "2026-12-11",
+        "ok": "2026-12-12",
         "n": 43,
-        "nz": "2026-12-11"
+        "nz": "2026-12-12"
       },
       "Startup: Figure AI": {
         "since": "2026-10-01",
         "ats": "greenhouse",
         "token": "figureai",
-        "ok": "2026-12-11",
-        "n": 111,
-        "nz": "2026-12-11"
+        "ok": "2026-12-12",
+        "n": 112,
+        "nz": "2026-12-12"
       },
       "Program: OpenAI residency": {
         "since": "2026-11-19",
         "ats": "pagewatch",
-        "ok": "2026-12-11",
+        "ok": "2026-12-12",
         "n": 1,
-        "nz": "2026-12-11"
+        "nz": "2026-12-12"
       },
       "Program: Anthropic careers": {
         "since": "2026-11-19",
         "ats": "pagewatch",
-        "ok": "2026-12-11",
+        "ok": "2026-12-12",
         "n": 1,
-        "nz": "2026-12-11"
+        "nz": "2026-12-12"
       },
       "Program: MATS (AI alignment research)": {
         "since": "2026-11-19",
         "ats": "pagewatch",
-        "ok": "2026-12-11",
+        "ok": "2026-12-12",
         "n": 1,
-        "nz": "2026-12-11"
+        "nz": "2026-12-12"
       },
       "Safety: Redwood Research": {
         "since": "2026-11-19",
         "ats": "ashby",
         "token": "redwoodresearch",
-        "ok": "2026-12-11",
+        "ok": "2026-12-12",
         "n": 3,
-        "nz": "2026-12-11"
+        "nz": "2026-12-12"
       },
       "Safety: FAR.AI": {
         "since": "2026-11-19",
         "ats": "ashby",
         "token": "far.ai",
-        "ok": "2026-12-11",
-        "n": 22,
-        "nz": "2026-12-11"
+        "ok": "2026-12-12",
+        "n": 21,
+        "nz": "2026-12-12"
       },
       "Safety: Irregular": {
         "since": "2026-11-19",
         "ats": "ashby",
         "token": "irregular",
-        "ok": "2026-12-11",
+        "ok": "2026-12-12",
         "n": 11,
-        "nz": "2026-12-11"
+        "nz": "2026-12-12"
       },
       "Safety: Pivotal Research (jobs)": {
         "since": "2026-11-19",
         "ats": "ashby",
         "token": "pivotal",
-        "ok": "2026-12-11",
+        "ok": "2026-12-12",
         "n": 9,
-        "nz": "2026-12-11"
+        "nz": "2026-12-12"
       },
       "Safety: BlueDot Impact (jobs)": {
         "since": "2026-11-19",
         "ats": "ashby",
         "token": "bluedot",
-        "ok": "2026-12-11",
+        "ok": "2026-12-12",
         "n": 5,
-        "nz": "2026-12-11"
+        "nz": "2026-12-12"
       },
       "Safety: Goodfire": {
         "since": "2026-11-19",
         "ats": "greenhouse",
         "token": "goodfire",
-        "ok": "2026-12-11",
+        "ok": "2026-12-12",
         "n": 17,
-        "nz": "2026-12-11"
+        "nz": "2026-12-12"
       },
       "Safety: Haize Labs": {
         "since": "2026-11-19",
         "ats": "greenhouse",
         "token": "haizelabs",
-        "ok": "2026-12-11",
+        "ok": "2026-12-12",
         "n": 6,
-        "nz": "2026-12-11"
+        "nz": "2026-12-12"
       },
       "Safety: UK AI Security Institute": {
         "since": "2026-11-19",
         "ats": "greenhouse",
         "token": "aisi",
-        "ok": "2026-12-11",
+        "ok": "2026-12-12",
         "n": 10,
-        "nz": "2026-12-11"
+        "nz": "2026-12-12"
       },
       "Safety: Center for AI Safety": {
         "since": "2026-11-19",
         "ats": "greenhouse",
         "token": "centerforartificialintelligencesafetyinc",
-        "ok": "2026-12-11",
+        "ok": "2026-12-12",
         "n": 9,
-        "nz": "2026-12-11"
+        "nz": "2026-12-12"
       },
       "Safety: METR": {
         "since": "2026-11-19",
         "ats": "lever",
         "token": "metr",
-        "ok": "2026-12-11",
+        "ok": "2026-12-12",
         "n": 7,
-        "nz": "2026-12-11"
+        "nz": "2026-12-12"
       },
       "Safety: Apollo Research": {
         "since": "2026-11-19",
         "ats": "lever",
         "token": "apolloresearch",
-        "ok": "2026-12-11",
+        "ok": "2026-12-12",
         "n": 10,
-        "nz": "2026-12-11"
+        "nz": "2026-12-12"
       },
       "Safety: SPAR": {
         "since": "2026-11-19",
         "ats": "pagewatch",
-        "ok": "2026-12-11",
+        "ok": "2026-12-12",
         "n": 1,
-        "nz": "2026-12-11"
+        "nz": "2026-12-12"
       },
       "Safety: ERA Fellowship": {
         "since": "2026-11-19",
         "ats": "pagewatch",
-        "ok": "2026-12-11",
+        "ok": "2026-12-12",
         "n": 1,
-        "nz": "2026-12-11"
+        "nz": "2026-12-12"
       },
       "Safety: PIBBSS Fellowship": {
         "since": "2026-11-19",
         "ats": "pagewatch",
-        "ok": "2026-12-11",
+        "ok": "2026-12-12",
         "n": 1,
-        "nz": "2026-12-11"
+        "nz": "2026-12-12"
       },
       "Safety: LASR Labs": {
         "since": "2026-11-19",
         "ats": "pagewatch",
-        "ok": "2026-12-11",
+        "ok": "2026-12-12",
         "n": 1,
-        "nz": "2026-12-11"
+        "nz": "2026-12-12"
       },
       "Safety: Pivotal Research Fellowship": {
         "since": "2026-11-19",
         "ats": "pagewatch",
-        "ok": "2026-12-11",
+        "ok": "2026-12-12",
         "n": 1,
-        "nz": "2026-12-11"
+        "nz": "2026-12-12"
       },
       "Safety: CBAI programs": {
         "since": "2026-11-19",
         "ats": "pagewatch",
-        "ok": "2026-12-11",
+        "ok": "2026-12-12",
         "n": 1,
-        "nz": "2026-12-11"
+        "nz": "2026-12-12"
       },
       "Safety: GovAI fellowships": {
         "since": "2026-11-19",
         "ats": "pagewatch",
-        "ok": "2026-12-11",
+        "ok": "2026-12-12",
         "n": 1,
-        "nz": "2026-12-11"
+        "nz": "2026-12-12"
       },
       "Safety: Astra Fellowship (Constellation)": {
         "since": "2026-11-19",
         "ats": "pagewatch",
-        "ok": "2026-12-11",
+        "ok": "2026-12-12",
         "n": 1,
-        "nz": "2026-12-11"
+        "nz": "2026-12-12"
       },
       "Safety: ARENA": {
         "since": "2026-11-19",
         "ats": "pagewatch",
-        "ok": "2026-12-11",
+        "ok": "2026-12-12",
         "n": 1,
-        "nz": "2026-12-11"
+        "nz": "2026-12-12"
       },
       "Safety: BlueDot courses": {
         "since": "2026-11-19",
         "ats": "pagewatch",
-        "ok": "2026-12-11",
+        "ok": "2026-12-12",
         "n": 1,
-        "nz": "2026-12-11"
+        "nz": "2026-12-12"
       },
       "Safety: AI Safety Camp": {
         "since": "2026-11-19",
         "ats": "pagewatch",
-        "ok": "2026-12-11",
+        "ok": "2026-12-12",
         "n": 1,
-        "nz": "2026-12-11"
+        "nz": "2026-12-12"
       },
       "Safety: Apart Research sprints": {
         "since": "2026-11-19",
         "ats": "pagewatch",
-        "ok": "2026-12-11",
+        "ok": "2026-12-12",
         "n": 1,
-        "nz": "2026-12-11"
+        "nz": "2026-12-12"
       },
       "Safety: IAPS AI Policy Fellowship": {
         "since": "2026-11-19",
         "ats": "pagewatch",
-        "ok": "2026-12-11",
+        "ok": "2026-12-12",
         "n": 1,
-        "nz": "2026-12-11"
+        "nz": "2026-12-12"
       },
       "Safety: CLR opportunities": {
         "since": "2026-11-19",
         "ats": "pagewatch",
-        "ok": "2026-12-11",
+        "ok": "2026-12-12",
         "n": 1,
-        "nz": "2026-12-11"
+        "nz": "2026-12-12"
       }
     }
   },
@@ -54011,12 +54012,12 @@
   },
   "https://chathamfinancial.wd501.myworkdayjobs.com/en-us/chathamfinancial/job/kennett-square/xmlname-2027-software-engineering-intern_r-100348": {
     "title": "2027 Software Engineering Intern",
-    "url": "https://chathamfinancial.wd501.myworkdayjobs.com/en-US/ChathamFinancial/job/Kennett-Square/XMLNAME-2027-Software-Engineering-Intern_R-100348",
+    "url": "https://chathamfinancial.wd501.myworkdayjobs.com/en-US/chathamfinancial/job/Kennett-Square/XMLNAME-2027-Software-Engineering-Intern_R-100348",
     "sig": "chathamfinancial|software engineering intern"
   },
   "https://chathamfinancial.wd501.myworkdayjobs.com/en-us/chathamfinancial/job/denver/xmlname-2027-software-engineering-intern_r-100349": {
     "title": "2027 Software Engineering Intern",
-    "url": "https://chathamfinancial.wd501.myworkdayjobs.com/en-US/ChathamFinancial/job/Denver/XMLNAME-2027-Software-Engineering-Intern_R-100349",
+    "url": "https://chathamfinancial.wd501.myworkdayjobs.com/en-US/chathamfinancial/job/Denver/XMLNAME-2027-Software-Engineering-Intern_R-100349",
     "sig": "chathamfinancial|software engineering intern"
   },
   "https://careers-gdms.icims.com/jobs/75626/software-engineer---intern/job": {
@@ -58959,8 +58960,8 @@
   },
   "https://boseallaboutme.wd503.myworkdayjobs.com/en-us/bose_careers/job/us-ma---framingham/software-dsp-research-engineer-co-op_r29369": {
     "title": "Software/DSP Research Engineer Co-op",
-    "url": "https://boseallaboutme.wd503.myworkdayjobs.com/en-US/bose_careers/job/US-MA---Framingham/Software-DSP-Research-Engineer-Co-op_R29369",
-    "sig": "bose|software dsp research engineer coop"
+    "url": "https://boseallaboutme.wd503.myworkdayjobs.com/en-US/Bose_Careers/job/US-MA---Framingham/Software-DSP-Research-Engineer-Co-op_R29369",
+    "sig": "boseallaboutme|software dsp research engineer coop"
   },
   "https://job-boards.greenhouse.io/schonfeld/jobs/8350719": {
     "title": "2027 Emerging Markets and Delta One Quantitative Researcher/Strat Intern",
@@ -59228,9 +59229,9 @@
     "sig": "chartahealth|software engineer intern fde platform"
   },
   "https://go.vansh.nyc/1ea": {
-    "title": "Front-End UX Intern",
-    "url": "https://go.vansh.nyc/1eA",
-    "sig": "dynamiccatholic|front end ux intern"
+    "title": "Data Science & Analytics Intern",
+    "url": "https://go.vansh.nyc/1Ea",
+    "sig": "transunion|data science analytics intern"
   },
   "https://go.vansh.nyc/1eb": {
     "title": "Software Developer Intern, Commerce Cloud",
@@ -65200,8 +65201,8 @@
   },
   "https://boseallaboutme.wd503.myworkdayjobs.com/en-us/bose_careers/job/us-ma---framingham/digital-signal-processing-ml-software-development-co-op_r29372": {
     "title": "Digital Signal Processing ML Software Development Co-op",
-    "url": "https://boseallaboutme.wd503.myworkdayjobs.com/en-US/bose_careers/job/US-MA---Framingham/Digital-Signal-Processing-ML-Software-Development-Co-op_R29372",
-    "sig": "bose|digital signal processing ml software development coop"
+    "url": "https://boseallaboutme.wd503.myworkdayjobs.com/en-US/Bose_Careers/job/US-MA---Framingham/Digital-Signal-Processing-ML-Software-Development-Co-op_R29372",
+    "sig": "boseallaboutme|digital signal processing ml software development coop"
   },
   "https://thermofisher.wd5.myworkdayjobs.com/en-us/thermofishercareers/job/brno-czechia/intern---business-intelligence---analytics_r-01374051": {
     "title": "Intern - Business Intelligence & Analytics",
@@ -66882,9 +66883,9 @@
     "sig": "baskhealth|ai engineering intern"
   },
   "https://go.vansh.nyc/1yj": {
-    "title": "IT OT Software Engineer Intern",
-    "url": "https://go.vansh.nyc/1yj",
-    "sig": "cintas|it ot software engineer intern"
+    "title": "Technology DevOps Intern",
+    "url": "https://go.vansh.nyc/1Yj",
+    "sig": "clearinghouse|technology devops intern"
   },
   "https://go.vansh.nyc/1yl": {
     "title": "Data Scientist Intern",
@@ -67412,9 +67413,9 @@
     "sig": "nvidia|software engineering intern"
   },
   "https://go.vansh.nyc/1yf": {
-    "title": "Data Science/AI Intern",
-    "url": "https://go.vansh.nyc/1yF",
-    "sig": "verisk|data science ai intern"
+    "title": "Information Security Analyst Intern",
+    "url": "https://go.vansh.nyc/1Yf",
+    "sig": "universalhealthservices|information security analyst intern"
   },
   "https://go.vansh.nyc/1yx": {
     "title": "Operations Data Science Intern",
@@ -67427,9 +67428,9 @@
     "sig": "punchthroughdesign|cloud software engineer intern"
   },
   "https://go.vansh.nyc/1yz": {
-    "title": "EUV Data Science and Analytics Intern",
-    "url": "https://go.vansh.nyc/1yZ",
-    "sig": "asml|euv data science and analytics intern"
+    "title": "Software Engineer Intern, Firmware",
+    "url": "https://go.vansh.nyc/1Yz",
+    "sig": "spacekinetic|software engineer intern firmware"
   },
   "https://go.vansh.nyc/1z0": {
     "title": "SSD Firmware Development Intern",
@@ -67702,9 +67703,9 @@
     "sig": "bloomenergy|ai solutions engineer intern"
   },
   "https://go.vansh.nyc/1yk": {
-    "title": "Software Engineering Intern",
-    "url": "https://go.vansh.nyc/1yk",
-    "sig": "rtx|software engineering intern"
+    "title": "Data & AI Intern",
+    "url": "https://go.vansh.nyc/1Yk",
+    "sig": "clearinghouse|data ai intern"
   },
   "https://go.vansh.nyc/1zb": {
     "title": "AI Software Engineer Intern",
@@ -69032,8 +69033,8 @@
   },
   "https://boseallaboutme.wd503.myworkdayjobs.com/en-us/bose_careers/job/us-ma---framingham/software-engineer-co-op_r29387": {
     "title": "Software Engineer Co-op",
-    "url": "https://boseallaboutme.wd503.myworkdayjobs.com/en-US/bose_careers/job/US-MA---Framingham/Software-Engineer-Co-op_R29387",
-    "sig": "bose|software engineer coop"
+    "url": "https://boseallaboutme.wd503.myworkdayjobs.com/en-US/Bose_Careers/job/US-MA---Framingham/Software-Engineer-Co-op_R29387",
+    "sig": "boseallaboutme|software engineer coop"
   },
   "https://job-boards.greenhouse.io/truveta/jobs/6249810004": {
     "title": "Winter Software Engineering Intern",
@@ -70221,8 +70222,8 @@
     "sig": "lucidmotors|intern ai ml vehicle infotainment"
   },
   "https://symbotic.wd504.myworkdayjobs.com/en-us/symbotic/job/usa-austin-tx/intern--software-engineer--front-end_r8567-1": {
-    "title": "Intern- Software Engineer - Front-End",
-    "url": "https://symbotic.wd504.myworkdayjobs.com/en-US/symbotic/job/USA-Austin-TX/Intern--Software-Engineer--Front-End_R8567-1",
+    "title": "Intern- Software Engineer, Front-End",
+    "url": "https://symbotic.wd504.myworkdayjobs.com/en-US/Symbotic/job/USA-Austin-TX/Intern--Software-Engineer--Front-End_R8567-1",
     "sig": "symbotic|intern software engineer front end"
   },
   "https://job-boards.greenhouse.io/thealleninstitute/jobs/8404052": {
@@ -72063,9 +72064,9 @@
     "sig": "coderabbit|software engineer intern"
   },
   "https://jobs.ashbyhq.com/xona-space/d3549244-52e2-4894-87f9-99fc8cbe26ab": {
-    "title": "Software Engineering (Engineering Productivity) Intern",
+    "title": "Software Engineering - Engineering Productivity Intern",
     "url": "https://jobs.ashbyhq.com/xona-space/d3549244-52e2-4894-87f9-99fc8cbe26ab",
-    "sig": "xonaspace|software engineering engineering productivity intern"
+    "sig": "xonaspacesystems|software engineering engineering productivity intern"
   },
   "https://apply.workable.com/j/ab9a181560": {
     "title": "Software Engineering Intern",
@@ -75794,9 +75795,9 @@
     "sig": "grvty|ai scientist intern"
   },
   "https://jobs.smartrecruiters.com/intuitive/744000165830379": {
-    "title": "Computer Vision Engineering Intern",
+    "title": "Computer Vision Engineer Intern",
     "url": "https://jobs.smartrecruiters.com/Intuitive/744000165830379",
-    "sig": "intuitive|computer vision engineering intern"
+    "sig": "intuitivesurgical|computer vision engineer intern"
   },
   "https://nc.wd108.myworkdayjobs.com/en-us/nc_careers/job/raleigh-wake/curriculum-development-for-wastewater-operators-intern_jr-129719": {
     "title": "Curriculum Development for Wastewater Operators Intern",
@@ -76114,9 +76115,9 @@
     "sig": "lanterisspace|quality engineering intern ai integration data analytics"
   },
   "https://go.vansh.nyc/1un": {
-    "title": "Technology Intern, Software Engineering",
-    "url": "https://go.vansh.nyc/1UN",
-    "sig": "allyfinancial|technology intern software engineering"
+    "title": "Security Engineer Intern",
+    "url": "https://go.vansh.nyc/1Un",
+    "sig": "oclc|security engineer intern"
   },
   "https://go.vansh.nyc/1uc": {
     "title": "Software Engineering Intern, Test Automation",
@@ -76347,9 +76348,9 @@
     "sig": "planetlabs|intern spacecraft systems engineering"
   },
   "https://jobs.lever.co/dodmg/c83a4640-9804-4c03-9964-f148665318c4": {
-    "title": "GNC Embedded Software Engineer Co-Op/Intern",
+    "title": "GNC Embedded Software Engineer - Co-Op",
     "url": "https://jobs.lever.co/dodmg/c83a4640-9804-4c03-9964-f148665318c4",
-    "sig": "dodmg|gnc embedded software engineer coop intern"
+    "sig": "dodmg|gnc embedded software engineer coop"
   },
   "https://jobs.smartrecruiters.com/llnl/3743990017312816": {
     "title": "Seaborg Institute Nuclear Science and Security Undergraduate Intern - Summer 2027",
@@ -77737,5 +77738,229 @@
     "title": "AIM Investment Systems Analyst Intern",
     "url": "https://internal-careers.allianz.com/job/Minneapolis-Summer-2027-AIM-Investment-Systems-Analyst-Internship-Fully-Onsite-MN-55416/1451914333/?ats=successfactors",
     "sig": "allianz|aim investment systems analyst intern"
+  },
+  "https://www.amazon.jobs/en/jobs/10626930/2027-software-dev-engineer-intern-edinburgh": {
+    "title": "2027 Software Dev Engineer Intern - Edinburgh",
+    "url": "https://www.amazon.jobs/en/jobs/10626930/2027-software-dev-engineer-intern-edinburgh",
+    "sig": "amazon|software dev engineer intern edinburgh"
+  },
+  "https://www.amazon.jobs/en/jobs/10627155/associate-engagement-manager-intern-national-security-aws-professional-services": {
+    "title": "Associate Engagement Manager Intern- National Security, AWS Professional Services",
+    "url": "https://www.amazon.jobs/en/jobs/10627155/associate-engagement-manager-intern-national-security-aws-professional-services",
+    "sig": "amazon|associate engagement manager intern national security aws professional services"
+  },
+  "https://jobs.lever.co/tri/84e8a9b2-9835-4e89-ab1a-f7915341237e": {
+    "title": "Human-Centered AI Research Intern, Human Computer Interaction",
+    "url": "https://jobs.lever.co/tri/84e8a9b2-9835-4e89-ab1a-f7915341237e",
+    "sig": "tri|human centered ai research intern human computer interaction"
+  },
+  "https://job-boards.greenhouse.io/eulerity/jobs/4735861006": {
+    "title": "Web Development Engineer Intern",
+    "url": "https://job-boards.greenhouse.io/eulerity/jobs/4735861006",
+    "sig": "eulerity|web development engineer intern"
+  },
+  "https://job-boards.greenhouse.io/rocketlab/jobs/8232634003": {
+    "title": "Flight Software Intern Summer 2027",
+    "url": "https://job-boards.greenhouse.io/rocketlab/jobs/8232634003",
+    "sig": "rocketlab|flight software intern"
+  },
+  "https://jobs.ashbyhq.com/base-power/805b2e2d-d067-4b40-8284-35d6f2a313a4": {
+    "title": "Hardware Engineering Intern",
+    "url": "https://jobs.ashbyhq.com/base-power/805b2e2d-d067-4b40-8284-35d6f2a313a4",
+    "sig": "basepower|hardware engineering intern"
+  },
+  "https://jobs.ashbyhq.com/clera/29296ec4-3893-49b5-890f-1b774fa0b4b6": {
+    "title": "Product Engineer Intern, Mobile",
+    "url": "https://jobs.ashbyhq.com/Clera/29296ec4-3893-49b5-890f-1b774fa0b4b6",
+    "sig": "clera|product engineer intern mobile"
+  },
+  "https://job-boards.greenhouse.io/cssmerge/jobs/8982023002": {
+    "title": "AI Research Intern  (BS/MS)",
+    "url": "https://job-boards.greenhouse.io/cssmerge/jobs/8982023002",
+    "sig": "cssmerge|ai research intern bs ms"
+  },
+  "https://job-boards.greenhouse.io/cssmerge/jobs/8982040002": {
+    "title": "Robotics & Autonomous Systems Intern - AHS Operations & Diagnostics",
+    "url": "https://job-boards.greenhouse.io/cssmerge/jobs/8982040002",
+    "sig": "cssmerge|robotics autonomous systems intern ahs operations diagnostics"
+  },
+  "https://job-boards.greenhouse.io/atoms/jobs/8980560002": {
+    "title": "AI Research Intern (BS/MS)",
+    "url": "https://job-boards.greenhouse.io/atoms/jobs/8980560002",
+    "sig": "atoms|ai research intern bs ms"
+  },
+  "https://jobs.ashbyhq.com/rescale/e8cc3cce-efc0-4d25-82a1-da198842248f": {
+    "title": "Intern - Software Engineer, Agent Platform",
+    "url": "https://jobs.ashbyhq.com/rescale/e8cc3cce-efc0-4d25-82a1-da198842248f",
+    "sig": "rescale|intern software engineer agent platform"
+  },
+  "https://job-boards.greenhouse.io/smartsheetjobads/jobs/8477285": {
+    "title": "Software Engineering Internship - AI Experience Team",
+    "url": "https://job-boards.greenhouse.io/smartsheetjobads/jobs/8477285",
+    "sig": "smartsheetjobads|software engineering intern ai experience team"
+  },
+  "https://veradigm.wd12.myworkdayjobs.com/en-us/vr/job/raleigh-nc/software-development-intern_jr11267": {
+    "title": "Software Development Intern",
+    "url": "https://veradigm.wd12.myworkdayjobs.com/en-US/VR/job/Raleigh-NC/Software-Development-Intern_JR11267",
+    "sig": "veradigm|software development intern"
+  },
+  "https://jobs.smartrecruiters.com/cityofphiladelphia/744000166670988": {
+    "title": "H.O.M.E Optimization Intern",
+    "url": "https://jobs.smartrecruiters.com/CityofPhiladelphia/744000166670988",
+    "sig": "cityofphiladelphia|h o m e optimization intern"
+  },
+  "https://job-boards.greenhouse.io/echodyneinternships/jobs/4734266006": {
+    "title": "Summer Intern - Security",
+    "url": "https://job-boards.greenhouse.io/echodyneinternships/jobs/4734266006",
+    "sig": "echodyneinternships|intern security"
+  },
+  "https://job-boards.greenhouse.io/echodyneinternships/jobs/4734264006": {
+    "title": "Summer Intern - Software Test Engineering ",
+    "url": "https://job-boards.greenhouse.io/echodyneinternships/jobs/4734264006",
+    "sig": "echodyneinternships|intern software test engineering"
+  },
+  "https://theclearinghouse.wd108.myworkdayjobs.com/en-us/theclearinghouse/job/new-york---lower-manhattan/intern--data---ai_jr100251": {
+    "title": "Intern, Data & AI",
+    "url": "https://theclearinghouse.wd108.myworkdayjobs.com/en-US/TheClearingHouse/job/New-York---Lower-Manhattan/Intern--Data---AI_JR100251",
+    "sig": "theclearinghouse|intern data ai"
+  },
+  "https://theclearinghouse.wd108.myworkdayjobs.com/en-us/theclearinghouse/job/new-york---lower-manhattan/intern--technology-devops_jr100248": {
+    "title": "Intern, Technology DevOps",
+    "url": "https://theclearinghouse.wd108.myworkdayjobs.com/en-US/TheClearingHouse/job/New-York---Lower-Manhattan/Intern--Technology-DevOps_JR100248",
+    "sig": "theclearinghouse|intern technology devops"
+  },
+  "https://theclearinghouse.wd108.myworkdayjobs.com/en-us/theclearinghouse/job/north-carolina---winston-salem-office/intern---infrastructure--windows---unix-security-vulnerability-management_jr100254": {
+    "title": "Intern – Infrastructure, Windows & Unix Security Vulnerability Management",
+    "url": "https://theclearinghouse.wd108.myworkdayjobs.com/en-US/TheClearingHouse/job/North-Carolina---Winston-Salem-Office/Intern---Infrastructure--Windows---Unix-Security-Vulnerability-Management_JR100254",
+    "sig": "theclearinghouse|intern infrastructure windows unix security vulnerability management"
+  },
+  "https://jobs.smartrecruiters.com/gerresheimer/744000166691199": {
+    "title": "Business Analyst Intern - Digital Transformation and AI",
+    "url": "https://jobs.smartrecruiters.com/Gerresheimer/744000166691199",
+    "sig": "gerresheimer|business analyst intern digital transformation and ai"
+  },
+  "https://takeda.wd502.myworkdayjobs.com/en-us/external/job/usa---ma---cambridge---binney-st/biotherapeutics-process-development-co-op---cell-line-development--cho-cell-engineering_r0191208": {
+    "title": "Biotherapeutics Process Development Co-op – Cell Line Development: CHO Cell Engineering",
+    "url": "https://takeda.wd502.myworkdayjobs.com/en-US/external/job/USA---MA---Cambridge---Binney-St/Biotherapeutics-Process-Development-Co-op---Cell-Line-Development--CHO-Cell-Engineering_R0191208",
+    "sig": "takeda|biotherapeutics process development coop cell line development cho cell engineering"
+  },
+  "https://takeda.wd502.myworkdayjobs.com/en-us/external/job/zurich-switzerland/end-to-end-logistics-network-business-analyst-internship--80--100--_r0195862-1": {
+    "title": "End-to-End Logistics Network Business Analyst Internship (80%-100%)",
+    "url": "https://takeda.wd502.myworkdayjobs.com/en-US/external/job/Zurich-Switzerland/End-to-End-Logistics-Network-Business-Analyst-Internship--80--100--_R0195862-1",
+    "sig": "takeda|end to end logistics network business analyst intern 80 100"
+  },
+  "https://www.amazon.jobs/jobs/10606968/apply": {
+    "title": "Software Development Engineer Intern - Artificial General Intelligence - Summer 2027",
+    "url": "https://www.amazon.jobs/jobs/10606968/apply",
+    "sig": "amazon|software development engineer intern artificial general intelligence"
+  },
+  "https://amfam.wd1.myworkdayjobs.com/en-us/amfam-private/job/wi-madison/summer-2027-intern---software-engineering--hybrid-_r39666": {
+    "title": "Summer 2027 Intern - Software Engineering - Hybrid",
+    "url": "https://amfam.wd1.myworkdayjobs.com/en-US/amfam-private/job/WI-Madison/Summer-2027-Intern---Software-Engineering--Hybrid-_R39666",
+    "sig": "americanfamilyinsurance|intern software engineering hybrid"
+  },
+  "https://oclc.wd1.myworkdayjobs.com/en-us/oclc_careers/job/dublin-oh--hybrid/software-engineer-summer-intern_r0003983": {
+    "title": "Software Engineer Summer Intern",
+    "url": "https://oclc.wd1.myworkdayjobs.com/en-US/oclc_careers/job/Dublin-OH--Hybrid/Software-Engineer-Summer-Intern_R0003983",
+    "sig": "oclc|software engineer intern"
+  },
+  "https://go.vansh.nyc/aq": {
+    "title": "Software Engineer Intern, Recommendation Performance Efficiency",
+    "url": "https://go.vansh.nyc/aQ",
+    "sig": "tiktok|software engineer intern recommendation performance efficiency"
+  },
+  "https://go.vansh.nyc/1yb": {
+    "title": "Software Engineer Intern, OOP",
+    "url": "https://go.vansh.nyc/1Yb",
+    "sig": "lockheedmartin|software engineer intern oop"
+  },
+  "https://go.vansh.nyc/1yd": {
+    "title": "Fullstack Developer Intern",
+    "url": "https://go.vansh.nyc/1Yd",
+    "sig": "alayacare|fullstack developer intern"
+  },
+  "https://go.vansh.nyc/1yo": {
+    "title": "Software QA Intern",
+    "url": "https://go.vansh.nyc/1Yo",
+    "sig": "vtindustries|software qa intern"
+  },
+  "https://go.vansh.nyc/1yq": {
+    "title": "Software Engineer Intern, Agent Platform",
+    "url": "https://go.vansh.nyc/1Yq",
+    "sig": "rescale|software engineer intern agent platform"
+  },
+  "https://synopsys.avature.net/careers/jobdetail/20082": {
+    "title": "Agentic AI Intern",
+    "url": "https://synopsys.avature.net/careers/JobDetail/20082",
+    "sig": "synopsys|agentic ai intern"
+  },
+  "https://roche.wd3.myworkdayjobs.com/rog-a2o-gene/job/south-san-francisco/xmlname-2027-summer-intern---generative-ai---scientific-reasoning---ai-for-biology-translation--aibt-_202612-131185": {
+    "title": "Generative AI & Scientific Reasoning Intern - AI for Biology Translation - Aibt",
+    "url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Generative-AI---Scientific-Reasoning---AI-for-Biology-Translation--AIBT-_202612-131185",
+    "sig": "genentech|generative ai scientific reasoning intern ai for biology translation aibt"
+  },
+  "https://roche.wd3.myworkdayjobs.com/rog-a2o-gene/job/south-san-francisco/xmlname-2027-fall-intern---pharma-technical-development---engineering-and-computer-science-focus_202612-131522": {
+    "title": "Technical Development Intern - Pharma - Engineering and Computer Science Focus",
+    "url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Fall-Intern---Pharma-Technical-Development---Engineering-and-Computer-Science-Focus_202612-131522",
+    "sig": "genentech|technical development intern pharma engineering and computer science focus"
+  },
+  "https://cmegroup.wd1.myworkdayjobs.com/en-us/cme_careers/job/chicago---20-s-wacker/applied-ai-research-internship---year-round_35121": {
+    "title": "Applied AI Research Intern",
+    "url": "https://cmegroup.wd1.myworkdayjobs.com/en-US/cme_careers/job/Chicago---20-S-Wacker/Applied-AI-Research-Internship---Year-Round_35121",
+    "sig": "cme|applied ai research intern"
+  },
+  "https://tmobile.wd1.myworkdayjobs.com/external/job/frisco-texas/summer-2027-fintech-platforms-software-engineer-internship_req383594": {
+    "title": "Fintech Platforms Software Engineer Intern",
+    "url": "https://tmobile.wd1.myworkdayjobs.com/External/job/Frisco-Texas/Summer-2027-FinTech-Platforms-Software-Engineer-Internship_REQ383594",
+    "sig": "tmobile|fintech platforms software engineer intern"
+  },
+  "https://tmobile.wd1.myworkdayjobs.com/external/job/overland-park-kansas/summer-2027-software-engineering-internship_req384171": {
+    "title": "Software Engineer Intern",
+    "url": "https://tmobile.wd1.myworkdayjobs.com/External/job/Overland-Park-Kansas/Summer-2027-Software-Engineering-Internship_REQ384171",
+    "sig": "tmobile|software engineer intern"
+  },
+  "https://ats.rippling.com/apexanalytix-careers/jobs/e3635442-1882-49d9-b0d3-b8343a7c062a": {
+    "title": "Application Developer Intern",
+    "url": "https://ats.rippling.com/apexanalytix-careers/jobs/e3635442-1882-49d9-b0d3-b8343a7c062a",
+    "sig": "apexanalytix|application developer intern"
+  },
+  "https://tmobile.wd1.myworkdayjobs.com/external/job/atlanta-georgia/summer-2027-software-engineering-internship_req383437": {
+    "title": "Software Engineer Intern",
+    "url": "https://tmobile.wd1.myworkdayjobs.com/External/job/Atlanta-Georgia/Summer-2027-Software-Engineering-Internship_REQ383437",
+    "sig": "tmobile|software engineer intern"
+  },
+  "https://careers-pgworks.icims.com/jobs/2226/job?in_iframe=1&mobile=true&needsredirect=false": {
+    "title": "Data Science Intern - Engineering Services",
+    "url": "https://careers-pgworks.icims.com/jobs/2226/job?in_iframe=1&mobile=true&needsRedirect=false",
+    "sig": "philadelphiagasworks|data science intern engineering services"
+  },
+  "https://mastercard.wd1.myworkdayjobs.com/campus/job/toronto-canada/software-engineer-intern--summer-2027---toronto--canada_r-287619": {
+    "title": "Software Engineer Intern",
+    "url": "https://mastercard.wd1.myworkdayjobs.com/Campus/job/Toronto-Canada/Software-Engineer-Intern--Summer-2027---Toronto--Canada_R-287619",
+    "sig": "mastercard|software engineer intern"
+  },
+  "https://motorolasolutions.wd5.myworkdayjobs.com/careers/job/missouri-us-offsite/software-engineer-cybersecurity-services---2027-summer-internship_r70364-1": {
+    "title": "Software Engineer Cybersecurity Services Intern",
+    "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Missouri-US-Offsite/Software-Engineer-Cybersecurity-Services---2027-Summer-Internship_R70364-1",
+    "sig": "motorolasolutions|software engineer cybersecurity services intern"
+  },
+  "https://gdit.wd5.myworkdayjobs.com/gdit_earlytalent/job/usa-va-sterling/summer-2027-artificial-intelligence---software-developer-internship_rq233477-1": {
+    "title": "Artificial Intelligence / Software Developer Intern",
+    "url": "https://gdit.wd5.myworkdayjobs.com/gdit_earlytalent/job/USA-VA-Sterling/Summer-2027-Artificial-Intelligence---Software-Developer-Internship_RQ233477-1",
+    "sig": "generaldynamicsinformation|artificial intelligence software developer intern"
+  },
+  "https://apply.careers.microsoft.com/careers/job/1970393557136624": {
+    "title": "Research Intern - OneDrive - SharePoint",
+    "url": "https://apply.careers.microsoft.com/careers/job/1970393557136624",
+    "sig": "microsoft|research intern onedrive sharepoint"
+  },
+  "https://zebra.wd501.myworkdayjobs.com/zebra_careers/job/lincolnshire-illinois/xmlname-2027-summer-internship--us----software-engineer_jr103651": {
+    "title": "Software Engineer Intern",
+    "url": "https://zebra.wd501.myworkdayjobs.com/Zebra_careers/job/Lincolnshire-Illinois/XMLNAME-2027-Summer-Internship--US----Software-Engineer_JR103651",
+    "sig": "zebra|software engineer intern"
+  },
+  "pw::https://www.systematica.com/careers::#5fecf29568bc90fe": {
+    "title": "Page changed - check Quant SPA: Systematica Investments (may mean applications opened)",
+    "url": "https://www.systematica.com/careers"
   }
 }
