@@ -3703,8 +3703,8 @@
     "sig": "morsecorpcoop|security compliance coop"
   },
   "https://ancestry.wd501.myworkdayjobs.com/en-us/careers/job/draper-utah/software-engineer---observability--co-op_r003434": {
-    "title": "Software Engineer - Observability - Co-op",
-    "url": "https://ancestry.wd501.myworkdayjobs.com/en-US/careers/job/Draper-Utah/Software-Engineer---Observability--Co-op_R003434",
+    "title": "Software Engineer – Observability, Co-op",
+    "url": "https://ancestry.wd501.myworkdayjobs.com/en-US/Careers/job/Draper-Utah/Software-Engineer---Observability--Co-op_R003434",
     "sig": "ancestry|software engineer observability coop"
   },
   "https://ancestry.wd501.myworkdayjobs.com/en-us/careers/job/remote/applied-ai-science-co-op---embedding-models-and-personalization_r003442": {
@@ -15011,7 +15011,8 @@
   },
   "https://www.samsara.com/company/careers/roles/8082093?gh_jid=8082093": {
     "title": "Software Engineering Intern",
-    "url": "https://www.samsara.com/company/careers/roles/8082093?gh_jid=8082093"
+    "url": "https://www.samsara.com/company/careers/roles/8082093?gh_jid=8082093",
+    "sig": "samsara|software engineering intern"
   },
   "https://boards.greenhouse.io/spacex/jobs/8621757002": {
     "title": "Software Engineering Intern/Co-op",
@@ -28080,7 +28081,7 @@
     "sig": "ramp|software engineering intern android"
   },
   "https://jobs.ashbyhq.com/ramp/b66be397-240b-41a6-9b05-493299b270a9": {
-    "title": "Software Engineering Intern, iOS",
+    "title": "Software Engineering Intern - iOS",
     "url": "https://jobs.ashbyhq.com/ramp/b66be397-240b-41a6-9b05-493299b270a9",
     "sig": "ramp|software engineering intern ios"
   },
@@ -31787,7 +31788,7 @@
   "https://job-boards.greenhouse.io/vardaspace/jobs/8010159003": {
     "title": "Flight Software Internship - Summer 2027",
     "url": "https://job-boards.greenhouse.io/vardaspace/jobs/8010159003",
-    "sig": "vardaspace|flight software intern"
+    "sig": "varda|flight software intern"
   },
   "https://job-boards.greenhouse.io/vardaspace/jobs/7865601003": {
     "title": "Guidance, Navigation & Controls (GNC) Internship - Summer 2027",
@@ -32321,7 +32322,7 @@
         "ats": "greenhouse",
         "token": "akunacapital",
         "ok": "2026-12-16",
-        "n": 31,
+        "n": 32,
         "nz": "2026-12-16"
       },
       "Hudson River Trading": {
@@ -32329,7 +32330,7 @@
         "ats": "greenhouse",
         "token": "wehrtyou",
         "ok": "2026-12-16",
-        "n": 83,
+        "n": 81,
         "nz": "2026-12-16"
       },
       "Optiver (US)": {
@@ -32337,7 +32338,7 @@
         "ats": "greenhouse",
         "token": "optiverus",
         "ok": "2026-12-16",
-        "n": 133,
+        "n": 134,
         "nz": "2026-12-16"
       },
       "Optiver (Campus)": {
@@ -32384,11 +32385,9 @@
       "Arrowstreet Capital": {
         "since": "2026-10-01",
         "ats": "workday",
-        "ok": "2026-12-10",
-        "n": 6,
-        "nz": "2026-12-10",
-        "err": "429 Client Error: Too Many Requests for url: https://arrowstreetcapital.wd5.myworkdayjobs.com/wday/cxs/arrowstreetcapital/Campus_Careers/job",
-        "ef": "2026-12-11"
+        "ok": "2026-12-16",
+        "n": 5,
+        "nz": "2026-12-16"
       },
       "NVIDIA": {
         "since": "2026-10-01",
@@ -32421,7 +32420,7 @@
         "since": "2026-10-01",
         "ats": "amazon",
         "ok": "2026-12-16",
-        "n": 506,
+        "n": 507,
         "nz": "2026-12-16"
       },
       "OpenAI": {
@@ -32429,7 +32428,7 @@
         "ats": "ashby",
         "token": "openai",
         "ok": "2026-12-16",
-        "n": 902,
+        "n": 908,
         "nz": "2026-12-16"
       },
       "Anthropic": {
@@ -32437,7 +32436,7 @@
         "ats": "greenhouse",
         "token": "anthropic",
         "ok": "2026-12-16",
-        "n": 720,
+        "n": 717,
         "nz": "2026-12-16"
       },
       "Databricks": {
@@ -32445,7 +32444,7 @@
         "ats": "greenhouse",
         "token": "databricks",
         "ok": "2026-12-16",
-        "n": 783,
+        "n": 779,
         "nz": "2026-12-16"
       },
       "Page: Microsoft Careers": {
@@ -32460,7 +32459,7 @@
         "ats": "greenhouse",
         "token": "andurilindustries",
         "ok": "2026-12-16",
-        "n": 2613,
+        "n": 2608,
         "nz": "2026-12-16"
       },
       "Palantir": {
@@ -32468,7 +32467,7 @@
         "ats": "lever",
         "token": "palantir",
         "ok": "2026-12-16",
-        "n": 311,
+        "n": 309,
         "nz": "2026-12-16"
       },
       "Shield AI": {
@@ -32532,14 +32531,14 @@
         "ats": "greenhouse",
         "token": "imc",
         "ok": "2026-12-16",
-        "n": 138,
+        "n": 137,
         "nz": "2026-12-16"
       },
       "AUTO-DISCOVER (all boards found in trackers)": {
         "since": "2026-10-01",
         "ats": "autodiscover",
         "ok": "2026-12-16",
-        "n": 70414,
+        "n": 70122,
         "nz": "2026-12-16"
       },
       "USAJOBS (NASA / DOE labs / NSA / federal research)": {
@@ -32566,21 +32565,21 @@
         "since": "2026-10-01",
         "ats": "github_json",
         "ok": "2026-12-16",
-        "n": 2389,
+        "n": 2394,
         "nz": "2026-12-16"
       },
       "Tracker: SimplifyJobs Summer2027 (Simplify + Pitt CSC)": {
         "since": "2026-10-01",
         "ats": "github_json",
         "ok": "2026-12-16",
-        "n": 2137,
+        "n": 2139,
         "nz": "2026-12-16"
       },
       "Tracker: NUFT Quant (auto-discovers open boards)": {
         "since": "2026-10-01",
         "ats": "nuft",
         "ok": "2026-12-16",
-        "n": 113,
+        "n": 108,
         "nz": "2026-12-16"
       },
       "Startup: YC events": {
@@ -32601,7 +32600,7 @@
         "ats": "greenhouse",
         "token": "davinciderivatives",
         "ok": "2026-12-16",
-        "n": 16,
+        "n": 18,
         "nz": "2026-12-16"
       },
       "Bessemer Fellows (relaunch detector)": {
@@ -32645,7 +32644,7 @@
         "ats": "greenhouse",
         "token": "aqr",
         "ok": "2026-12-16",
-        "n": 49,
+        "n": 48,
         "nz": "2026-12-16"
       },
       "Quant: Belvedere Trading": {
@@ -32669,7 +32668,7 @@
         "ats": "greenhouse",
         "token": "drweng",
         "ok": "2026-12-16",
-        "n": 148,
+        "n": 147,
         "nz": "2026-12-16"
       },
       "Quant: DV Trading": {
@@ -32725,7 +32724,7 @@
         "ats": "greenhouse",
         "token": "janestreet",
         "ok": "2026-12-16",
-        "n": 218,
+        "n": 216,
         "nz": "2026-12-16"
       },
       "Quant: Jump Trading": {
@@ -32733,7 +32732,7 @@
         "ats": "greenhouse",
         "token": "jumptrading",
         "ok": "2026-12-16",
-        "n": 59,
+        "n": 58,
         "nz": "2026-12-16"
       },
       "Quant: Mako Trading": {
@@ -32749,7 +32748,7 @@
         "ats": "greenhouse",
         "token": "mangroup",
         "ok": "2026-12-16",
-        "n": 52,
+        "n": 50,
         "nz": "2026-12-16"
       },
       "Quant: Marshall Wace": {
@@ -32788,7 +32787,7 @@
         "ats": "greenhouse",
         "token": "point72",
         "ok": "2026-12-16",
-        "n": 197,
+        "n": 196,
         "nz": "2026-12-16"
       },
       "Quant: Qube RT": {
@@ -32812,7 +32811,7 @@
         "ats": "greenhouse",
         "token": "squarepointcapital",
         "ok": "2026-12-16",
-        "n": 86,
+        "n": 85,
         "nz": "2026-12-16"
       },
       "Quant: Tower Research": {
@@ -32867,7 +32866,7 @@
         "ats": "greenhouse",
         "token": "worldquant",
         "ok": "2026-12-16",
-        "n": 78,
+        "n": 79,
         "nz": "2026-12-16"
       },
       "Quant: HRT (talent community)": {
@@ -32934,9 +32933,7 @@
         "ats": "pagewatch",
         "ok": "2026-12-16",
         "n": 1,
-        "nz": "2026-12-16",
-        "err": "HTTPSConnectionPool(host='group1.com', port=443): Max retries exceeded with url: /careers (Caused by ConnectTimeoutError(<HTTPSConnection(ho",
-        "ef": "2026-12-16"
+        "nz": "2026-12-16"
       },
       "Quant SPA: Wolverine Trading": {
         "since": "2026-10-01",
@@ -33003,7 +33000,9 @@
         "ats": "pagewatch",
         "ok": "2026-12-16",
         "n": 1,
-        "nz": "2026-12-16"
+        "nz": "2026-12-16",
+        "err": "403 Client Error: Forbidden for url: https://www.headlandstech.com/careers/",
+        "ef": "2026-12-16"
       },
       "Quant SPA: Cumberland (DRW)": {
         "since": "2026-10-01",
@@ -33090,7 +33089,7 @@
         "ats": "ashby",
         "token": "ramp",
         "ok": "2026-12-16",
-        "n": 185,
+        "n": 184,
         "nz": "2026-12-16"
       },
       "Quant/Tech: Modal Labs": {
@@ -33114,7 +33113,7 @@
         "ats": "greenhouse",
         "token": "scaleai",
         "ok": "2026-12-16",
-        "n": 165,
+        "n": 164,
         "nz": "2026-12-16"
       },
       "Quant/Tech: Anyscale": {
@@ -33122,7 +33121,7 @@
         "ats": "ashby",
         "token": "anyscale",
         "ok": "2026-12-16",
-        "n": 24,
+        "n": 25,
         "nz": "2026-12-16"
       },
       "Startup: Brex": {
@@ -33130,7 +33129,7 @@
         "ats": "greenhouse",
         "token": "brex",
         "ok": "2026-12-16",
-        "n": 273,
+        "n": 272,
         "nz": "2026-12-16"
       },
       "Quant/Tech: Cohere": {
@@ -33138,7 +33137,7 @@
         "ats": "ashby",
         "token": "cohere",
         "ok": "2026-12-16",
-        "n": 125,
+        "n": 128,
         "nz": "2026-12-16"
       },
       "Startup: Sierra": {
@@ -33146,7 +33145,7 @@
         "ats": "ashby",
         "token": "sierra",
         "ok": "2026-12-16",
-        "n": 200,
+        "n": 199,
         "nz": "2026-12-16"
       },
       "Startup: Notion": {
@@ -33162,7 +33161,7 @@
         "ats": "greenhouse",
         "token": "vercel",
         "ok": "2026-12-16",
-        "n": 77,
+        "n": 78,
         "nz": "2026-12-16"
       },
       "Firm SPA: Goldman Sachs": {
@@ -33248,7 +33247,7 @@
         "ats": "greenhouse",
         "token": "mavensecuritiesholdingltd",
         "ok": "2026-12-16",
-        "n": 35,
+        "n": 36,
         "nz": "2026-12-16"
       },
       "Quant: Eagle Seven": {
@@ -33310,7 +33309,7 @@
         "ats": "greenhouse",
         "token": "tastytrade",
         "ok": "2026-12-16",
-        "n": 19,
+        "n": 18,
         "nz": "2026-12-16"
       },
       "Quant: Gelber Group (Handshake board)": {
@@ -33375,7 +33374,7 @@
         "ats": "lever",
         "token": "wintermute-trading",
         "ok": "2026-12-16",
-        "n": 22,
+        "n": 21,
         "nz": "2026-12-16"
       },
       "Quant: GSR": {
@@ -33414,7 +33413,7 @@
         "ats": "greenhouse",
         "token": "falconx",
         "ok": "2026-12-16",
-        "n": 18,
+        "n": 17,
         "nz": "2026-12-16"
       },
       "Quant: Anchorage Digital": {
@@ -33462,7 +33461,7 @@
         "ats": "lever",
         "token": "gauntlet",
         "ok": "2026-12-16",
-        "n": 4,
+        "n": 5,
         "nz": "2026-12-16"
       },
       "Quant: Grayscale Investments": {
@@ -33510,7 +33509,7 @@
         "ats": "greenhouse",
         "token": "quantbot-technologies",
         "ok": "2026-12-16",
-        "n": 2,
+        "n": 1,
         "nz": "2026-12-16"
       },
       "Quant: TGS Management": {
@@ -33533,7 +33532,7 @@
         "ats": "greenhouse",
         "token": "engelhart",
         "ok": "2026-12-16",
-        "n": 7,
+        "n": 6,
         "nz": "2026-12-16"
       },
       "Quant: Gridmatic": {
@@ -33597,7 +33596,7 @@
         "ats": "lever",
         "token": "kpler",
         "ok": "2026-12-16",
-        "n": 95,
+        "n": 96,
         "nz": "2026-12-16"
       },
       "Quant: Onyx Capital Group": {
@@ -33613,7 +33612,7 @@
         "ats": "greenhouse",
         "token": "trillium",
         "ok": "2026-12-16",
-        "n": 10,
+        "n": 9,
         "nz": "2026-12-16"
       },
       "Quant: Laurion Capital Management": {
@@ -33667,7 +33666,7 @@
         "ats": "greenhouse",
         "token": "databento",
         "ok": "2026-12-16",
-        "n": 16,
+        "n": 18,
         "nz": "2026-12-16"
       },
       "Quant: IEX Group": {
@@ -33701,7 +33700,7 @@
         "ats": "greenhouse",
         "token": "alpaca",
         "ok": "2026-12-16",
-        "n": 74,
+        "n": 75,
         "nz": "2026-12-16"
       },
       "Quant: Trumid": {
@@ -33798,20 +33797,16 @@
       "Quant SPA: Volant Trading": {
         "since": "2026-10-01",
         "ats": "pagewatch",
-        "ok": "2026-12-14",
+        "ok": "2026-12-16",
         "n": 1,
-        "nz": "2026-12-14",
-        "err": "403 Client Error: Forbidden for url: https://volanttrading.com/",
-        "ef": "2026-12-15"
+        "nz": "2026-12-16"
       },
       "Quant SPA: Archelon": {
         "since": "2026-10-01",
         "ats": "pagewatch",
-        "ok": "2026-12-14",
+        "ok": "2026-12-16",
         "n": 1,
-        "nz": "2026-12-14",
-        "err": "403 Client Error: Forbidden for url: https://www.archelon-group.com/",
-        "ef": "2026-12-15"
+        "nz": "2026-12-16"
       },
       "Quant SPA: Bluefin Capital Management": {
         "since": "2026-10-01",
@@ -33872,11 +33867,9 @@
       "Quant SPA: Fulcrum Asset Management": {
         "since": "2026-10-01",
         "ats": "pagewatch",
-        "ok": "2026-12-14",
+        "ok": "2026-12-16",
         "n": 1,
-        "nz": "2026-12-14",
-        "err": "403 Client Error: Forbidden for url: https://www.fulcrumasset.com/",
-        "ef": "2026-12-15"
+        "nz": "2026-12-16"
       },
       "Quant SPA: Flowdesk": {
         "since": "2026-10-01",
@@ -33904,16 +33897,16 @@
         "ats": "pagewatch",
         "ok": "2026-12-16",
         "n": 1,
-        "nz": "2026-12-16"
+        "nz": "2026-12-16",
+        "err": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
+        "ef": "2026-12-16"
       },
       "Quant SPA: All Options": {
         "since": "2026-10-01",
         "ats": "pagewatch",
-        "ok": "2026-12-15",
+        "ok": "2026-12-16",
         "n": 1,
-        "nz": "2026-12-15",
-        "err": "HTTPSConnectionPool(host='www.alloptions-international.com', port=443): Max retries exceeded with url: /careers/ (Caused by NewConnectionErr",
-        "ef": "2026-12-16"
+        "nz": "2026-12-16"
       },
       "Quant SPA: WEBB Traders": {
         "since": "2026-10-01",
@@ -33927,7 +33920,9 @@
         "ats": "pagewatch",
         "ok": "2026-12-16",
         "n": 1,
-        "nz": "2026-12-16"
+        "nz": "2026-12-16",
+        "err": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
+        "ef": "2026-12-16"
       },
       "Quant SPA: Nyenburgh": {
         "since": "2026-10-01",
@@ -34046,7 +34041,9 @@
         "ats": "pagewatch",
         "ok": "2026-12-16",
         "n": 1,
-        "nz": "2026-12-16"
+        "nz": "2026-12-16",
+        "err": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
+        "ef": "2026-12-16"
       },
       "Quant SPA: DC Energy": {
         "since": "2026-10-01",
@@ -34125,11 +34122,9 @@
       "Quant SPA: Boston Energy Group": {
         "since": "2026-10-01",
         "ats": "pagewatch",
-        "ok": "2026-12-15",
+        "ok": "2026-12-16",
         "n": 1,
-        "nz": "2026-12-15",
-        "err": "HTTPSConnectionPool(host='www.bostonenergygroup.com', port=443): Max retries exceeded with url: /careers/ (Caused by ConnectTimeoutError(<HT",
-        "ef": "2026-12-16"
+        "nz": "2026-12-16"
       },
       "Quant SPA: Statar Capital": {
         "since": "2026-10-01",
@@ -34513,11 +34508,9 @@
       "Quant SPA: Adaptive Financial Consulting": {
         "since": "2026-10-01",
         "ats": "pagewatch",
-        "ok": "2026-12-14",
+        "ok": "2026-12-16",
         "n": 1,
-        "nz": "2026-12-14",
-        "err": "403 Client Error: Forbidden for url: https://weareadaptive.com/careers/",
-        "ef": "2026-12-15"
+        "nz": "2026-12-16"
       },
       "Quant SPA: Beacon Platform": {
         "since": "2026-10-01",
@@ -34599,7 +34592,9 @@
         "ats": "pagewatch",
         "ok": "2026-12-16",
         "n": 1,
-        "nz": "2026-12-16"
+        "nz": "2026-12-16",
+        "err": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
+        "ef": "2026-12-16"
       },
       "Quant SPA: FlexTrade Systems": {
         "since": "2026-10-01",
@@ -34624,18 +34619,16 @@
       "Quant SPA: Geneva Trading (open positions)": {
         "since": "2026-10-01",
         "ats": "pagewatch",
-        "ok": "2026-12-14",
+        "ok": "2026-12-16",
         "n": 1,
-        "nz": "2026-12-14",
-        "err": "403 Client Error: Forbidden for url: https://www.genevatrading.com/careers-open-positions/",
-        "ef": "2026-12-15"
+        "nz": "2026-12-16"
       },
       "Cyber: Cloudflare": {
         "since": "2026-10-01",
         "ats": "greenhouse",
         "token": "cloudflare",
         "ok": "2026-12-16",
-        "n": 554,
+        "n": 555,
         "nz": "2026-12-16"
       },
       "Cyber: Datadog": {
@@ -34643,7 +34636,7 @@
         "ats": "greenhouse",
         "token": "datadog",
         "ok": "2026-12-16",
-        "n": 403,
+        "n": 404,
         "nz": "2026-12-16"
       },
       "Startup: Figma": {
@@ -34667,7 +34660,7 @@
         "ats": "greenhouse",
         "token": "stripe",
         "ok": "2026-12-16",
-        "n": 736,
+        "n": 737,
         "nz": "2026-12-16"
       },
       "Startup: Mercury": {
@@ -34675,7 +34668,7 @@
         "ats": "greenhouse",
         "token": "mercury",
         "ok": "2026-12-16",
-        "n": 63,
+        "n": 64,
         "nz": "2026-12-16"
       },
       "Startup: Linear": {
@@ -34723,7 +34716,7 @@
         "ats": "ashby",
         "token": "harvey",
         "ok": "2026-12-16",
-        "n": 341,
+        "n": 339,
         "nz": "2026-12-16"
       },
       "Startup: Glean": {
@@ -34768,7 +34761,7 @@
         "ats": "ashby",
         "token": "supabase",
         "ok": "2026-12-16",
-        "n": 82,
+        "n": 81,
         "nz": "2026-12-16"
       },
       "Startup: Clerk": {
@@ -34829,7 +34822,7 @@
         "ats": "ashby",
         "token": "kalshi",
         "ok": "2026-12-16",
-        "n": 44,
+        "n": 43,
         "nz": "2026-12-16"
       },
       "Startup: Cognition": {
@@ -34837,7 +34830,7 @@
         "ats": "ashby",
         "token": "cognition",
         "ok": "2026-12-16",
-        "n": 175,
+        "n": 179,
         "nz": "2026-12-16"
       },
       "Startup: Decagon": {
@@ -34860,7 +34853,7 @@
         "ats": "greenhouse",
         "token": "flyzipline",
         "ok": "2026-12-16",
-        "n": 278,
+        "n": 277,
         "nz": "2026-12-16"
       },
       "Startup: Physical Intelligence": {
@@ -34876,7 +34869,7 @@
         "ats": "greenhouse",
         "token": "figureai",
         "ok": "2026-12-16",
-        "n": 112,
+        "n": 113,
         "nz": "2026-12-16"
       },
       "Program: OpenAI residency": {
@@ -34913,7 +34906,7 @@
         "ats": "ashby",
         "token": "far.ai",
         "ok": "2026-12-16",
-        "n": 21,
+        "n": 20,
         "nz": "2026-12-16"
       },
       "Safety: Irregular": {
@@ -35005,11 +34998,9 @@
       "Safety: PIBBSS Fellowship": {
         "since": "2026-11-19",
         "ats": "pagewatch",
-        "ok": "2026-12-14",
+        "ok": "2026-12-16",
         "n": 1,
-        "nz": "2026-12-14",
-        "err": "403 Client Error: Forbidden for url: https://princint.ai/",
-        "ef": "2026-12-15"
+        "nz": "2026-12-16"
       },
       "Safety: LASR Labs": {
         "since": "2026-11-19",
@@ -38925,7 +38916,7 @@
   },
   "https://modmed.wd501.myworkdayjobs.com/en-us/modmed12/job/boca-raton-fl/software-engineering-intern_r5148": {
     "title": "Software Engineering Intern",
-    "url": "https://modmed.wd501.myworkdayjobs.com/en-US/modmed12/job/Boca-Raton-FL/Software-Engineering-Intern_R5148",
+    "url": "https://modmed.wd501.myworkdayjobs.com/en-US/ModMed12/job/Boca-Raton-FL/Software-Engineering-Intern_R5148",
     "sig": "modmed|software engineering intern"
   },
   "https://jobs.lever.co/genbio/7d0b5764-48ce-4d06-93d2-431742d35604": {
@@ -57829,7 +57820,7 @@
     "sig": "tecsys|intern developer"
   },
   "https://plexus.wd504.myworkdayjobs.com/en-us/plexus_careers/job/neenah-wi/intern---software-engineer--fall-2026-_r035782": {
-    "title": "Intern - Software Engineer - Summer 2027",
+    "title": "Intern - Software Engineer (Summer 2027)",
     "url": "https://plexus.wd504.myworkdayjobs.com/en-US/plexus_careers/job/Neenah-WI/Intern---Software-Engineer--Fall-2026-_R035782",
     "sig": "plexus|intern software engineer"
   },
@@ -62306,7 +62297,7 @@
   "https://job-boards.greenhouse.io/vardaspace/jobs/8198267003": {
     "title": "Site Reliability Internship - Summer 2027",
     "url": "https://job-boards.greenhouse.io/vardaspace/jobs/8198267003",
-    "sig": "vardaspace|site reliability intern"
+    "sig": "varda|site reliability intern"
   },
   "https://kiongroup.wd3.myworkdayjobs.com/en-us/kiongroup/job/guadalupe-mexico/planning-automation-analytics-intern_jr-0098613-1": {
     "title": "Planning Automation/Analytics Intern",
@@ -67667,9 +67658,9 @@
     "sig": "cai|gis software developer intern"
   },
   "https://go.vansh.nyc/1dk": {
-    "title": "Software Engineer Intern",
-    "url": "https://go.vansh.nyc/1dK",
-    "sig": "arrowstreetcapital|software engineer intern"
+    "title": "Data Engineering Intern",
+    "url": "https://go.vansh.nyc/1Dk",
+    "sig": "lutron|data engineering intern"
   },
   "https://go.vansh.nyc/1e9": {
     "title": "Technology Intern, Software Engineering",
@@ -70236,8 +70227,8 @@
     "sig": "lucidmotors|intern ai ml vehicle infotainment"
   },
   "https://symbotic.wd504.myworkdayjobs.com/en-us/symbotic/job/usa-austin-tx/intern--software-engineer--front-end_r8567-1": {
-    "title": "Intern- Software Engineer, Front-End",
-    "url": "https://symbotic.wd504.myworkdayjobs.com/en-US/Symbotic/job/USA-Austin-TX/Intern--Software-Engineer--Front-End_R8567-1",
+    "title": "Intern- Software Engineer - Front-End",
+    "url": "https://symbotic.wd504.myworkdayjobs.com/en-US/symbotic/job/USA-Austin-TX/Intern--Software-Engineer--Front-End_R8567-1",
     "sig": "symbotic|intern software engineer front end"
   },
   "https://job-boards.greenhouse.io/thealleninstitute/jobs/8404052": {
@@ -74721,7 +74712,7 @@
     "sig": "racetrac|payment analytics intern"
   },
   "https://jobs.ashbyhq.com/podium-automation/6dc6b245-29ff-4ba5-97b9-c7c535426aa8": {
-    "title": "Software Engineer Intern (Summer 2027)",
+    "title": "Software Engineer Intern - Summer 2027",
     "url": "https://jobs.ashbyhq.com/podium-automation/6dc6b245-29ff-4ba5-97b9-c7c535426aa8",
     "sig": "podiumautomation|software engineer intern"
   },
@@ -79112,9 +79103,9 @@
     "sig": "cobot|ai research engineer intern"
   },
   "https://jobs.ashbyhq.com/cobot/bd9e3402-4d7f-48ad-8ce8-febb81364b56": {
-    "title": "SWE Intern, Autonomy",
+    "title": "SWE Intern, Autonomy - Rising Freshmen, Sophomores & Juniors",
     "url": "https://jobs.ashbyhq.com/cobot/bd9e3402-4d7f-48ad-8ce8-febb81364b56",
-    "sig": "cobot|swe intern autonomy"
+    "sig": "cobot|swe intern autonomy rising freshmen sophomores juniors"
   },
   "https://jobs.ashbyhq.com/goventi/d37f0740-7a60-4f1d-b421-a94fa239ff72": {
     "title": "Systems Analyst Intern – Performance Analytics",
@@ -79371,6 +79362,189 @@
     "url": "https://www.governance.ai/opportunities"
   },
   "safety::pw::https://www.governance.ai/opportunities::#5313e5bf17148de8": {
+    "title": "safety first-seen",
+    "url": "",
+    "first": "2026-12-16"
+  },
+  "https://nwis.wd12.myworkdayjobs.com/en-us/nw/job/al600-600-boulevard-south-huntsville-al/software-developer-intern-coop_jr102348": {
+    "title": "Software Developer Intern/Coop",
+    "url": "https://nwis.wd12.myworkdayjobs.com/en-US/NW/job/AL600-600-Boulevard-South-Huntsville-AL/Software-Developer-Intern-Coop_JR102348",
+    "sig": "nwis|software developer intern coop"
+  },
+  "https://jobs.smartrecruiters.com/continental/744000167394105": {
+    "title": "Mandatory Internship – People and Culture Development / Learning Team - REF101402T",
+    "url": "https://jobs.smartrecruiters.com/Continental/744000167394105",
+    "sig": "continental|mandatory intern people and culture development learning team"
+  },
+  "https://jobs.lever.co/allegiantair/e3de3667-7288-46b2-b004-f4777f75f6de": {
+    "title": "Intern, Safety and Security - Summer 2027",
+    "url": "https://jobs.lever.co/allegiantair/e3de3667-7288-46b2-b004-f4777f75f6de",
+    "sig": "allegiantair|intern safety and security"
+  },
+  "https://job-boards.greenhouse.io/vardaspace/jobs/8005821003?gh_jid=8005821003": {
+    "title": "Cybersecurity Internship - Summer 2027",
+    "url": "https://job-boards.greenhouse.io/vardaspace/jobs/8005821003?gh_jid=8005821003",
+    "sig": "vardaspace|cybersecurity intern"
+  },
+  "https://job-boards.greenhouse.io/vardaspace/jobs/8010159003?gh_jid=8010159003": {
+    "title": "Flight Software Internship - Summer 2027",
+    "url": "https://job-boards.greenhouse.io/vardaspace/jobs/8010159003?gh_jid=8010159003",
+    "sig": "vardaspace|flight software intern"
+  },
+  "https://job-boards.greenhouse.io/vardaspace/jobs/8198267003?gh_jid=8198267003": {
+    "title": "Site Reliability Internship - Summer 2027",
+    "url": "https://job-boards.greenhouse.io/vardaspace/jobs/8198267003?gh_jid=8198267003",
+    "sig": "vardaspace|site reliability intern"
+  },
+  "https://jobs.ashbyhq.com/rivianvw.tech/83dd563e-2fc2-433d-9c17-addfd23b57b3": {
+    "title": "Software Engineering Intern – Connected Vehicle Platform (April - September 2027)",
+    "url": "https://jobs.ashbyhq.com/rivianvw.tech/83dd563e-2fc2-433d-9c17-addfd23b57b3",
+    "sig": "rivianvwtech|software engineering intern connected vehicle platform april september"
+  },
+  "https://jobs.ashbyhq.com/rivianvw.tech/1f92ceaf-9471-4089-b52a-1e0abba4054c": {
+    "title": "Software Engineering Intern – Infotainment HMI Systems (April - September 2027)",
+    "url": "https://jobs.ashbyhq.com/rivianvw.tech/1f92ceaf-9471-4089-b52a-1e0abba4054c",
+    "sig": "rivianvwtech|software engineering intern infotainment hmi systems april september"
+  },
+  "https://jobs.ashbyhq.com/rivianvw.tech/d825e285-9a30-45f3-bd33-92658d8565d3": {
+    "title": "Factory Software Integration Engineering Intern (April - September 2027)",
+    "url": "https://jobs.ashbyhq.com/rivianvw.tech/d825e285-9a30-45f3-bd33-92658d8565d3",
+    "sig": "rivianvwtech|factory software integration engineering intern april september"
+  },
+  "https://jobs.ashbyhq.com/rivianvw.tech/f77dc3af-ef44-4e98-bdfe-3b93cfdd2f8c": {
+    "title": "Software Integration Engineering Intern (April 2027 - September 2027)",
+    "url": "https://jobs.ashbyhq.com/rivianvw.tech/f77dc3af-ef44-4e98-bdfe-3b93cfdd2f8c",
+    "sig": "rivianvwtech|software integration engineering intern april september"
+  },
+  "https://jobs.smartrecruiters.com/thewonderfulcompany/744000167501518": {
+    "title": "Wonderful CSR Internship, Health and Wellness Data and Analytics",
+    "url": "https://jobs.smartrecruiters.com/TheWonderfulCompany/744000167501518",
+    "sig": "thewonderfulcompany|wonderful csr intern health and wellness data and analytics"
+  },
+  "https://jobs.smartrecruiters.com/cityofphiladelphia/744000167492529": {
+    "title": "H.O.M.E Optimization Intern",
+    "url": "https://jobs.smartrecruiters.com/CityofPhiladelphia/744000167492529",
+    "sig": "cityofphiladelphia|h o m e optimization intern"
+  },
+  "https://job-boards.greenhouse.io/keyfactorinccampusrecruiting/jobs/6290647004": {
+    "title": "Software Development Intern, Analytics & AI",
+    "url": "https://job-boards.greenhouse.io/keyfactorinccampusrecruiting/jobs/6290647004",
+    "sig": "keyfactorinccampusrecruiting|software development intern analytics ai"
+  },
+  "https://jobs.ashbyhq.com/hud/5e86e5e2-6b0a-41fd-b186-631b267a9cb6": {
+    "title": "Research Engineer Intern (Summer 2027)",
+    "url": "https://jobs.ashbyhq.com/hud/5e86e5e2-6b0a-41fd-b186-631b267a9cb6",
+    "sig": "hud|research engineer intern"
+  },
+  "https://jobs.smartrecruiters.com/sia/744000167474419": {
+    "title": "Final year Internship - CIO, Data & AI Advisory",
+    "url": "https://jobs.smartrecruiters.com/Sia/744000167474419",
+    "sig": "sia|final year intern cio data ai advisory"
+  },
+  "https://jobs.smartrecruiters.com/sia/744000167473989": {
+    "title": "Final Year Internship - Consultant - CIO, Data & AI Advisory",
+    "url": "https://jobs.smartrecruiters.com/Sia/744000167473989",
+    "sig": "sia|final year intern consultant cio data ai advisory"
+  },
+  "https://jobs.smartrecruiters.com/aumovio/744000167376199": {
+    "title": "Internship - Digital Business Transformation (AI & Analytics)",
+    "url": "https://jobs.smartrecruiters.com/Aumovio/744000167376199",
+    "sig": "aumovio|intern digital business transformation ai analytics"
+  },
+  "https://nxp.wd116.myworkdayjobs.com/en-us/careers/job/bucharest/intern-software-engineer---embedded-benchmarking---thermal-characterization_r-10068507": {
+    "title": "Intern Software Engineer – Embedded Benchmarking & Thermal Characterization",
+    "url": "https://nxp.wd116.myworkdayjobs.com/en-US/careers/job/Bucharest/Intern-Software-Engineer---Embedded-Benchmarking---Thermal-Characterization_R-10068507",
+    "sig": "nxp|intern software engineer embedded benchmarking thermal characterization"
+  },
+  "https://go.vansh.nyc/228": {
+    "title": "SWE Intern, Autonomy",
+    "url": "https://go.vansh.nyc/228",
+    "sig": "cobot|swe intern autonomy"
+  },
+  "https://go.vansh.nyc/22u": {
+    "title": "AI Analyst Intern, Merchandising",
+    "url": "https://go.vansh.nyc/22u",
+    "sig": "sephora|ai analyst intern merchandising"
+  },
+  "https://go.vansh.nyc/22a": {
+    "title": "ERP Software Engineer Intern",
+    "url": "https://go.vansh.nyc/22A",
+    "sig": "mouser|erp software engineer intern"
+  },
+  "https://go.vansh.nyc/22f": {
+    "title": "Software Engineer Intern, Video-on-Demand Algorithm",
+    "url": "https://go.vansh.nyc/22F",
+    "sig": "tiktok|software engineer intern video on demand algorithm"
+  },
+  "https://go.vansh.nyc/22h": {
+    "title": "Software Developer Co-op",
+    "url": "https://go.vansh.nyc/22H",
+    "sig": "nightwing|software developer coop"
+  },
+  "https://go.vansh.nyc/22i": {
+    "title": "Cyber Scientist Intern",
+    "url": "https://go.vansh.nyc/22I",
+    "sig": "riversideresearch|cyber scientist intern"
+  },
+  "https://go.vansh.nyc/22j": {
+    "title": "Data Engineer Intern",
+    "url": "https://go.vansh.nyc/22J",
+    "sig": "lockheedmartin|data engineer intern"
+  },
+  "https://jobs.ashbyhq.com/category-labs/248a6400-c18e-4627-9c8c-1b1054869075/application?embed=true": {
+    "title": "Research Intern",
+    "url": "https://jobs.ashbyhq.com/category-labs/248a6400-c18e-4627-9c8c-1b1054869075/application?embed=true",
+    "sig": "categorylabs|research intern"
+  },
+  "https://statestreet.wd1.myworkdayjobs.com/global/job/quincy-massachusetts/software-engineering-intern---full-time-internship--jan---june-2027-_r-801241": {
+    "title": "Software Engineer Intern",
+    "url": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Quincy-Massachusetts/Software-Engineering-Intern---Full-time-Internship--Jan---June-2027-_R-801241",
+    "sig": "statestreet|software engineer intern"
+  },
+  "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmui/candidateexperience/en/sites/cx_1/job/42875": {
+    "title": "Summer Research Intern",
+    "url": "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42875",
+    "sig": "nokia|research intern"
+  },
+  "https://caresource.wd1.myworkdayjobs.com/caresource/job/remote/xmlname-2027-summer-internship-program---ai-healthcare-operations_r14126": {
+    "title": "AI Healthcare Operations Intern",
+    "url": "https://caresource.wd1.myworkdayjobs.com/caresource/job/Remote/XMLNAME-2027-Summer-Internship-Program---AI-Healthcare-Operations_R14126",
+    "sig": "caresource|ai healthcare operations intern"
+  },
+  "https://tmobile.wd1.myworkdayjobs.com/external/job/overland-park-kansas/summer-2027-ai-engineering-intern_req385419": {
+    "title": "AI Engineering Intern",
+    "url": "https://tmobile.wd1.myworkdayjobs.com/External/job/Overland-Park-Kansas/Summer-2027-AI-Engineering-Intern_REQ385419",
+    "sig": "tmobile|ai engineering intern"
+  },
+  "https://tmobile.wd1.myworkdayjobs.com/external/job/bellevue-washington/summer-2027-ai-product-innovation-internship_req385135": {
+    "title": "AI Product Innovation Intern",
+    "url": "https://tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Summer-2027-AI-Product-Innovation-Internship_REQ385135",
+    "sig": "tmobile|ai product innovation intern"
+  },
+  "https://synopsys.avature.net/careers/jobdetail/20043": {
+    "title": "AI Engineering Intern",
+    "url": "https://synopsys.avature.net/careers/JobDetail/20043",
+    "sig": "synopsys|ai engineering intern"
+  },
+  "https://myhrabc.wd5.myworkdayjobs.com/global/job/conshohocken-pa/it-software-development-intern_r2614039": {
+    "title": "IT Software Development Intern",
+    "url": "https://myhrabc.wd5.myworkdayjobs.com/Global/job/Conshohocken-PA/IT-Software-Development-Intern_R2614039",
+    "sig": "cencora|it software development intern"
+  },
+  "https://careers.arthrex.com/northamerica/job/naples-3d-application-developer-intern-fl-34108/1373643257/?ats=successfactors": {
+    "title": "3D Application Developer Intern",
+    "url": "https://careers.arthrex.com/NorthAmerica/job/Naples-3D-Application-Developer-Intern-FL-34108/1373643257/?ats=successfactors",
+    "sig": "arthrex|3d application developer intern"
+  },
+  "pw::https://volanttrading.com/::#e3b0c44298fc1c14": {
+    "title": "Page changed - check Quant SPA: Volant Trading (may mean applications opened)",
+    "url": "https://volanttrading.com/"
+  },
+  "pw::https://sparai.org/::#846c2ed65026ab3b": {
+    "title": "Page changed - check Safety: SPAR (may mean applications opened)",
+    "url": "https://sparai.org/"
+  },
+  "safety::pw::https://sparai.org/::#846c2ed65026ab3b": {
     "title": "safety first-seen",
     "url": "",
     "first": "2026-12-16"
