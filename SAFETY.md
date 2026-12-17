@@ -1,7 +1,9 @@
 # AI safety opportunities (auto-generated)
 
-_30 open item(s). Rebuilt every sweep: 2026-12-16 18:50 UTC. Includes fellowships, residencies and programs, not just internships. Program pages are listed with the date their application text last changed._
+_32 open item(s). Rebuilt every sweep: 2026-12-17 00:52 UTC. Includes fellowships, residencies and programs, not just internships. Program pages are listed with the date their application text last changed._
 
+- 2026-12-17 · [role] [WPS Health Solutions — Data & AI Governance Analyst Intern](https://recruiting2.ultipro.com/WIS1003/JobBoard/e6da0c90-f987-63dc-99a9-fb8c9014f57e/OpportunityDetail?opportunityId=63d9146b-6588-450f-9b4f-10dd8fc1bdfc) — Madison, WI · key:3f37cafbaf09
+- 2026-12-17 · [role] [Samsung Research America — Speech Research Intern - ASR Interpretability](https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8983802002) — Mountain View, CA · key:36405caef875
 - 2026-12-16 · [program page changed] [SPAR — check for new applications](https://sparai.org/) · key:84f8295ec7d6
 - 2026-12-16 · [program page changed] [GovAI fellowships — check for new applications](https://www.governance.ai/opportunities) · key:ce0d2ec3f924
 - 2026-12-04 · [role] [tri — Automated Driving Advanced Development Intern, Pre-training and Interpretability](https://jobs.lever.co/tri/435ea809-bafe-4fa8-99ae-f8b9668f3374) — Los Altos, CA · key:6fa78e11b736
