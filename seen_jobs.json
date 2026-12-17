@@ -10909,7 +10909,7 @@
   "https://jobs.lever.co/crestoperations/e012721c-e731-483d-a4e3-1a240c48bfbd": {
     "title": "Developer Intern",
     "url": "https://jobs.lever.co/crestoperations/e012721c-e731-483d-a4e3-1a240c48bfbd",
-    "sig": "crestindustries|developer intern"
+    "sig": "crestoperations|developer intern"
   },
   "https://jobs.lever.co/crestoperations/c0be0317-9219-454b-bb32-f2cd471a3efd": {
     "title": "Security Intern",
@@ -22136,9 +22136,9 @@
     "sig": "inmar|information security intern"
   },
   "https://inmar.wd1.myworkdayjobs.com/en-us/inmarcareers/job/headquarters-winston-salem-nc/software-engineering-internships--summer-2027_jy2627638": {
-    "title": "Software Engineering Internships, Summer 2027",
+    "title": "Software Engineering Internships - Summer 2027",
     "url": "https://inmar.wd1.myworkdayjobs.com/en-US/inmarcareers/job/Headquarters-Winston-Salem-NC/Software-Engineering-Internships--Summer-2027_JY2627638",
-    "sig": "inmar|software engineering intern"
+    "sig": "inmarintelligence|software engineering intern"
   },
   "https://intelcomgroup.wd3.myworkdayjobs.com/en-us/intelcom/job/canada-quebec-montreal/back-end-developer-intern---mobile-application_jr111747": {
     "title": "Back-end Developer Intern - Mobile Application",
@@ -32205,9 +32205,9 @@
     "sig": "nordson|software intern"
   },
   "https://nordsonhcm.wd501.myworkdayjobs.com/en-us/nordsoncareers/job/usa---rhode-island---east-providence/intern--software-engineering-_req53006": {
-    "title": "Intern (Software Engineering)",
+    "title": "Intern - Software Engineering",
     "url": "https://nordsonhcm.wd501.myworkdayjobs.com/en-US/nordsoncareers/job/USA---Rhode-Island---East-Providence/Intern--Software-Engineering-_REQ53006",
-    "sig": "nordsonhcm|intern software engineering"
+    "sig": "nordson|intern software engineering"
   },
   "https://costar.wd1.myworkdayjobs.com/en-us/costar_campus/job/sunnyvale-us/embedded-software-engineering-intern_r39950": {
     "title": "Embedded Software Engineering Intern",
@@ -32322,7 +32322,7 @@
         "ats": "greenhouse",
         "token": "akunacapital",
         "ok": "2026-12-17",
-        "n": 32,
+        "n": 31,
         "nz": "2026-12-17"
       },
       "Hudson River Trading": {
@@ -32338,7 +32338,7 @@
         "ats": "greenhouse",
         "token": "optiverus",
         "ok": "2026-12-17",
-        "n": 134,
+        "n": 132,
         "nz": "2026-12-17"
       },
       "Optiver (Campus)": {
@@ -32385,11 +32385,9 @@
       "Arrowstreet Capital": {
         "since": "2026-10-01",
         "ats": "workday",
-        "ok": "2026-12-16",
+        "ok": "2026-12-17",
         "n": 5,
-        "nz": "2026-12-16",
-        "err": "429 Client Error: Too Many Requests for url: https://arrowstreetcapital.wd5.myworkdayjobs.com/wday/cxs/arrowstreetcapital/Campus_Careers/job",
-        "ef": "2026-12-17"
+        "nz": "2026-12-17"
       },
       "NVIDIA": {
         "since": "2026-10-01",
@@ -32430,7 +32428,7 @@
         "ats": "ashby",
         "token": "openai",
         "ok": "2026-12-17",
-        "n": 904,
+        "n": 898,
         "nz": "2026-12-17"
       },
       "Anthropic": {
@@ -32446,7 +32444,7 @@
         "ats": "greenhouse",
         "token": "databricks",
         "ok": "2026-12-17",
-        "n": 778,
+        "n": 772,
         "nz": "2026-12-17"
       },
       "Page: Microsoft Careers": {
@@ -32525,7 +32523,7 @@
         "ats": "greenhouse",
         "token": "flowtraders",
         "ok": "2026-12-17",
-        "n": 42,
+        "n": 41,
         "nz": "2026-12-17"
       },
       "IMC Trading": {
@@ -32533,14 +32531,14 @@
         "ats": "greenhouse",
         "token": "imc",
         "ok": "2026-12-17",
-        "n": 138,
+        "n": 137,
         "nz": "2026-12-17"
       },
       "AUTO-DISCOVER (all boards found in trackers)": {
         "since": "2026-10-01",
         "ats": "autodiscover",
         "ok": "2026-12-17",
-        "n": 70720,
+        "n": 71067,
         "nz": "2026-12-17"
       },
       "USAJOBS (NASA / DOE labs / NSA / federal research)": {
@@ -32567,21 +32565,21 @@
         "since": "2026-10-01",
         "ats": "github_json",
         "ok": "2026-12-17",
-        "n": 2417,
+        "n": 2416,
         "nz": "2026-12-17"
       },
       "Tracker: SimplifyJobs Summer2027 (Simplify + Pitt CSC)": {
         "since": "2026-10-01",
         "ats": "github_json",
         "ok": "2026-12-17",
-        "n": 2171,
+        "n": 2181,
         "nz": "2026-12-17"
       },
       "Tracker: NUFT Quant (auto-discovers open boards)": {
         "since": "2026-10-01",
         "ats": "nuft",
         "ok": "2026-12-17",
-        "n": 113,
+        "n": 116,
         "nz": "2026-12-17"
       },
       "Startup: YC events": {
@@ -32734,7 +32732,7 @@
         "ats": "greenhouse",
         "token": "jumptrading",
         "ok": "2026-12-17",
-        "n": 58,
+        "n": 59,
         "nz": "2026-12-17"
       },
       "Quant: Mako Trading": {
@@ -32742,7 +32740,7 @@
         "ats": "greenhouse",
         "token": "mako",
         "ok": "2026-12-17",
-        "n": 3,
+        "n": 2,
         "nz": "2026-12-17"
       },
       "Quant: Man Group": {
@@ -32789,7 +32787,7 @@
         "ats": "greenhouse",
         "token": "point72",
         "ok": "2026-12-17",
-        "n": 197,
+        "n": 199,
         "nz": "2026-12-17"
       },
       "Quant: Qube RT": {
@@ -32935,7 +32933,9 @@
         "ats": "pagewatch",
         "ok": "2026-12-17",
         "n": 1,
-        "nz": "2026-12-17"
+        "nz": "2026-12-17",
+        "err": "HTTPSConnectionPool(host='group1.com', port=443): Max retries exceeded with url: /careers (Caused by ConnectTimeoutError(<HTTPSConnection(ho",
+        "ef": "2026-12-17"
       },
       "Quant SPA: Wolverine Trading": {
         "since": "2026-10-01",
@@ -33091,7 +33091,7 @@
         "ats": "ashby",
         "token": "ramp",
         "ok": "2026-12-17",
-        "n": 186,
+        "n": 185,
         "nz": "2026-12-17"
       },
       "Quant/Tech: Modal Labs": {
@@ -33107,7 +33107,7 @@
         "ats": "greenhouse",
         "token": "robinhood",
         "ok": "2026-12-17",
-        "n": 211,
+        "n": 212,
         "nz": "2026-12-17"
       },
       "Quant/Tech: Scale AI": {
@@ -33115,7 +33115,7 @@
         "ats": "greenhouse",
         "token": "scaleai",
         "ok": "2026-12-17",
-        "n": 163,
+        "n": 162,
         "nz": "2026-12-17"
       },
       "Quant/Tech: Anyscale": {
@@ -33139,7 +33139,7 @@
         "ats": "ashby",
         "token": "cohere",
         "ok": "2026-12-17",
-        "n": 128,
+        "n": 127,
         "nz": "2026-12-17"
       },
       "Startup: Sierra": {
@@ -33155,7 +33155,7 @@
         "ats": "ashby",
         "token": "notion",
         "ok": "2026-12-17",
-        "n": 170,
+        "n": 171,
         "nz": "2026-12-17"
       },
       "Startup: Vercel": {
@@ -33668,7 +33668,7 @@
         "ats": "greenhouse",
         "token": "databento",
         "ok": "2026-12-17",
-        "n": 19,
+        "n": 20,
         "nz": "2026-12-17"
       },
       "Quant: IEX Group": {
@@ -34126,7 +34126,9 @@
         "ats": "pagewatch",
         "ok": "2026-12-17",
         "n": 1,
-        "nz": "2026-12-17"
+        "nz": "2026-12-17",
+        "err": "HTTPSConnectionPool(host='www.bostonenergygroup.com', port=443): Max retries exceeded with url: /careers/ (Caused by ConnectTimeoutError(<HT",
+        "ef": "2026-12-17"
       },
       "Quant SPA: Statar Capital": {
         "since": "2026-10-01",
@@ -34630,7 +34632,7 @@
         "ats": "greenhouse",
         "token": "cloudflare",
         "ok": "2026-12-17",
-        "n": 558,
+        "n": 553,
         "nz": "2026-12-17"
       },
       "Cyber: Datadog": {
@@ -34718,7 +34720,7 @@
         "ats": "ashby",
         "token": "harvey",
         "ok": "2026-12-17",
-        "n": 334,
+        "n": 333,
         "nz": "2026-12-17"
       },
       "Startup: Glean": {
@@ -34855,7 +34857,7 @@
         "ats": "greenhouse",
         "token": "flyzipline",
         "ok": "2026-12-17",
-        "n": 277,
+        "n": 276,
         "nz": "2026-12-17"
       },
       "Startup: Physical Intelligence": {
@@ -34940,7 +34942,7 @@
         "ats": "greenhouse",
         "token": "goodfire",
         "ok": "2026-12-17",
-        "n": 17,
+        "n": 16,
         "nz": "2026-12-17"
       },
       "Safety: Haize Labs": {
@@ -38918,7 +38920,7 @@
   },
   "https://modmed.wd501.myworkdayjobs.com/en-us/modmed12/job/boca-raton-fl/software-engineering-intern_r5148": {
     "title": "Software Engineering Intern",
-    "url": "https://modmed.wd501.myworkdayjobs.com/en-US/modmed12/job/Boca-Raton-FL/Software-Engineering-Intern_R5148",
+    "url": "https://modmed.wd501.myworkdayjobs.com/en-US/ModMed12/job/Boca-Raton-FL/Software-Engineering-Intern_R5148",
     "sig": "modmed|software engineering intern"
   },
   "https://jobs.lever.co/genbio/7d0b5764-48ce-4d06-93d2-431742d35604": {
@@ -44949,9 +44951,9 @@
     "sig": "hp|business process automation data analytics intern"
   },
   "https://caa.wd1.myworkdayjobs.com/en-us/careers/job/denver-co/caa-icon-data-analytics-intern---summer-2027--denver--co-_jr9391": {
-    "title": "CAA ICON Sports Data Analytics Intern – Summer 2027 (Denver, CO)",
+    "title": "Data Analytics Intern",
     "url": "https://caa.wd1.myworkdayjobs.com/en-US/Careers/job/Denver-CO/CAA-ICON-Data-Analytics-Intern---Summer-2027--Denver--CO-_JR9391",
-    "sig": "caa|caa icon sports data analytics intern denver co"
+    "sig": "creativeartistsagency|data analytics intern"
   },
   "https://generac.wd5.myworkdayjobs.com/en-us/external/job/usa---co-fort-collins/micro-grid-systems-engineering-summer-intern_jr17432": {
     "title": "Micro-Grid Systems Engineering Summer Intern",
@@ -58967,8 +58969,8 @@
   },
   "https://boseallaboutme.wd503.myworkdayjobs.com/en-us/bose_careers/job/us-ma---framingham/software-dsp-research-engineer-co-op_r29369": {
     "title": "Software/DSP Research Engineer Co-op",
-    "url": "https://boseallaboutme.wd503.myworkdayjobs.com/en-US/bose_careers/job/US-MA---Framingham/Software-DSP-Research-Engineer-Co-op_R29369",
-    "sig": "bose|software dsp research engineer coop"
+    "url": "https://boseallaboutme.wd503.myworkdayjobs.com/en-US/Bose_Careers/job/US-MA---Framingham/Software-DSP-Research-Engineer-Co-op_R29369",
+    "sig": "boseallaboutme|software dsp research engineer coop"
   },
   "https://job-boards.greenhouse.io/schonfeld/jobs/8350719": {
     "title": "2027 Emerging Markets and Delta One Quantitative Researcher/Strat Intern",
@@ -66005,9 +66007,9 @@
     "sig": "baskhealth|frontend engineer intern frontend engineering"
   },
   "https://go.vansh.nyc/1wc": {
-    "title": "Frontend Engineering Intern",
-    "url": "https://go.vansh.nyc/1wc",
-    "sig": "bask|frontend engineering intern"
+    "title": "Software Engineering Intern, Agent Engineering",
+    "url": "https://go.vansh.nyc/1Wc",
+    "sig": "smartsheet|software engineering intern agent engineering"
   },
   "https://tmobile.wd1.myworkdayjobs.com/external/job/bellevue-washington/summer-2027-ai-engineering-internship_req380765": {
     "title": "AI Engineering Intern",
@@ -67660,9 +67662,9 @@
     "sig": "cai|gis software developer intern"
   },
   "https://go.vansh.nyc/1dk": {
-    "title": "Software Engineer Intern",
-    "url": "https://go.vansh.nyc/1dK",
-    "sig": "arrowstreetcapital|software engineer intern"
+    "title": "Data Engineering Intern",
+    "url": "https://go.vansh.nyc/1Dk",
+    "sig": "lutron|data engineering intern"
   },
   "https://go.vansh.nyc/1e9": {
     "title": "Technology Intern, Software Engineering",
@@ -75185,8 +75187,8 @@
   },
   "https://firstpremier.wd503.myworkdayjobs.com/en-us/premier_careers/job/sioux-falls-sd/premier-software-development-internship_r-557-1": {
     "title": "PREMIER Software Development Internship",
-    "url": "https://firstpremier.wd503.myworkdayjobs.com/en-US/PREMIER_Careers/job/Sioux-Falls-SD/PREMIER-Software-Development-Internship_R-557-1",
-    "sig": "firstpremier|premier software development intern"
+    "url": "https://firstpremier.wd503.myworkdayjobs.com/en-US/premier_careers/job/Sioux-Falls-SD/PREMIER-Software-Development-Internship_R-557-1",
+    "sig": "firstpremierbank|premier software development intern"
   },
   "https://modernatx.wd1.myworkdayjobs.com/en-us/m_tx/job/norwood-massachusetts/maintenance---operations--m-o--co-op---software-focus_r20036": {
     "title": "Maintenance & Operations - M&O Co-Op - Software Focus",
@@ -76132,9 +76134,9 @@
     "sig": "raveaerospace|software engineering intern test automation"
   },
   "https://go.vansh.nyc/1ue": {
-    "title": "Software Engineer Intern, Find Team",
-    "url": "https://go.vansh.nyc/1UE",
-    "sig": "smartsheetjobads|software engineer intern find team"
+    "title": "Software Engineering Intern, Table Team",
+    "url": "https://go.vansh.nyc/1Ue",
+    "sig": "smartsheet|software engineering intern table team"
   },
   "https://go.vansh.nyc/1ui": {
     "title": "AI and Data Analyst Intern",
@@ -76602,7 +76604,7 @@
   "https://go.vansh.nyc/1v5": {
     "title": "Software Engineering Intern, Knowledge Graph",
     "url": "https://go.vansh.nyc/1V5",
-    "sig": "smartsheetjobads|software engineering intern knowledge graph"
+    "sig": "smartsheet|software engineering intern knowledge graph"
   },
   "https://go.vansh.nyc/1v9": {
     "title": "FPGA Digital Design Engineering Intern",
@@ -78850,9 +78852,9 @@
     "sig": "johnshopkinsappliedphysicslaboratory|software development intern multi mission planning development"
   },
   "https://go.vansh.nyc/21i": {
-    "title": "IT Security Engineer Intern",
-    "url": "https://go.vansh.nyc/21i",
-    "sig": "innovativedefense|it security engineer intern"
+    "title": "Software Developer Intern, Java",
+    "url": "https://go.vansh.nyc/21I",
+    "sig": "wrberkley|software developer intern java"
   },
   "https://go.vansh.nyc/21j": {
     "title": "Machine Learning Engineer Intern",
@@ -79280,19 +79282,19 @@
     "sig": "nvidia|industrial automation and simulation intern omniverse product management"
   },
   "https://go.vansh.nyc/22c": {
-    "title": "Software Development Engineer Intern",
-    "url": "https://go.vansh.nyc/22c",
-    "sig": "mouser|software development engineer intern"
+    "title": "Data Engineer Intern",
+    "url": "https://go.vansh.nyc/22C",
+    "sig": "lockheedmartin|data engineer intern"
   },
   "https://go.vansh.nyc/22d": {
-    "title": "Systems Engineer Intern",
-    "url": "https://go.vansh.nyc/22d",
-    "sig": "mouser|systems engineer intern"
+    "title": "3D Application Developer Intern",
+    "url": "https://go.vansh.nyc/22D",
+    "sig": "arthrex|3d application developer intern"
   },
   "https://go.vansh.nyc/22e": {
-    "title": "Artificial Intelligence Development Intern",
-    "url": "https://go.vansh.nyc/22e",
-    "sig": "mouser|artificial intelligence development intern"
+    "title": "Software Engineering Intern, Active Devices Pump",
+    "url": "https://go.vansh.nyc/22E",
+    "sig": "bbraun|software engineering intern active devices pump"
   },
   "https://go.vansh.nyc/22k": {
     "title": "Development Analytics Intern, Fund Development",
@@ -79875,5 +79877,115 @@
     "title": "safety first-seen",
     "url": "",
     "first": "2026-12-17"
+  },
+  "https://jobs.smartrecruiters.com/boschgroup/744000167596321": {
+    "title": "AI-Native Software Engineering Intern ",
+    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000167596321",
+    "sig": "boschgroup|ai native software engineering intern"
+  },
+  "https://jobs.smartrecruiters.com/boschgroup/744000167591909": {
+    "title": "Intern, Workshop Network Development & Digital Excellence",
+    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000167591909",
+    "sig": "boschgroup|intern workshop network development digital excellence"
+  },
+  "https://jobs.smartrecruiters.com/boschgroup/744000167590679": {
+    "title": "【PS-SC/EBY3-JP】Internship: Web applications for vehicle-to-cloud connectivity solutions",
+    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000167590679",
+    "sig": "boschgroup|ps sc eby3 jp intern web applications for vehicle to cloud connectivity solutions"
+  },
+  "https://lucidmotors.com/careers/search/5290762007?gh_jid=5290762007": {
+    "title": "Intern, Associate HR Systems Functional Analyst, Summer 2027",
+    "url": "https://lucidmotors.com/careers/search/5290762007?gh_jid=5290762007",
+    "sig": "lucidmotors|intern associate hr systems functional analyst"
+  },
+  "https://hendrick.wd5.myworkdayjobs.com/en-us/hmscareers/job/hendrick-technical-solutions/engineering-intern---facilities-development---capital-projects_r-84584-1": {
+    "title": "Engineering Intern – Facilities Development & Capital Projects",
+    "url": "https://hendrick.wd5.myworkdayjobs.com/en-US/HMSCareers/job/Hendrick-Technical-Solutions/Engineering-Intern---Facilities-Development---Capital-Projects_R-84584-1",
+    "sig": "hendrick|engineering intern facilities development capital projects"
+  },
+  "https://jobs.ashbyhq.com/antares/08f923d7-9989-4e4e-8e45-81dbfb95e483": {
+    "title": "Systems Engineering Intern - Summer 2027",
+    "url": "https://jobs.ashbyhq.com/Antares/08f923d7-9989-4e4e-8e45-81dbfb95e483",
+    "sig": "antares|systems engineering intern"
+  },
+  "https://jobs.lever.co/woven-by-toyota/1bf44129-f171-4896-ae20-5a1d6e688aaf": {
+    "title": "Machine Learning Platform Engineer (Internship)",
+    "url": "https://jobs.lever.co/woven-by-toyota/1bf44129-f171-4896-ae20-5a1d6e688aaf",
+    "sig": "wovenbytoyota|machine learning platform engineer intern"
+  },
+  "https://jobs.lever.co/woven-by-toyota/e91bbef9-676b-4f4b-ab1a-0b08066eab51": {
+    "title": "Research Engineer, Applied Robot Learning (Internship)",
+    "url": "https://jobs.lever.co/woven-by-toyota/e91bbef9-676b-4f4b-ab1a-0b08066eab51",
+    "sig": "wovenbytoyota|research engineer applied robot learning intern"
+  },
+  "https://jobs.lever.co/woven-by-toyota/5ecb5df1-95b2-41c6-9743-d7dc3b82bad8": {
+    "title": "Software Engineer, Applied Robot Learning (Internship)",
+    "url": "https://jobs.lever.co/woven-by-toyota/5ecb5df1-95b2-41c6-9743-d7dc3b82bad8",
+    "sig": "wovenbytoyota|software engineer applied robot learning intern"
+  },
+  "https://jobs.ashbyhq.com/handshake/6741d7db-47e5-4ccf-835c-0abb2d03d774": {
+    "title": "Software Engineer Intern",
+    "url": "https://jobs.ashbyhq.com/handshake/6741d7db-47e5-4ccf-835c-0abb2d03d774",
+    "sig": "handshake|software engineer intern"
+  },
+  "https://materialise.wd103.myworkdayjobs.com/en-us/materialise_jobs/job/kuala-lumpur/software-test-engineer--internship-_jr104814": {
+    "title": "Software Test Engineer (Internship)",
+    "url": "https://materialise.wd103.myworkdayjobs.com/en-US/materialise_jobs/job/Kuala-Lumpur/Software-Test-Engineer--Internship-_JR104814",
+    "sig": "materialise|software test engineer intern"
+  },
+  "https://go.vansh.nyc/22w": {
+    "title": "Revenue Operations Analytics Intern",
+    "url": "https://go.vansh.nyc/22w",
+    "sig": "smartsheet|revenue operations analytics intern"
+  },
+  "https://go.vansh.nyc/23o": {
+    "title": "AI Program Intern",
+    "url": "https://go.vansh.nyc/23o",
+    "sig": "mackenzieinvestments|ai program intern"
+  },
+  "https://go.vansh.nyc/23p": {
+    "title": "Data Engineer Intern",
+    "url": "https://go.vansh.nyc/23p",
+    "sig": "universityofphoenix|data engineer intern"
+  },
+  "https://go.vansh.nyc/23s": {
+    "title": "Software Engineer Intern, Create, Onboarding & Learning Team",
+    "url": "https://go.vansh.nyc/23s",
+    "sig": "smartsheet|software engineer intern create onboarding learning team"
+  },
+  "https://go.vansh.nyc/23t": {
+    "title": "Onshape Security Engineering Intern",
+    "url": "https://go.vansh.nyc/23t",
+    "sig": "ptc|onshape security engineering intern"
+  },
+  "https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/90-western-pkybedford/xmlname-2027-summer-student-opportunities-capital-markets--qts---software-developer--4-months--halifax_r-0000195037": {
+    "title": "Capital Markets Intern - Quantitative Technology Services, Software Developer",
+    "url": "https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/90-WESTERN-PKYBEDFORD/XMLNAME-2027-Summer-Student-Opportunities-Capital-Markets--QTS---Software-Developer--4-months--Halifax_R-0000195037",
+    "sig": "royalbankofcanada|capital markets intern quantitative technology services software developer"
+  },
+  "https://www.tesla.com/careers/search/job/293239": {
+    "title": "Software Engineer Intern - Service Engineering Toolbox Team",
+    "url": "https://www.tesla.com/careers/search/job/293239",
+    "sig": "tesla|software engineer intern service engineering toolbox team"
+  },
+  "https://www.tesla.com/careers/search/job/293242": {
+    "title": "Machine Learning Software Engineer Intern - Information Security",
+    "url": "https://www.tesla.com/careers/search/job/293242",
+    "sig": "tesla|machine learning software engineer intern information security"
+  },
+  "https://rbc.wd3.myworkdayjobs.com/rbcearlytalent1/job/90-western-pkybedford/xmlname-2027-summer-student-opportunities-capital-markets--qts---software-developer--4-months--halifax_r-0000195037-1": {
+    "title": "Capital Markets Co-op - QTS, Software Developer",
+    "url": "https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/90-WESTERN-PKYBEDFORD/XMLNAME-2027-Summer-Student-Opportunities-Capital-Markets--QTS---Software-Developer--4-months--Halifax_R-0000195037-1",
+    "sig": "royalbankofcanada|capital markets coop qts software developer"
+  },
+  "https://amat.wd1.myworkdayjobs.com/external/job/santa-claraca/summer-2027-ai-machine-learning-engineering-intern--master-s-phd--santa-clara--ca-_r2635961": {
+    "title": "AI/Machine Learning Engineering Intern",
+    "url": "https://amat.wd1.myworkdayjobs.com/External/job/Santa-ClaraCA/Summer-2027-AI-Machine-Learning-Engineering-Intern--Master-s-PhD--Santa-Clara--CA-_R2635961",
+    "sig": "appliedmaterials|ai machine learning engineering intern"
+  },
+  "https://bmo.wd3.myworkdayjobs.com/privileged/job/toronto-on-can/bmo-capital-markets-summer-2027-global-markets-analyst---quantitative-developer--toronto_r260002168": {
+    "title": "Global Markets Analyst Intern - Quantitative",
+    "url": "https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/BMO-Capital-Markets-Summer-2027-Global-Markets-Analyst---Quantitative-Developer--Toronto_R260002168",
+    "sig": "bankofmontreal|global markets analyst intern quantitative"
   }
 }
