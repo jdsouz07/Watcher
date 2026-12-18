@@ -865,17 +865,17 @@
     "sig": "hermeus|mission systems engineering intern"
   },
   "https://jobs.lever.co/hermeus/5b08e2df-c9db-4831-aece-67d89e744796": {
-    "title": "Software Engineering Intern (Command & Control) - Summer 2027",
+    "title": "Software Engineering Intern - Command & Control - Summer 2027",
     "url": "https://jobs.lever.co/hermeus/5b08e2df-c9db-4831-aece-67d89e744796",
     "sig": "hermeus|software engineering intern command control"
   },
   "https://jobs.lever.co/hermeus/d87ed913-affc-475e-b721-c5b5f11c3c7b": {
-    "title": "Software Engineering Intern (HIL) - Spring/Summer 2027",
+    "title": "Software Engineering Intern - HIL - Spring/Summer 2027",
     "url": "https://jobs.lever.co/hermeus/d87ed913-affc-475e-b721-c5b5f11c3c7b",
     "sig": "hermeus|software engineering intern hil"
   },
   "https://jobs.lever.co/hermeus/445db430-6f81-41cf-847a-56a947afb936": {
-    "title": "Software Engineering Intern (Modeling & Simulation) - Spring/Summer 2027",
+    "title": "Software Engineering Intern - Modeling & Simulation - Spring/Summer 2027",
     "url": "https://jobs.lever.co/hermeus/445db430-6f81-41cf-847a-56a947afb936",
     "sig": "hermeus|software engineering intern modeling simulation"
   },
@@ -30407,7 +30407,7 @@
     "sig": "bpinternational|intern technology data ai malaysia"
   },
   "https://jobs.lever.co/hermeus/78008094-ca81-4a0c-9a18-93b30f932acd": {
-    "title": "Flight Software Engineering Intern (Simulation/Hardware-In-The-Loop) - Spring & Summer 2027",
+    "title": "Flight Software Engineering Intern - Simulation/Hardware-In-The-Loop - Spring & Summer 2027",
     "url": "https://jobs.lever.co/hermeus/78008094-ca81-4a0c-9a18-93b30f932acd",
     "sig": "hermeus|flight software engineering intern simulation hardware in the loop"
   },
@@ -32339,7 +32339,7 @@
         "ats": "greenhouse",
         "token": "optiverus",
         "ok": "2026-12-18",
-        "n": 133,
+        "n": 135,
         "nz": "2026-12-18"
       },
       "Optiver (Campus)": {
@@ -32423,7 +32423,7 @@
         "since": "2026-10-01",
         "ats": "amazon",
         "ok": "2026-12-18",
-        "n": 511,
+        "n": 510,
         "nz": "2026-12-18"
       },
       "OpenAI": {
@@ -32431,7 +32431,7 @@
         "ats": "ashby",
         "token": "openai",
         "ok": "2026-12-18",
-        "n": 890,
+        "n": 891,
         "nz": "2026-12-18"
       },
       "Anthropic": {
@@ -32439,7 +32439,7 @@
         "ats": "greenhouse",
         "token": "anthropic",
         "ok": "2026-12-18",
-        "n": 720,
+        "n": 719,
         "nz": "2026-12-18"
       },
       "Databricks": {
@@ -32447,7 +32447,7 @@
         "ats": "greenhouse",
         "token": "databricks",
         "ok": "2026-12-18",
-        "n": 754,
+        "n": 751,
         "nz": "2026-12-18"
       },
       "Page: Microsoft Careers": {
@@ -32526,7 +32526,7 @@
         "ats": "greenhouse",
         "token": "flowtraders",
         "ok": "2026-12-18",
-        "n": 41,
+        "n": 43,
         "nz": "2026-12-18"
       },
       "IMC Trading": {
@@ -32541,7 +32541,7 @@
         "since": "2026-10-01",
         "ats": "autodiscover",
         "ok": "2026-12-18",
-        "n": 70286,
+        "n": 70409,
         "nz": "2026-12-18"
       },
       "USAJOBS (NASA / DOE labs / NSA / federal research)": {
@@ -32568,21 +32568,21 @@
         "since": "2026-10-01",
         "ats": "github_json",
         "ok": "2026-12-18",
-        "n": 2420,
+        "n": 2435,
         "nz": "2026-12-18"
       },
       "Tracker: SimplifyJobs Summer2027 (Simplify + Pitt CSC)": {
         "since": "2026-10-01",
         "ats": "github_json",
         "ok": "2026-12-18",
-        "n": 2244,
+        "n": 2246,
         "nz": "2026-12-18"
       },
       "Tracker: NUFT Quant (auto-discovers open boards)": {
         "since": "2026-10-01",
         "ats": "nuft",
         "ok": "2026-12-18",
-        "n": 113,
+        "n": 114,
         "nz": "2026-12-18"
       },
       "Startup: YC events": {
@@ -32727,7 +32727,7 @@
         "ats": "greenhouse",
         "token": "janestreet",
         "ok": "2026-12-18",
-        "n": 215,
+        "n": 214,
         "nz": "2026-12-18"
       },
       "Quant: Jump Trading": {
@@ -32751,7 +32751,7 @@
         "ats": "greenhouse",
         "token": "mangroup",
         "ok": "2026-12-18",
-        "n": 52,
+        "n": 51,
         "nz": "2026-12-18"
       },
       "Quant: Marshall Wace": {
@@ -32798,7 +32798,7 @@
         "ats": "greenhouse",
         "token": "quberesearchandtechnologies",
         "ok": "2026-12-18",
-        "n": 209,
+        "n": 208,
         "nz": "2026-12-18"
       },
       "Quant: Schonfeld": {
@@ -32814,7 +32814,7 @@
         "ats": "greenhouse",
         "token": "squarepointcapital",
         "ok": "2026-12-18",
-        "n": 85,
+        "n": 84,
         "nz": "2026-12-18"
       },
       "Quant: Tower Research": {
@@ -32838,7 +32838,7 @@
         "ats": "greenhouse",
         "token": "virtu",
         "ok": "2026-12-18",
-        "n": 39,
+        "n": 40,
         "nz": "2026-12-18"
       },
       "Quant: Voloridge": {
@@ -32934,11 +32934,9 @@
       "Quant SPA: Group One Trading": {
         "since": "2026-10-01",
         "ats": "pagewatch",
-        "ok": "2026-12-17",
+        "ok": "2026-12-18",
         "n": 1,
-        "nz": "2026-12-17",
-        "err": "HTTPSConnectionPool(host='group1.com', port=443): Max retries exceeded with url: /careers (Caused by ConnectTimeoutError(<HTTPSConnection(ho",
-        "ef": "2026-12-18"
+        "nz": "2026-12-18"
       },
       "Quant SPA: Wolverine Trading": {
         "since": "2026-10-01",
@@ -33150,7 +33148,7 @@
         "ats": "ashby",
         "token": "sierra",
         "ok": "2026-12-18",
-        "n": 197,
+        "n": 195,
         "nz": "2026-12-18"
       },
       "Startup: Notion": {
@@ -33601,7 +33599,7 @@
         "ats": "lever",
         "token": "kpler",
         "ok": "2026-12-18",
-        "n": 95,
+        "n": 94,
         "nz": "2026-12-18"
       },
       "Quant: Onyx Capital Group": {
@@ -33802,20 +33800,16 @@
       "Quant SPA: Volant Trading": {
         "since": "2026-10-01",
         "ats": "pagewatch",
-        "ok": "2026-12-17",
+        "ok": "2026-12-18",
         "n": 1,
-        "nz": "2026-12-17",
-        "err": "403 Client Error: Forbidden for url: https://volanttrading.com/",
-        "ef": "2026-12-18"
+        "nz": "2026-12-18"
       },
       "Quant SPA: Archelon": {
         "since": "2026-10-01",
         "ats": "pagewatch",
-        "ok": "2026-12-17",
+        "ok": "2026-12-18",
         "n": 1,
-        "nz": "2026-12-17",
-        "err": "403 Client Error: Forbidden for url: https://www.archelon-group.com/",
-        "ef": "2026-12-18"
+        "nz": "2026-12-18"
       },
       "Quant SPA: Bluefin Capital Management": {
         "since": "2026-10-01",
@@ -33876,11 +33870,9 @@
       "Quant SPA: Fulcrum Asset Management": {
         "since": "2026-10-01",
         "ats": "pagewatch",
-        "ok": "2026-12-17",
+        "ok": "2026-12-18",
         "n": 1,
-        "nz": "2026-12-17",
-        "err": "403 Client Error: Forbidden for url: https://www.fulcrumasset.com/",
-        "ef": "2026-12-18"
+        "nz": "2026-12-18"
       },
       "Quant SPA: Flowdesk": {
         "since": "2026-10-01",
@@ -33908,16 +33900,16 @@
         "ats": "pagewatch",
         "ok": "2026-12-18",
         "n": 1,
-        "nz": "2026-12-18"
+        "nz": "2026-12-18",
+        "err": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
+        "ef": "2026-12-18"
       },
       "Quant SPA: All Options": {
         "since": "2026-10-01",
         "ats": "pagewatch",
-        "ok": "2026-12-17",
+        "ok": "2026-12-18",
         "n": 1,
-        "nz": "2026-12-17",
-        "err": "HTTPSConnectionPool(host='www.alloptions-international.com', port=443): Max retries exceeded with url: /careers/ (Caused by NewConnectionErr",
-        "ef": "2026-12-18"
+        "nz": "2026-12-18"
       },
       "Quant SPA: WEBB Traders": {
         "since": "2026-10-01",
@@ -33931,7 +33923,9 @@
         "ats": "pagewatch",
         "ok": "2026-12-18",
         "n": 1,
-        "nz": "2026-12-18"
+        "nz": "2026-12-18",
+        "err": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
+        "ef": "2026-12-18"
       },
       "Quant SPA: Nyenburgh": {
         "since": "2026-10-01",
@@ -34050,7 +34044,9 @@
         "ats": "pagewatch",
         "ok": "2026-12-18",
         "n": 1,
-        "nz": "2026-12-18"
+        "nz": "2026-12-18",
+        "err": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
+        "ef": "2026-12-18"
       },
       "Quant SPA: DC Energy": {
         "since": "2026-10-01",
@@ -34129,11 +34125,9 @@
       "Quant SPA: Boston Energy Group": {
         "since": "2026-10-01",
         "ats": "pagewatch",
-        "ok": "2026-12-17",
+        "ok": "2026-12-18",
         "n": 1,
-        "nz": "2026-12-17",
-        "err": "HTTPSConnectionPool(host='www.bostonenergygroup.com', port=443): Max retries exceeded with url: /careers/ (Caused by ConnectTimeoutError(<HT",
-        "ef": "2026-12-18"
+        "nz": "2026-12-18"
       },
       "Quant SPA: Statar Capital": {
         "since": "2026-10-01",
@@ -34167,11 +34161,9 @@
       "Quant SPA: InCommodities North America": {
         "since": "2026-10-01",
         "ats": "pagewatch",
-        "ok": "2026-12-17",
+        "ok": "2026-12-18",
         "n": 1,
-        "nz": "2026-12-17",
-        "err": "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))",
-        "ef": "2026-12-18"
+        "nz": "2026-12-18"
       },
       "Quant SPA: HC Tech (HC Technologies)": {
         "since": "2026-10-01",
@@ -34519,11 +34511,9 @@
       "Quant SPA: Adaptive Financial Consulting": {
         "since": "2026-10-01",
         "ats": "pagewatch",
-        "ok": "2026-12-17",
+        "ok": "2026-12-18",
         "n": 1,
-        "nz": "2026-12-17",
-        "err": "403 Client Error: Forbidden for url: https://weareadaptive.com/careers/",
-        "ef": "2026-12-18"
+        "nz": "2026-12-18"
       },
       "Quant SPA: Beacon Platform": {
         "since": "2026-10-01",
@@ -34605,7 +34595,9 @@
         "ats": "pagewatch",
         "ok": "2026-12-18",
         "n": 1,
-        "nz": "2026-12-18"
+        "nz": "2026-12-18",
+        "err": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
+        "ef": "2026-12-18"
       },
       "Quant SPA: FlexTrade Systems": {
         "since": "2026-10-01",
@@ -34630,18 +34622,16 @@
       "Quant SPA: Geneva Trading (open positions)": {
         "since": "2026-10-01",
         "ats": "pagewatch",
-        "ok": "2026-12-17",
+        "ok": "2026-12-18",
         "n": 1,
-        "nz": "2026-12-17",
-        "err": "403 Client Error: Forbidden for url: https://www.genevatrading.com/careers-open-positions/",
-        "ef": "2026-12-18"
+        "nz": "2026-12-18"
       },
       "Cyber: Cloudflare": {
         "since": "2026-10-01",
         "ats": "greenhouse",
         "token": "cloudflare",
         "ok": "2026-12-18",
-        "n": 555,
+        "n": 557,
         "nz": "2026-12-18"
       },
       "Cyber: Datadog": {
@@ -34649,7 +34639,7 @@
         "ats": "greenhouse",
         "token": "datadog",
         "ok": "2026-12-18",
-        "n": 404,
+        "n": 402,
         "nz": "2026-12-18"
       },
       "Startup: Figma": {
@@ -34673,7 +34663,7 @@
         "ats": "greenhouse",
         "token": "stripe",
         "ok": "2026-12-18",
-        "n": 742,
+        "n": 741,
         "nz": "2026-12-18"
       },
       "Startup: Mercury": {
@@ -34713,7 +34703,7 @@
         "ats": "ashby",
         "token": "perplexity",
         "ok": "2026-12-18",
-        "n": 151,
+        "n": 152,
         "nz": "2026-12-18"
       },
       "Startup: ElevenLabs": {
@@ -34790,7 +34780,7 @@
         "ats": "ashby",
         "token": "posthog",
         "ok": "2026-12-18",
-        "n": 7,
+        "n": 6,
         "nz": "2026-12-18"
       },
       "Startup: Sentry": {
@@ -34805,7 +34795,7 @@
         "ats": "greenhouse",
         "token": "tailscale",
         "ok": "2026-12-18",
-        "n": 104,
+        "n": 95,
         "nz": "2026-12-18"
       },
       "Startup: Rippling": {
@@ -34843,7 +34833,7 @@
         "ats": "ashby",
         "token": "cognition",
         "ok": "2026-12-18",
-        "n": 176,
+        "n": 182,
         "nz": "2026-12-18"
       },
       "Startup: Decagon": {
@@ -35011,11 +35001,9 @@
       "Safety: PIBBSS Fellowship": {
         "since": "2026-11-19",
         "ats": "pagewatch",
-        "ok": "2026-12-17",
+        "ok": "2026-12-18",
         "n": 1,
-        "nz": "2026-12-17",
-        "err": "403 Client Error: Forbidden for url: https://princint.ai/",
-        "ef": "2026-12-18"
+        "nz": "2026-12-18"
       },
       "Safety: LASR Labs": {
         "since": "2026-11-19",
@@ -65330,9 +65318,9 @@
     "sig": "nxp|automotive systems applications engineer intern"
   },
   "https://go.vansh.nyc/1uy": {
-    "title": "Software Engineer Intern, Embedded Systems I",
-    "url": "https://go.vansh.nyc/1uy",
-    "sig": "cisco|software engineer intern embedded systems i"
+    "title": "Cybersecurity Engineer Intern",
+    "url": "https://go.vansh.nyc/1uY",
+    "sig": "asteralabs|cybersecurity engineer intern"
   },
   "https://go.vansh.nyc/1uz": {
     "title": "Engineering Documentation and AI Automation Co-op",
@@ -67673,9 +67661,9 @@
     "sig": "cai|gis software developer intern"
   },
   "https://go.vansh.nyc/1dk": {
-    "title": "Data Engineering Intern",
-    "url": "https://go.vansh.nyc/1Dk",
-    "sig": "lutron|data engineering intern"
+    "title": "Software Engineer Intern",
+    "url": "https://go.vansh.nyc/1dK",
+    "sig": "arrowstreetcapital|software engineer intern"
   },
   "https://go.vansh.nyc/1e9": {
     "title": "Technology Intern, Software Engineering",
@@ -71456,9 +71444,9 @@
     "sig": "ecjobb|software development engineer intern"
   },
   "https://job-boards.greenhouse.io/ecjobb/jobs/8230777": {
-    "title": "Software Development Engineer Intern (Full Stack)",
+    "title": "Software Engineer Intern - Full Stack",
     "url": "https://job-boards.greenhouse.io/ecjobb/jobs/8230777",
-    "sig": "ecjobb|software development engineer intern full stack"
+    "sig": "cargurus|software engineer intern full stack"
   },
   "https://jobs.smartrecruiters.com/beumergroup1/744000163483739": {
     "title": "AI Development Intern",
@@ -71521,9 +71509,9 @@
     "sig": "plainsallamericanpipeline|operations management system intern digital ai innovation"
   },
   "https://job-boards.greenhouse.io/ecjobb/jobs/8230763": {
-    "title": "Software Engineer Intern - Full Stack",
+    "title": "Software Development Engineer Intern (Full Stack)",
     "url": "https://job-boards.greenhouse.io/ecjobb/jobs/8230763",
-    "sig": "cargurus|software engineer intern full stack"
+    "sig": "ecjobb|software development engineer intern full stack"
   },
   "https://www.amazon.jobs/en/jobs/10609992/front-end-engineer-internship-2027-us": {
     "title": "Front-End Engineer Internship – 2027 (US)",
@@ -80427,5 +80415,140 @@
     "title": "Software Engineer Intern - Ground & Operations",
     "url": "https://luxaeterna.applytojob.com/apply/ooNs6gfpcW/Summer-Internship-Software-Engineering-Intern-Ground-Operations",
     "sig": "luxaeterna|software engineer intern ground operations"
+  },
+  "https://jobs.smartrecruiters.com/boschgroup/744000167843212": {
+    "title": "Extracurricular Internship: Hardware Test Intern (f/m/div.)",
+    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000167843212",
+    "sig": "boschgroup|extracurricular intern hardware test intern f m div"
+  },
+  "https://jobs.smartrecruiters.com/redbull/744000167848300": {
+    "title": "Internship AI Product Engineering",
+    "url": "https://jobs.smartrecruiters.com/RedBull/744000167848300",
+    "sig": "redbull|intern ai product engineering"
+  },
+  "https://lozier.wd5.myworkdayjobs.com/en-us/lozier_careers/job/omaha-ne/enterprise-analytics-intern--summer-2027-_jr103420": {
+    "title": "Enterprise Analytics Intern (Summer 2027)",
+    "url": "https://lozier.wd5.myworkdayjobs.com/en-US/lozier_careers/job/Omaha-NE/Enterprise-Analytics-Intern--Summer-2027-_JR103420",
+    "sig": "lozier|enterprise analytics intern"
+  },
+  "https://kbi.wd5.myworkdayjobs.com/en-us/kontoor/job/greensboro-nc/summer-intern---siop-analytics_r-20261216-0013": {
+    "title": "Summer Intern - SIOP Analytics",
+    "url": "https://kbi.wd5.myworkdayjobs.com/en-US/Kontoor/job/Greensboro-NC/Summer-Intern---SIOP-Analytics_R-20261216-0013",
+    "sig": "kbi|intern siop analytics"
+  },
+  "https://kbi.wd5.myworkdayjobs.com/en-us/kontoor/job/greensboro-nc/summer-intern---fabric-development_r-20261216-0020": {
+    "title": "Summer Intern - Fabric Development",
+    "url": "https://kbi.wd5.myworkdayjobs.com/en-US/Kontoor/job/Greensboro-NC/Summer-Intern---Fabric-Development_R-20261216-0020",
+    "sig": "kbi|intern fabric development"
+  },
+  "https://kbi.wd5.myworkdayjobs.com/en-us/kontoor/job/greensboro-nc/summer-intern---data-scientist--demand-planning_r-20261216-0011": {
+    "title": "Summer Intern - Data Scientist, Demand Planning",
+    "url": "https://kbi.wd5.myworkdayjobs.com/en-US/Kontoor/job/Greensboro-NC/Summer-Intern---Data-Scientist--Demand-Planning_R-20261216-0011",
+    "sig": "kbi|intern data scientist demand planning"
+  },
+  "https://job-boards.eu.greenhouse.io/bybit/jobs/5083488101": {
+    "title": "Java Backend Development Intern - Monitoring Platform",
+    "url": "https://job-boards.eu.greenhouse.io/bybit/jobs/5083488101",
+    "sig": "bybit|java backend development intern monitoring platform"
+  },
+  "https://sysco.wd5.myworkdayjobs.com/en-us/syscocareers/job/sysco-labs-----sri-lanka/intern---devops_r277563": {
+    "title": "Intern - DevOps",
+    "url": "https://sysco.wd5.myworkdayjobs.com/en-US/syscocareers/job/Sysco-LABS-----Sri-Lanka/Intern---DevOps_R277563",
+    "sig": "sysco|intern devops"
+  },
+  "https://go.vansh.nyc/24d": {
+    "title": "Android Platform Software Engineer Intern",
+    "url": "https://go.vansh.nyc/24d",
+    "sig": "motorolasolutions|android platform software engineer intern"
+  },
+  "https://go.vansh.nyc/24e": {
+    "title": "Networking and Machine Learning Research Intern",
+    "url": "https://go.vansh.nyc/24e",
+    "sig": "rtx|networking and machine learning research intern"
+  },
+  "https://go.vansh.nyc/24f": {
+    "title": "Robotics Intern, Research Transfer and Operations",
+    "url": "https://go.vansh.nyc/24f",
+    "sig": "toyotaresearchinstitute|robotics intern research transfer and operations"
+  },
+  "https://go.vansh.nyc/24i": {
+    "title": "Data Scientist Intern",
+    "url": "https://go.vansh.nyc/24i",
+    "sig": "marmon|data scientist intern"
+  },
+  "https://go.vansh.nyc/24o": {
+    "title": "E-commerce Data Analytics Intern",
+    "url": "https://go.vansh.nyc/24o",
+    "sig": "corsair|e commerce data analytics intern"
+  },
+  "https://go.vansh.nyc/24p": {
+    "title": "Jr. Front-End Developer Intern",
+    "url": "https://go.vansh.nyc/24p",
+    "sig": "corsair|front end developer intern"
+  },
+  "https://go.vansh.nyc/24q": {
+    "title": "AI Innovation Intern",
+    "url": "https://go.vansh.nyc/24q",
+    "sig": "corsair|ai innovation intern"
+  },
+  "https://go.vansh.nyc/24r": {
+    "title": "Systems Analytics Intern",
+    "url": "https://go.vansh.nyc/24r",
+    "sig": "corsair|systems analytics intern"
+  },
+  "https://go.vansh.nyc/24s": {
+    "title": "Site Reliability Engineering Intern",
+    "url": "https://go.vansh.nyc/24s",
+    "sig": "corsair|site reliability engineering intern"
+  },
+  "https://go.vansh.nyc/24t": {
+    "title": "Software Engineering Intern, eCommerce Platform",
+    "url": "https://go.vansh.nyc/24t",
+    "sig": "corsair|software engineering intern ecommerce platform"
+  },
+  "https://go.vansh.nyc/24u": {
+    "title": "Software Engineering Intern, Web Platform",
+    "url": "https://go.vansh.nyc/24u",
+    "sig": "corsair|software engineering intern web platform"
+  },
+  "https://go.vansh.nyc/24v": {
+    "title": "Software Engineering Intern",
+    "url": "https://go.vansh.nyc/24v",
+    "sig": "corsair|software engineering intern"
+  },
+  "https://explore.jobs.netflix.net/careers/job/790320171999": {
+    "title": "Internet Measurement Research Intern - Openconnect Edge & Traffic Control",
+    "url": "https://explore.jobs.netflix.net/careers/job/790320171999",
+    "sig": "netflix|internet measurement research intern openconnect edge traffic control"
+  },
+  "https://edix.fa.us2.oraclecloud.com/hcmui/candidateexperience/en/sites/cx_1/job/9068": {
+    "title": "AI & Automation Intern",
+    "url": "https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9068",
+    "sig": "corsair|ai automation intern"
+  },
+  "https://edix.fa.us2.oraclecloud.com/hcmui/candidateexperience/en/sites/cx_1/job/9067": {
+    "title": "Software Engineer Intern: Web Platform",
+    "url": "https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9067",
+    "sig": "corsair|software engineer intern web platform"
+  },
+  "https://edix.fa.us2.oraclecloud.com/hcmui/candidateexperience/en/sites/cx_1/job/9069": {
+    "title": "Software Engineer Intern",
+    "url": "https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9069",
+    "sig": "corsair|software engineer intern"
+  },
+  "https://edix.fa.us2.oraclecloud.com/hcmui/candidateexperience/en/sites/cx_1/job/9065": {
+    "title": "Software Engineering: Ecommerce Platform Intern",
+    "url": "https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9065",
+    "sig": "corsair|software engineering ecommerce platform intern"
+  },
+  "https://edix.fa.us2.oraclecloud.com/hcmui/candidateexperience/en/sites/cx_1/job/9059": {
+    "title": "HR Data Analytics Intern",
+    "url": "https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9059",
+    "sig": "corsair|hr data analytics intern"
+  },
+  "https://edix.fa.us2.oraclecloud.com/hcmui/candidateexperience/en/sites/cx_1/job/9042": {
+    "title": "Junior Front-End Developer Intern",
+    "url": "https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9042",
+    "sig": "corsair|junior front end developer intern"
   }
 }
