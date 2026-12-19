@@ -1613,7 +1613,7 @@
   "https://job-boards.greenhouse.io/scm/jobs/721888": {
     "title": "Developer Internship",
     "url": "https://job-boards.greenhouse.io/scm/jobs/721888",
-    "sig": "scm|developer intern"
+    "sig": "stevenscapitalmanagement|developer intern"
   },
   "https://job-boards.greenhouse.io/scm/jobs/721895": {
     "title": "Quantitative Research Analyst Internship",
@@ -3057,7 +3057,7 @@
   "https://job-boards.greenhouse.io/stokespacetechnologies/jobs/6176786004": {
     "title": "Summer 2027 Internship - Software",
     "url": "https://job-boards.greenhouse.io/stokespacetechnologies/jobs/6176786004",
-    "sig": "stokespacetechnologies|intern software"
+    "sig": "stokespace|intern software"
   },
   "https://medline.wd5.myworkdayjobs.com/en-us/medline/job/mundelein-illinois/software-development-intern---summer-2027_r2617613": {
     "title": "Software Development Intern - Summer 2027",
@@ -30236,9 +30236,9 @@
     "sig": "keenfinity|software engineering intern"
   },
   "https://job-boards.greenhouse.io/formlabsinternships/jobs/8223362": {
-    "title": "Print Pipeline Software Intern (Summer 2027)",
+    "title": "Print Pipeline Software Intern - Summer 2027",
     "url": "https://job-boards.greenhouse.io/formlabsinternships/jobs/8223362",
-    "sig": "formlabsinternships|print pipeline software intern"
+    "sig": "formlabs|print pipeline software intern"
   },
   "https://myhrabc.wd5.myworkdayjobs.com/en-us/global/job/conshohocken-pa/ai-intern_r2613670": {
     "title": "AI Intern",
@@ -32433,7 +32433,7 @@
         "ats": "ashby",
         "token": "openai",
         "ok": "2026-12-19",
-        "n": 907,
+        "n": 906,
         "nz": "2026-12-19"
       },
       "Anthropic": {
@@ -32441,7 +32441,7 @@
         "ats": "greenhouse",
         "token": "anthropic",
         "ok": "2026-12-19",
-        "n": 726,
+        "n": 727,
         "nz": "2026-12-19"
       },
       "Databricks": {
@@ -32464,7 +32464,7 @@
         "ats": "greenhouse",
         "token": "andurilindustries",
         "ok": "2026-12-19",
-        "n": 2643,
+        "n": 2644,
         "nz": "2026-12-19"
       },
       "Palantir": {
@@ -32543,7 +32543,7 @@
         "since": "2026-10-01",
         "ats": "autodiscover",
         "ok": "2026-12-19",
-        "n": 70330,
+        "n": 70220,
         "nz": "2026-12-19"
       },
       "USAJOBS (NASA / DOE labs / NSA / federal research)": {
@@ -32570,7 +32570,7 @@
         "since": "2026-10-01",
         "ats": "github_json",
         "ok": "2026-12-19",
-        "n": 2487,
+        "n": 2497,
         "nz": "2026-12-19"
       },
       "Tracker: SimplifyJobs Summer2027 (Simplify + Pitt CSC)": {
@@ -32584,7 +32584,7 @@
         "since": "2026-10-01",
         "ats": "nuft",
         "ok": "2026-12-19",
-        "n": 117,
+        "n": 114,
         "nz": "2026-12-19"
       },
       "Startup: YC events": {
@@ -33110,7 +33110,7 @@
         "ats": "greenhouse",
         "token": "robinhood",
         "ok": "2026-12-19",
-        "n": 214,
+        "n": 215,
         "nz": "2026-12-19"
       },
       "Quant/Tech: Scale AI": {
@@ -57090,9 +57090,9 @@
     "sig": "l3harris|software engineering intern"
   },
   "https://go.vansh.nyc/17s": {
-    "title": "Machine Learning MLOps Intern, Global SRE",
-    "url": "https://go.vansh.nyc/17S",
-    "sig": "tiktok|machine learning mlops intern global sre"
+    "title": "Quantitative Research Analyst Intern",
+    "url": "https://go.vansh.nyc/17s",
+    "sig": "scm|quantitative research analyst intern"
   },
   "https://go.vansh.nyc/17w": {
     "title": "Forward Deployed Engineer Intern",
@@ -58970,8 +58970,8 @@
   },
   "https://boseallaboutme.wd503.myworkdayjobs.com/en-us/bose_careers/job/us-ma---framingham/software-dsp-research-engineer-co-op_r29369": {
     "title": "Software/DSP Research Engineer Co-op",
-    "url": "https://boseallaboutme.wd503.myworkdayjobs.com/en-US/bose_careers/job/US-MA---Framingham/Software-DSP-Research-Engineer-Co-op_R29369",
-    "sig": "bose|software dsp research engineer coop"
+    "url": "https://boseallaboutme.wd503.myworkdayjobs.com/en-US/Bose_Careers/job/US-MA---Framingham/Software-DSP-Research-Engineer-Co-op_R29369",
+    "sig": "boseallaboutme|software dsp research engineer coop"
   },
   "https://job-boards.greenhouse.io/schonfeld/jobs/8350719": {
     "title": "2027 Emerging Markets and Delta One Quantitative Researcher/Strat Intern",
@@ -71561,7 +71561,7 @@
     "sig": "dominodatalab|forward deployed engineer intern campus recruiting"
   },
   "https://job-boards.greenhouse.io/dominodatalab/jobs/7992560": {
-    "title": "Software Engineer, Intern - Campus Recruiting 2027",
+    "title": "Software Engineer - Intern - Campus Recruiting 2027",
     "url": "https://job-boards.greenhouse.io/dominodatalab/jobs/7992560",
     "sig": "dominodatalab|software engineer intern campus recruiting"
   },
@@ -81230,5 +81230,35 @@
     "title": "Embedded Systems Engineering Intern",
     "url": "https://go.vansh.nyc/25U",
     "sig": "appliedvisionssoftwaredesignsolutions|embedded systems engineering intern"
+  },
+  "https://mastercard.wd1.myworkdayjobs.com/en-us/campus/job/vancouver-canada/software-engineer-intern--summer-2027---vancouver--canada_r-287620": {
+    "title": "Software Engineer Intern, Summer 2027 - Vancouver, Canada",
+    "url": "https://mastercard.wd1.myworkdayjobs.com/en-US/Campus/job/Vancouver-Canada/Software-Engineer-Intern--Summer-2027---Vancouver--Canada_R-287620",
+    "sig": "mastercard|software engineer intern vancouver canada"
+  },
+  "https://mastercard.wd1.myworkdayjobs.com/en-us/campus/job/toronto-canada/software-engineer-intern--summer-2027---toronto--canada_r-287619": {
+    "title": "Software Engineer Intern, Summer 2027 - Toronto, Canada",
+    "url": "https://mastercard.wd1.myworkdayjobs.com/en-US/Campus/job/Toronto-Canada/Software-Engineer-Intern--Summer-2027---Toronto--Canada_R-287619",
+    "sig": "mastercard|software engineer intern toronto canada"
+  },
+  "https://go.vansh.nyc/260": {
+    "title": "Data Engineering Co-op",
+    "url": "https://go.vansh.nyc/260",
+    "sig": "skyworks|data engineering coop"
+  },
+  "https://go.vansh.nyc/268": {
+    "title": "AI Engineering Intern",
+    "url": "https://go.vansh.nyc/268",
+    "sig": "propio|ai engineering intern"
+  },
+  "https://go.vansh.nyc/26a": {
+    "title": "Analytics Intern",
+    "url": "https://go.vansh.nyc/26a",
+    "sig": "firstpremierbank|analytics intern"
+  },
+  "https://go.vansh.nyc/26b": {
+    "title": "Software/Firmware Engineering Co-op",
+    "url": "https://go.vansh.nyc/26b",
+    "sig": "setpointmedical|software firmware engineering coop"
   }
 }
