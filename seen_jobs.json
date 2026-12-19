@@ -32543,7 +32543,7 @@
         "since": "2026-10-01",
         "ats": "autodiscover",
         "ok": "2026-12-19",
-        "n": 70932,
+        "n": 70909,
         "nz": "2026-12-19"
       },
       "USAJOBS (NASA / DOE labs / NSA / federal research)": {
@@ -32577,7 +32577,7 @@
         "since": "2026-10-01",
         "ats": "github_json",
         "ok": "2026-12-19",
-        "n": 2264,
+        "n": 2262,
         "nz": "2026-12-19"
       },
       "Tracker: NUFT Quant (auto-discovers open boards)": {
@@ -32990,7 +32990,9 @@
         "ats": "pagewatch",
         "ok": "2026-12-19",
         "n": 1,
-        "nz": "2026-12-19"
+        "nz": "2026-12-19",
+        "err": "429 Client Error: Too Many Requests for url: https://cboe.wd1.myworkdayjobs.com/External",
+        "ef": "2026-12-19"
       },
       "Quant SPA: Radix Trading": {
         "since": "2026-10-01",
@@ -33416,7 +33418,7 @@
         "ats": "greenhouse",
         "token": "falconx",
         "ok": "2026-12-19",
-        "n": 15,
+        "n": 16,
         "nz": "2026-12-19"
       },
       "Quant: Anchorage Digital": {
@@ -33599,7 +33601,7 @@
         "ats": "lever",
         "token": "kpler",
         "ok": "2026-12-19",
-        "n": 90,
+        "n": 88,
         "nz": "2026-12-19"
       },
       "Quant: Onyx Capital Group": {
@@ -34663,7 +34665,7 @@
         "ats": "greenhouse",
         "token": "stripe",
         "ok": "2026-12-19",
-        "n": 742,
+        "n": 741,
         "nz": "2026-12-19"
       },
       "Startup: Mercury": {
@@ -57823,7 +57825,7 @@
     "sig": "tecsys|intern developer"
   },
   "https://plexus.wd504.myworkdayjobs.com/en-us/plexus_careers/job/neenah-wi/intern---software-engineer--fall-2026-_r035782": {
-    "title": "Intern - Software Engineer (Summer 2027)",
+    "title": "Intern - Software Engineer - Summer 2027",
     "url": "https://plexus.wd504.myworkdayjobs.com/en-US/plexus_careers/job/Neenah-WI/Intern---Software-Engineer--Fall-2026-_R035782",
     "sig": "plexus|intern software engineer"
   },
@@ -58968,8 +58970,8 @@
   },
   "https://boseallaboutme.wd503.myworkdayjobs.com/en-us/bose_careers/job/us-ma---framingham/software-dsp-research-engineer-co-op_r29369": {
     "title": "Software/DSP Research Engineer Co-op",
-    "url": "https://boseallaboutme.wd503.myworkdayjobs.com/en-US/Bose_Careers/job/US-MA---Framingham/Software-DSP-Research-Engineer-Co-op_R29369",
-    "sig": "boseallaboutme|software dsp research engineer coop"
+    "url": "https://boseallaboutme.wd503.myworkdayjobs.com/en-US/bose_careers/job/US-MA---Framingham/Software-DSP-Research-Engineer-Co-op_R29369",
+    "sig": "bose|software dsp research engineer coop"
   },
   "https://job-boards.greenhouse.io/schonfeld/jobs/8350719": {
     "title": "2027 Emerging Markets and Delta One Quantitative Researcher/Strat Intern",
@@ -71444,9 +71446,9 @@
     "sig": "ecjobb|software development engineer intern"
   },
   "https://job-boards.greenhouse.io/ecjobb/jobs/8230777": {
-    "title": "Software Development Engineer Intern (Full Stack)",
+    "title": "Software Engineer Intern - Full Stack",
     "url": "https://job-boards.greenhouse.io/ecjobb/jobs/8230777",
-    "sig": "ecjobb|software development engineer intern full stack"
+    "sig": "cargurus|software engineer intern full stack"
   },
   "https://jobs.smartrecruiters.com/beumergroup1/744000163483739": {
     "title": "AI Development Intern",
@@ -71509,9 +71511,9 @@
     "sig": "plainsallamericanpipeline|operations management system intern digital ai innovation"
   },
   "https://job-boards.greenhouse.io/ecjobb/jobs/8230763": {
-    "title": "Software Engineer Intern - Full Stack",
+    "title": "Software Development Engineer Intern (Full Stack)",
     "url": "https://job-boards.greenhouse.io/ecjobb/jobs/8230763",
-    "sig": "cargurus|software engineer intern full stack"
+    "sig": "ecjobb|software development engineer intern full stack"
   },
   "https://www.amazon.jobs/en/jobs/10609992/front-end-engineer-internship-2027-us": {
     "title": "Front-End Engineer Internship – 2027 (US)",
@@ -81128,5 +81130,55 @@
     "title": "safety first-seen",
     "url": "",
     "first": "2026-12-19"
+  },
+  "https://invesco.wd1.myworkdayjobs.com/en-us/ivzearlycareers/job/houston-texas/early-career-intern---offensive-security_r-16145": {
+    "title": "Early Career Intern – Offensive Security",
+    "url": "https://invesco.wd1.myworkdayjobs.com/en-US/IVZearlycareers/job/Houston-Texas/Early-Career-Intern---Offensive-Security_R-16145",
+    "sig": "invesco|early career intern offensive security"
+  },
+  "https://bostondynamics.wd1.myworkdayjobs.com/en-us/boston_dynamics/job/waltham-office-post/supplier-development-intern_r3495": {
+    "title": "Supplier Development Intern",
+    "url": "https://bostondynamics.wd1.myworkdayjobs.com/en-US/Boston_Dynamics/job/Waltham-Office-POST/Supplier-Development-Intern_R3495",
+    "sig": "bostondynamics|supplier development intern"
+  },
+  "https://bostondynamics.wd1.myworkdayjobs.com/en-us/boston_dynamics/job/waltham-office-post/software-intern--controls---logistics-robotics--stretch-team_r3549": {
+    "title": "Software Intern, Controls — Logistics Robotics, Stretch Team",
+    "url": "https://bostondynamics.wd1.myworkdayjobs.com/en-US/Boston_Dynamics/job/Waltham-Office-POST/Software-Intern--Controls---Logistics-Robotics--Stretch-Team_R3549",
+    "sig": "bostondynamics|software intern controls logistics robotics stretch team"
+  },
+  "https://bostondynamics.wd1.myworkdayjobs.com/en-us/boston_dynamics/job/waltham-office-post/software-intern--ai-ml---logistics-robotics--stretch-team_r3547": {
+    "title": "Software Intern, AI/ML — Logistics Robotics, Stretch Team",
+    "url": "https://bostondynamics.wd1.myworkdayjobs.com/en-US/Boston_Dynamics/job/Waltham-Office-POST/Software-Intern--AI-ML---Logistics-Robotics--Stretch-Team_R3547",
+    "sig": "bostondynamics|software intern ai ml logistics robotics stretch team"
+  },
+  "https://bostondynamics.wd1.myworkdayjobs.com/en-us/boston_dynamics/job/waltham-office-post/software-intern--ai-ml---logistics-robotics--atlas-team_r3546-1": {
+    "title": "Software Intern, AI/ML — Logistics Robotics, Atlas Team",
+    "url": "https://bostondynamics.wd1.myworkdayjobs.com/en-US/Boston_Dynamics/job/Waltham-Office-POST/Software-Intern--AI-ML---Logistics-Robotics--Atlas-Team_R3546-1",
+    "sig": "bostondynamics|software intern ai ml logistics robotics atlas team"
+  },
+  "https://bostondynamics.wd1.myworkdayjobs.com/en-us/boston_dynamics/job/waltham-office-post/software-intern--general-software---logistics-robotics--stretch-team_r3548": {
+    "title": "Software Intern, General Software - Logistics Robotics, Stretch Team",
+    "url": "https://bostondynamics.wd1.myworkdayjobs.com/en-US/Boston_Dynamics/job/Waltham-Office-POST/Software-Intern--General-Software---Logistics-Robotics--Stretch-Team_R3548",
+    "sig": "bostondynamics|software intern general software logistics robotics stretch team"
+  },
+  "https://bostondynamics.wd1.myworkdayjobs.com/en-us/boston_dynamics/job/waltham-office-post/supplier-development-co-op_r3496": {
+    "title": "Supplier Development Co-Op",
+    "url": "https://bostondynamics.wd1.myworkdayjobs.com/en-US/Boston_Dynamics/job/Waltham-Office-POST/Supplier-Development-Co-Op_R3496",
+    "sig": "bostondynamics|supplier development coop"
+  },
+  "https://bostondynamics.wd1.myworkdayjobs.com/en-us/boston_dynamics/job/waltham-office-post/platform-electrical-engineer-co-op_r3465": {
+    "title": "Platform Electrical Engineer Co-Op",
+    "url": "https://bostondynamics.wd1.myworkdayjobs.com/en-US/Boston_Dynamics/job/Waltham-Office-POST/Platform-Electrical-Engineer-Co-Op_R3465",
+    "sig": "bostondynamics|platform electrical engineer coop"
+  },
+  "https://jobs.lever.co/exowatt/dd76f84c-43c2-457b-b0ed-71ca14481d3e": {
+    "title": "Physical Systems & AI Spring Intern (Austin)",
+    "url": "https://jobs.lever.co/exowatt/dd76f84c-43c2-457b-b0ed-71ca14481d3e",
+    "sig": "exowatt|physical systems ai intern austin"
+  },
+  "https://www.tesla.com/careers/search/job/293527": {
+    "title": "Data Engineer Intern - Fleet Data, Self-Driving",
+    "url": "https://www.tesla.com/careers/search/job/293527",
+    "sig": "tesla|data engineer intern fleet data self driving"
   }
 }
