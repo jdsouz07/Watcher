@@ -32433,7 +32433,7 @@
         "ats": "ashby",
         "token": "openai",
         "ok": "2026-12-19",
-        "n": 909,
+        "n": 908,
         "nz": "2026-12-19"
       },
       "Anthropic": {
@@ -32441,7 +32441,7 @@
         "ats": "greenhouse",
         "token": "anthropic",
         "ok": "2026-12-19",
-        "n": 727,
+        "n": 726,
         "nz": "2026-12-19"
       },
       "Databricks": {
@@ -32449,7 +32449,7 @@
         "ats": "greenhouse",
         "token": "databricks",
         "ok": "2026-12-19",
-        "n": 746,
+        "n": 745,
         "nz": "2026-12-19"
       },
       "Page: Microsoft Careers": {
@@ -32464,7 +32464,7 @@
         "ats": "greenhouse",
         "token": "andurilindustries",
         "ok": "2026-12-19",
-        "n": 2639,
+        "n": 2643,
         "nz": "2026-12-19"
       },
       "Palantir": {
@@ -32543,7 +32543,7 @@
         "since": "2026-10-01",
         "ats": "autodiscover",
         "ok": "2026-12-19",
-        "n": 70799,
+        "n": 70932,
         "nz": "2026-12-19"
       },
       "USAJOBS (NASA / DOE labs / NSA / federal research)": {
@@ -32570,14 +32570,14 @@
         "since": "2026-10-01",
         "ats": "github_json",
         "ok": "2026-12-19",
-        "n": 2475,
+        "n": 2482,
         "nz": "2026-12-19"
       },
       "Tracker: SimplifyJobs Summer2027 (Simplify + Pitt CSC)": {
         "since": "2026-10-01",
         "ats": "github_json",
         "ok": "2026-12-19",
-        "n": 2276,
+        "n": 2264,
         "nz": "2026-12-19"
       },
       "Tracker: NUFT Quant (auto-discovers open boards)": {
@@ -32800,7 +32800,7 @@
         "ats": "greenhouse",
         "token": "quberesearchandtechnologies",
         "ok": "2026-12-19",
-        "n": 208,
+        "n": 209,
         "nz": "2026-12-19"
       },
       "Quant: Schonfeld": {
@@ -32988,11 +32988,9 @@
       "Quant SPA: Cboe": {
         "since": "2026-10-01",
         "ats": "pagewatch",
-        "ok": "2026-12-18",
+        "ok": "2026-12-19",
         "n": 1,
-        "nz": "2026-12-18",
-        "err": "429 Client Error: Too Many Requests for url: https://cboe.wd1.myworkdayjobs.com/External",
-        "ef": "2026-12-18"
+        "nz": "2026-12-19"
       },
       "Quant SPA: Radix Trading": {
         "since": "2026-10-01",
@@ -33094,7 +33092,7 @@
         "ats": "ashby",
         "token": "ramp",
         "ok": "2026-12-19",
-        "n": 179,
+        "n": 183,
         "nz": "2026-12-19"
       },
       "Quant/Tech: Modal Labs": {
@@ -33142,7 +33140,7 @@
         "ats": "ashby",
         "token": "cohere",
         "ok": "2026-12-19",
-        "n": 134,
+        "n": 135,
         "nz": "2026-12-19"
       },
       "Startup: Sierra": {
@@ -33745,7 +33743,7 @@
         "ats": "workable",
         "token": "bestex-research",
         "ok": "2026-12-19",
-        "n": 11,
+        "n": 8,
         "nz": "2026-12-19"
       },
       "Quant SPA: XR Trading": {
@@ -34633,7 +34631,7 @@
         "ats": "greenhouse",
         "token": "cloudflare",
         "ok": "2026-12-19",
-        "n": 563,
+        "n": 561,
         "nz": "2026-12-19"
       },
       "Cyber: Datadog": {
@@ -34713,7 +34711,7 @@
         "ats": "ashby",
         "token": "elevenlabs",
         "ok": "2026-12-19",
-        "n": 89,
+        "n": 87,
         "nz": "2026-12-19"
       },
       "Startup: Harvey": {
@@ -34721,7 +34719,7 @@
         "ats": "ashby",
         "token": "harvey",
         "ok": "2026-12-19",
-        "n": 318,
+        "n": 317,
         "nz": "2026-12-19"
       },
       "Startup: Glean": {
@@ -38921,7 +38919,7 @@
   },
   "https://modmed.wd501.myworkdayjobs.com/en-us/modmed12/job/boca-raton-fl/software-engineering-intern_r5148": {
     "title": "Software Engineering Intern",
-    "url": "https://modmed.wd501.myworkdayjobs.com/en-US/modmed12/job/Boca-Raton-FL/Software-Engineering-Intern_R5148",
+    "url": "https://modmed.wd501.myworkdayjobs.com/en-US/ModMed12/job/Boca-Raton-FL/Software-Engineering-Intern_R5148",
     "sig": "modmed|software engineering intern"
   },
   "https://jobs.lever.co/genbio/7d0b5764-48ce-4d06-93d2-431742d35604": {
@@ -56618,8 +56616,8 @@
   },
   "https://cmu.wd115.myworkdayjobs.com/en-us/sei/job/pittsburgh-pa/full-stack-software-development-intern_2025287-2": {
     "title": "Full-Stack Software Development Intern",
-    "url": "https://cmu.wd115.myworkdayjobs.com/en-US/sei/job/Pittsburgh-PA/Full-Stack-Software-Development-Intern_2025287-2",
-    "sig": "carnegiemellonuniversity|full stack software development intern"
+    "url": "https://cmu.wd115.myworkdayjobs.com/en-US/SEI/job/Pittsburgh-PA/Full-Stack-Software-Development-Intern_2025287-2",
+    "sig": "cmu|full stack software development intern"
   },
   "https://hpe.wd5.myworkdayjobs.com/en-us/jobsathpe/job/sunnyvale-california-united-states-of-america/software-engineering-intern_1214146": {
     "title": "Software Engineering Intern",
@@ -58970,8 +58968,8 @@
   },
   "https://boseallaboutme.wd503.myworkdayjobs.com/en-us/bose_careers/job/us-ma---framingham/software-dsp-research-engineer-co-op_r29369": {
     "title": "Software/DSP Research Engineer Co-op",
-    "url": "https://boseallaboutme.wd503.myworkdayjobs.com/en-US/bose_careers/job/US-MA---Framingham/Software-DSP-Research-Engineer-Co-op_R29369",
-    "sig": "bose|software dsp research engineer coop"
+    "url": "https://boseallaboutme.wd503.myworkdayjobs.com/en-US/Bose_Careers/job/US-MA---Framingham/Software-DSP-Research-Engineer-Co-op_R29369",
+    "sig": "boseallaboutme|software dsp research engineer coop"
   },
   "https://job-boards.greenhouse.io/schonfeld/jobs/8350719": {
     "title": "2027 Emerging Markets and Delta One Quantitative Researcher/Strat Intern",
@@ -75188,8 +75186,8 @@
   },
   "https://firstpremier.wd503.myworkdayjobs.com/en-us/premier_careers/job/sioux-falls-sd/premier-software-development-internship_r-557-1": {
     "title": "PREMIER Software Development Internship",
-    "url": "https://firstpremier.wd503.myworkdayjobs.com/en-US/PREMIER_Careers/job/Sioux-Falls-SD/PREMIER-Software-Development-Internship_R-557-1",
-    "sig": "firstpremier|premier software development intern"
+    "url": "https://firstpremier.wd503.myworkdayjobs.com/en-US/premier_careers/job/Sioux-Falls-SD/PREMIER-Software-Development-Internship_R-557-1",
+    "sig": "firstpremierbank|premier software development intern"
   },
   "https://modernatx.wd1.myworkdayjobs.com/en-us/m_tx/job/norwood-massachusetts/maintenance---operations--m-o--co-op---software-focus_r20036": {
     "title": "Maintenance & Operations - M&O Co-Op - Software Focus",
@@ -81090,9 +81088,43 @@
   "https://jobs.ashbyhq.com/redwoodresearch/15c935f7-bdd3-4a58-aa6d-3686e85f8b24": {
     "title": "Empirical Research Intern",
     "url": "https://jobs.ashbyhq.com/redwoodresearch/15c935f7-bdd3-4a58-aa6d-3686e85f8b24",
-    "sig": "safetyredwoodresearch|empirical research intern"
+    "sig": "redwoodresearch|empirical research intern"
   },
   "safety::https://jobs.ashbyhq.com/redwoodresearch/15c935f7-bdd3-4a58-aa6d-3686e85f8b24": {
+    "title": "safety first-seen",
+    "url": "",
+    "first": "2026-12-19"
+  },
+  "https://go.vansh.nyc/25p": {
+    "title": "Analytics & Intelligence Co-op",
+    "url": "https://go.vansh.nyc/25P",
+    "sig": "intercept|analytics intelligence coop"
+  },
+  "https://go.vansh.nyc/25s": {
+    "title": "Product Line Manager Intern, Photonics & Optical Networking",
+    "url": "https://go.vansh.nyc/25S",
+    "sig": "hewlettpackardenterprise|product line manager intern photonics optical networking"
+  },
+  "https://go.vansh.nyc/25t": {
+    "title": "Site Reliability Engineering Intern",
+    "url": "https://go.vansh.nyc/25T",
+    "sig": "disney|site reliability engineering intern"
+  },
+  "https://my7elevenhr.wd12.myworkdayjobs.com/careers/job/ssc-irving-tx/software-engineer-intern_r26_6029-1": {
+    "title": "Software Engineer Intern",
+    "url": "https://my7elevenhr.wd12.myworkdayjobs.com/Careers/job/SSC-Irving-TX/Software-Engineer-Intern_R26_6029-1",
+    "sig": "7eleven|software engineer intern"
+  },
+  "https://www.revmed.com/careers-list/?gh_jid=8238215003": {
+    "title": "R&D Information Operations Intern - Research Informatics",
+    "url": "https://www.revmed.com/careers-list/?gh_jid=8238215003",
+    "sig": "revolutionmedicines|r d information operations intern research informatics"
+  },
+  "pw::https://www.aisafety.camp/::#781e65476574c9d1": {
+    "title": "Page changed - check Safety: AI Safety Camp (may mean applications opened)",
+    "url": "https://www.aisafety.camp/"
+  },
+  "safety::pw::https://www.aisafety.camp/::#781e65476574c9d1": {
     "title": "safety first-seen",
     "url": "",
     "first": "2026-12-19"
