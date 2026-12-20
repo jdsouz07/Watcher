@@ -1,6 +1,6 @@
 # AI safety opportunities (auto-generated)
 
-_33 open item(s). Rebuilt every sweep: 2026-12-19 22:01 UTC. Includes fellowships, residencies and programs, not just internships. Program pages are listed with the date their application text last changed._
+_33 open item(s). Rebuilt every sweep: 2026-12-20 00:46 UTC. Includes fellowships, residencies and programs, not just internships. Program pages are listed with the date their application text last changed._
 
 - 2026-12-19 · [program page changed] [AI Safety Camp — check for new applications](https://www.aisafety.camp/) · key:cbe25d2b5200
 - 2026-12-18 · [program page changed] [Program: MATS (AI alignment research) — check for new applications](https://www.matsprogram.org/) · key:df5ed99f9ccb
