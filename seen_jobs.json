@@ -32388,11 +32388,9 @@
       "Arrowstreet Capital": {
         "since": "2026-10-01",
         "ats": "workday",
-        "ok": "2026-12-18",
+        "ok": "2026-12-20",
         "n": 5,
-        "nz": "2026-12-18",
-        "err": "429 Client Error: Too Many Requests for url: https://arrowstreetcapital.wd5.myworkdayjobs.com/wday/cxs/arrowstreetcapital/Campus_Careers/job",
-        "ef": "2026-12-19"
+        "nz": "2026-12-20"
       },
       "NVIDIA": {
         "since": "2026-10-01",
@@ -32543,7 +32541,7 @@
         "since": "2026-10-01",
         "ats": "autodiscover",
         "ok": "2026-12-20",
-        "n": 70883,
+        "n": 71010,
         "nz": "2026-12-20"
       },
       "USAJOBS (NASA / DOE labs / NSA / federal research)": {
@@ -32570,14 +32568,14 @@
         "since": "2026-10-01",
         "ats": "github_json",
         "ok": "2026-12-20",
-        "n": 2497,
+        "n": 2499,
         "nz": "2026-12-20"
       },
       "Tracker: SimplifyJobs Summer2027 (Simplify + Pitt CSC)": {
         "since": "2026-10-01",
         "ats": "github_json",
         "ok": "2026-12-20",
-        "n": 2258,
+        "n": 2259,
         "nz": "2026-12-20"
       },
       "Tracker: NUFT Quant (auto-discovers open boards)": {
@@ -34633,7 +34631,7 @@
         "ats": "greenhouse",
         "token": "cloudflare",
         "ok": "2026-12-20",
-        "n": 561,
+        "n": 560,
         "nz": "2026-12-20"
       },
       "Cyber: Datadog": {
@@ -67663,9 +67661,9 @@
     "sig": "cai|gis software developer intern"
   },
   "https://go.vansh.nyc/1dk": {
-    "title": "Software Engineer Intern",
-    "url": "https://go.vansh.nyc/1dK",
-    "sig": "arrowstreetcapital|software engineer intern"
+    "title": "Data Engineering Intern",
+    "url": "https://go.vansh.nyc/1Dk",
+    "sig": "lutron|data engineering intern"
   },
   "https://go.vansh.nyc/1e9": {
     "title": "Technology Intern, Software Engineering",
@@ -71446,9 +71444,9 @@
     "sig": "ecjobb|software development engineer intern"
   },
   "https://job-boards.greenhouse.io/ecjobb/jobs/8230777": {
-    "title": "Software Engineer Intern - Full Stack",
+    "title": "Software Development Engineer Intern (Full Stack)",
     "url": "https://job-boards.greenhouse.io/ecjobb/jobs/8230777",
-    "sig": "cargurus|software engineer intern full stack"
+    "sig": "ecjobb|software development engineer intern full stack"
   },
   "https://jobs.smartrecruiters.com/beumergroup1/744000163483739": {
     "title": "AI Development Intern",
@@ -71511,9 +71509,9 @@
     "sig": "plainsallamericanpipeline|operations management system intern digital ai innovation"
   },
   "https://job-boards.greenhouse.io/ecjobb/jobs/8230763": {
-    "title": "Software Development Engineer Intern (Full Stack)",
+    "title": "Software Engineer Intern - Full Stack",
     "url": "https://job-boards.greenhouse.io/ecjobb/jobs/8230763",
-    "sig": "ecjobb|software development engineer intern full stack"
+    "sig": "cargurus|software engineer intern full stack"
   },
   "https://www.amazon.jobs/en/jobs/10609992/front-end-engineer-internship-2027-us": {
     "title": "Front-End Engineer Internship – 2027 (US)",
@@ -74237,7 +74235,7 @@
   "https://arkbluecross.wd1.myworkdayjobs.com/en-us/abcbs_external_careers/job/little-rock-ar/federal-employee-program-developer-intern_r0013890": {
     "title": "Federal Employee Program Developer Intern",
     "url": "https://arkbluecross.wd1.myworkdayjobs.com/en-US/abcbs_external_careers/job/Little-Rock-AR/Federal-Employee-Program-Developer-Intern_R0013890",
-    "sig": "arkbluecross|federal employee program developer intern"
+    "sig": "arkansasbluecross|federal employee program developer intern"
   },
   "https://dairynet.wd1.myworkdayjobs.com/en-us/dpccareers/job/la-crosse-wisconsin/intern--software-engineering_jr101118": {
     "title": "Intern - Software Engineering",
@@ -75014,12 +75012,12 @@
   "https://arkbluecross.wd1.myworkdayjobs.com/en-us/abcbs_external_careers/job/little-rock-ar/data-integration-developer-intern_r0013897": {
     "title": "Data Integration Developer Intern",
     "url": "https://arkbluecross.wd1.myworkdayjobs.com/en-US/abcbs_external_careers/job/Little-Rock-AR/Data-Integration-Developer-Intern_R0013897",
-    "sig": "arkbluecross|data integration developer intern"
+    "sig": "arkansasbluecross|data integration developer intern"
   },
   "https://arkbluecross.wd1.myworkdayjobs.com/en-us/abcbs_external_careers/job/little-rock-ar/enterprise-system-team-developer-intern_r0013889": {
     "title": "Enterprise System Team Developer Intern",
     "url": "https://arkbluecross.wd1.myworkdayjobs.com/en-US/abcbs_external_careers/job/Little-Rock-AR/Enterprise-System-Team-Developer-Intern_R0013889",
-    "sig": "arkbluecross|enterprise system team developer intern"
+    "sig": "arkansasbluecross|enterprise system team developer intern"
   },
   "https://andersonsinc.wd1.myworkdayjobs.com/en-us/theandersonscareers/job/maumee-oh/infrastructure-intern---information-services--summer-2027-_r12475": {
     "title": "Infrastructure Intern - Information Services (Summer 2027)",
@@ -75217,9 +75215,9 @@
     "sig": "arkansasbluecross|data engineer intern"
   },
   "https://go.vansh.nyc/1sm": {
-    "title": "Enterprise System Team Developer Intern",
-    "url": "https://go.vansh.nyc/1Sm",
-    "sig": "arkansasbluecross|enterprise system team developer intern"
+    "title": "AI Intern",
+    "url": "https://go.vansh.nyc/1SM",
+    "sig": "mckinstry|ai intern"
   },
   "https://bankatfirst.wd1.myworkdayjobs.com/ffb/job/oh---cincinnati---pictoria-dr/intern--advance-analytics---product-delivery_r9461": {
     "title": "Advanced Analytics & Product Delivery Intern",
