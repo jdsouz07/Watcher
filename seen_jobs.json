@@ -32449,7 +32449,7 @@
         "ats": "greenhouse",
         "token": "databricks",
         "ok": "2026-12-20",
-        "n": 745,
+        "n": 744,
         "nz": "2026-12-20"
       },
       "Page: Microsoft Careers": {
@@ -32543,7 +32543,7 @@
         "since": "2026-10-01",
         "ats": "autodiscover",
         "ok": "2026-12-20",
-        "n": 71100,
+        "n": 70631,
         "nz": "2026-12-20"
       },
       "USAJOBS (NASA / DOE labs / NSA / federal research)": {
@@ -32563,28 +32563,28 @@
         "since": "2026-10-01",
         "ats": "github_md",
         "ok": "2026-12-20",
-        "n": 689,
+        "n": 688,
         "nz": "2026-12-20"
       },
       "Tracker: vanshb03 Summer2027": {
         "since": "2026-10-01",
         "ats": "github_json",
         "ok": "2026-12-20",
-        "n": 2499,
+        "n": 2500,
         "nz": "2026-12-20"
       },
       "Tracker: SimplifyJobs Summer2027 (Simplify + Pitt CSC)": {
         "since": "2026-10-01",
         "ats": "github_json",
         "ok": "2026-12-20",
-        "n": 2259,
+        "n": 2258,
         "nz": "2026-12-20"
       },
       "Tracker: NUFT Quant (auto-discovers open boards)": {
         "since": "2026-10-01",
         "ats": "nuft",
         "ok": "2026-12-20",
-        "n": 117,
+        "n": 114,
         "nz": "2026-12-20"
       },
       "Startup: YC events": {
@@ -32990,7 +32990,9 @@
         "ats": "pagewatch",
         "ok": "2026-12-20",
         "n": 1,
-        "nz": "2026-12-20"
+        "nz": "2026-12-20",
+        "err": "429 Client Error: Too Many Requests for url: https://cboe.wd1.myworkdayjobs.com/External",
+        "ef": "2026-12-20"
       },
       "Quant SPA: Radix Trading": {
         "since": "2026-10-01",
@@ -33132,7 +33134,7 @@
         "ats": "greenhouse",
         "token": "brex",
         "ok": "2026-12-20",
-        "n": 283,
+        "n": 278,
         "nz": "2026-12-20"
       },
       "Quant/Tech: Cohere": {
@@ -33164,7 +33166,7 @@
         "ats": "greenhouse",
         "token": "vercel",
         "ok": "2026-12-20",
-        "n": 82,
+        "n": 81,
         "nz": "2026-12-20"
       },
       "Firm SPA: Goldman Sachs": {
@@ -33900,7 +33902,9 @@
         "ats": "pagewatch",
         "ok": "2026-12-20",
         "n": 1,
-        "nz": "2026-12-20"
+        "nz": "2026-12-20",
+        "err": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
+        "ef": "2026-12-20"
       },
       "Quant SPA: All Options": {
         "since": "2026-10-01",
@@ -33921,7 +33925,9 @@
         "ats": "pagewatch",
         "ok": "2026-12-20",
         "n": 1,
-        "nz": "2026-12-20"
+        "nz": "2026-12-20",
+        "err": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
+        "ef": "2026-12-20"
       },
       "Quant SPA: Nyenburgh": {
         "since": "2026-10-01",
@@ -34040,7 +34046,9 @@
         "ats": "pagewatch",
         "ok": "2026-12-20",
         "n": 1,
-        "nz": "2026-12-20"
+        "nz": "2026-12-20",
+        "err": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
+        "ef": "2026-12-20"
       },
       "Quant SPA: DC Energy": {
         "since": "2026-10-01",
@@ -34589,7 +34597,9 @@
         "ats": "pagewatch",
         "ok": "2026-12-20",
         "n": 1,
-        "nz": "2026-12-20"
+        "nz": "2026-12-20",
+        "err": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
+        "ef": "2026-12-20"
       },
       "Quant SPA: FlexTrade Systems": {
         "since": "2026-10-01",
@@ -63395,9 +63405,9 @@
     "sig": "generaldynamicsmissionsystems|full stack software engineer intern"
   },
   "https://go.vansh.nyc/1on": {
-    "title": "Software Engineering Intern, Agentic Security",
-    "url": "https://go.vansh.nyc/1On",
-    "sig": "proofpoint|software engineering intern agentic security"
+    "title": "Full-Stack Application Development Intern",
+    "url": "https://go.vansh.nyc/1on",
+    "sig": "generaldynamicsmissionsystems|full stack application development intern"
   },
   "https://go.vansh.nyc/1ot": {
     "title": "IT AI Intern",
@@ -66638,9 +66648,9 @@
     "sig": "humblerobotics|autonomy engineer intern data"
   },
   "https://go.vansh.nyc/1xb": {
-    "title": "Software Test Engineering Intern",
-    "url": "https://go.vansh.nyc/1Xb",
-    "sig": "generaldynamicsmissionsystems|software test engineering intern"
+    "title": "Software Engineer Intern, Simulation",
+    "url": "https://go.vansh.nyc/1XB",
+    "sig": "lockheedmartin|software engineer intern simulation"
   },
   "https://go.vansh.nyc/1xc": {
     "title": "Data Analytics Engineer Intern",
@@ -71436,9 +71446,9 @@
     "sig": "ecjobb|software development engineer intern"
   },
   "https://job-boards.greenhouse.io/ecjobb/jobs/8230777": {
-    "title": "Software Engineer Intern - Full Stack",
+    "title": "Software Development Engineer Intern (Full Stack)",
     "url": "https://job-boards.greenhouse.io/ecjobb/jobs/8230777",
-    "sig": "cargurus|software engineer intern full stack"
+    "sig": "ecjobb|software development engineer intern full stack"
   },
   "https://jobs.smartrecruiters.com/beumergroup1/744000163483739": {
     "title": "AI Development Intern",
@@ -71501,9 +71511,9 @@
     "sig": "plainsallamericanpipeline|operations management system intern digital ai innovation"
   },
   "https://job-boards.greenhouse.io/ecjobb/jobs/8230763": {
-    "title": "Software Development Engineer Intern (Full Stack)",
+    "title": "Software Engineer Intern - Full Stack",
     "url": "https://job-boards.greenhouse.io/ecjobb/jobs/8230763",
-    "sig": "ecjobb|software development engineer intern full stack"
+    "sig": "cargurus|software engineer intern full stack"
   },
   "https://www.amazon.jobs/en/jobs/10609992/front-end-engineer-internship-2027-us": {
     "title": "Front-End Engineer Internship – 2027 (US)",
@@ -81264,5 +81274,15 @@
     "title": "AI Builder Intern",
     "url": "https://go.vansh.nyc/26g",
     "sig": "unanet|ai builder intern"
+  },
+  "https://recruiting.paylocity.com/recruiting/jobs/details/4746318": {
+    "title": "Software/Firmware Engineering Internship/Co-Op",
+    "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4746318",
+    "sig": "setpointmedical|software firmware engineering intern coop"
+  },
+  "https://go.vansh.nyc/26h": {
+    "title": "AI Data Strategy Intern",
+    "url": "https://go.vansh.nyc/26h",
+    "sig": "unanet|ai data strategy intern"
   }
 }
