@@ -1613,7 +1613,7 @@
   "https://job-boards.greenhouse.io/scm/jobs/721888": {
     "title": "Developer Internship",
     "url": "https://job-boards.greenhouse.io/scm/jobs/721888",
-    "sig": "scm|developer intern"
+    "sig": "stevenscapitalmanagement|developer intern"
   },
   "https://job-boards.greenhouse.io/scm/jobs/721895": {
     "title": "Quantitative Research Analyst Internship",
@@ -3057,7 +3057,7 @@
   "https://job-boards.greenhouse.io/stokespacetechnologies/jobs/6176786004": {
     "title": "Summer 2027 Internship - Software",
     "url": "https://job-boards.greenhouse.io/stokespacetechnologies/jobs/6176786004",
-    "sig": "stokespacetechnologies|intern software"
+    "sig": "stokespace|intern software"
   },
   "https://medline.wd5.myworkdayjobs.com/en-us/medline/job/mundelein-illinois/software-development-intern---summer-2027_r2617613": {
     "title": "Software Development Intern - Summer 2027",
@@ -3703,8 +3703,8 @@
     "sig": "morsecorpcoop|security compliance coop"
   },
   "https://ancestry.wd501.myworkdayjobs.com/en-us/careers/job/draper-utah/software-engineer---observability--co-op_r003434": {
-    "title": "Software Engineer – Observability, Co-op",
-    "url": "https://ancestry.wd501.myworkdayjobs.com/en-US/Careers/job/Draper-Utah/Software-Engineer---Observability--Co-op_R003434",
+    "title": "Software Engineer - Observability - Co-op",
+    "url": "https://ancestry.wd501.myworkdayjobs.com/en-US/careers/job/Draper-Utah/Software-Engineer---Observability--Co-op_R003434",
     "sig": "ancestry|software engineer observability coop"
   },
   "https://ancestry.wd501.myworkdayjobs.com/en-us/careers/job/remote/applied-ai-science-co-op---embedding-models-and-personalization_r003442": {
@@ -30236,9 +30236,9 @@
     "sig": "keenfinity|software engineering intern"
   },
   "https://job-boards.greenhouse.io/formlabsinternships/jobs/8223362": {
-    "title": "Print Pipeline Software Intern (Summer 2027)",
+    "title": "Print Pipeline Software Intern - Summer 2027",
     "url": "https://job-boards.greenhouse.io/formlabsinternships/jobs/8223362",
-    "sig": "formlabsinternships|print pipeline software intern"
+    "sig": "formlabs|print pipeline software intern"
   },
   "https://myhrabc.wd5.myworkdayjobs.com/en-us/global/job/conshohocken-pa/ai-intern_r2613670": {
     "title": "AI Intern",
@@ -32441,7 +32441,7 @@
         "ats": "greenhouse",
         "token": "anthropic",
         "ok": "2026-12-20",
-        "n": 725,
+        "n": 724,
         "nz": "2026-12-20"
       },
       "Databricks": {
@@ -32543,7 +32543,7 @@
         "since": "2026-10-01",
         "ats": "autodiscover",
         "ok": "2026-12-20",
-        "n": 70631,
+        "n": 69780,
         "nz": "2026-12-20"
       },
       "USAJOBS (NASA / DOE labs / NSA / federal research)": {
@@ -32570,7 +32570,7 @@
         "since": "2026-10-01",
         "ats": "github_json",
         "ok": "2026-12-20",
-        "n": 2500,
+        "n": 2509,
         "nz": "2026-12-20"
       },
       "Tracker: SimplifyJobs Summer2027 (Simplify + Pitt CSC)": {
@@ -32633,7 +32633,7 @@
         "since": "2026-10-01",
         "ats": "github_md",
         "ok": "2026-12-20",
-        "n": 144,
+        "n": 138,
         "nz": "2026-12-20"
       },
       "Quant: 3Red Partners": {
@@ -32938,7 +32938,9 @@
         "ats": "pagewatch",
         "ok": "2026-12-20",
         "n": 1,
-        "nz": "2026-12-20"
+        "nz": "2026-12-20",
+        "err": "HTTPSConnectionPool(host='group1.com', port=443): Max retries exceeded with url: /careers (Caused by ConnectTimeoutError(<HTTPSConnection(ho",
+        "ef": "2026-12-20"
       },
       "Quant SPA: Wolverine Trading": {
         "since": "2026-10-01",
@@ -33804,14 +33806,18 @@
         "ats": "pagewatch",
         "ok": "2026-12-20",
         "n": 1,
-        "nz": "2026-12-20"
+        "nz": "2026-12-20",
+        "err": "403 Client Error: Forbidden for url: https://volanttrading.com/",
+        "ef": "2026-12-20"
       },
       "Quant SPA: Archelon": {
         "since": "2026-10-01",
         "ats": "pagewatch",
         "ok": "2026-12-20",
         "n": 1,
-        "nz": "2026-12-20"
+        "nz": "2026-12-20",
+        "err": "403 Client Error: Forbidden for url: https://www.archelon-group.com/",
+        "ef": "2026-12-20"
       },
       "Quant SPA: Bluefin Capital Management": {
         "since": "2026-10-01",
@@ -33874,7 +33880,9 @@
         "ats": "pagewatch",
         "ok": "2026-12-20",
         "n": 1,
-        "nz": "2026-12-20"
+        "nz": "2026-12-20",
+        "err": "403 Client Error: Forbidden for url: https://www.fulcrumasset.com/",
+        "ef": "2026-12-20"
       },
       "Quant SPA: Flowdesk": {
         "since": "2026-10-01",
@@ -33902,16 +33910,16 @@
         "ats": "pagewatch",
         "ok": "2026-12-20",
         "n": 1,
-        "nz": "2026-12-20",
-        "err": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
-        "ef": "2026-12-20"
+        "nz": "2026-12-20"
       },
       "Quant SPA: All Options": {
         "since": "2026-10-01",
         "ats": "pagewatch",
         "ok": "2026-12-20",
         "n": 1,
-        "nz": "2026-12-20"
+        "nz": "2026-12-20",
+        "err": "HTTPSConnectionPool(host='www.alloptions.nl', port=443): Max retries exceeded with url: /careers/ (Caused by NewConnectionError(\"HTTPSConnec",
+        "ef": "2026-12-20"
       },
       "Quant SPA: WEBB Traders": {
         "since": "2026-10-01",
@@ -33925,9 +33933,7 @@
         "ats": "pagewatch",
         "ok": "2026-12-20",
         "n": 1,
-        "nz": "2026-12-20",
-        "err": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
-        "ef": "2026-12-20"
+        "nz": "2026-12-20"
       },
       "Quant SPA: Nyenburgh": {
         "since": "2026-10-01",
@@ -34046,9 +34052,7 @@
         "ats": "pagewatch",
         "ok": "2026-12-20",
         "n": 1,
-        "nz": "2026-12-20",
-        "err": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
-        "ef": "2026-12-20"
+        "nz": "2026-12-20"
       },
       "Quant SPA: DC Energy": {
         "since": "2026-10-01",
@@ -34129,7 +34133,9 @@
         "ats": "pagewatch",
         "ok": "2026-12-20",
         "n": 1,
-        "nz": "2026-12-20"
+        "nz": "2026-12-20",
+        "err": "HTTPSConnectionPool(host='www.bostonenergygroup.com', port=443): Max retries exceeded with url: /careers/ (Caused by ConnectTimeoutError(<HT",
+        "ef": "2026-12-20"
       },
       "Quant SPA: Statar Capital": {
         "since": "2026-10-01",
@@ -34150,7 +34156,7 @@
         "ok": "2026-12-06",
         "n": 1,
         "nz": "2026-12-06",
-        "err": "HTTPSConnectionPool(host='saracenenergy.com', port=443): Max retries exceeded with url: /careers.html (Caused by SSLError(SSLCertVerificatio",
+        "err": "HTTPSConnectionPool(host='saracenenergy.com', port=443): Max retries exceeded with url: /careers.html (Caused by NewConnectionError(\"HTTPSCo",
         "ef": "2026-12-07"
       },
       "Quant SPA: Twin Eagle Resource Management": {
@@ -34260,7 +34266,9 @@
         "ats": "pagewatch",
         "ok": "2026-12-20",
         "n": 1,
-        "nz": "2026-12-20"
+        "nz": "2026-12-20",
+        "err": "HTTPSConnectionPool(host='www.quantitativebrokers.com', port=443): Max retries exceeded with url: /careers (Caused by ConnectTimeoutError(<H",
+        "ef": "2026-12-20"
       },
       "Quant SPA: SMB Capital": {
         "since": "2026-10-01",
@@ -34515,7 +34523,9 @@
         "ats": "pagewatch",
         "ok": "2026-12-20",
         "n": 1,
-        "nz": "2026-12-20"
+        "nz": "2026-12-20",
+        "err": "403 Client Error: Forbidden for url: https://weareadaptive.com/careers/",
+        "ef": "2026-12-20"
       },
       "Quant SPA: Beacon Platform": {
         "since": "2026-10-01",
@@ -34597,9 +34607,7 @@
         "ats": "pagewatch",
         "ok": "2026-12-20",
         "n": 1,
-        "nz": "2026-12-20",
-        "err": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
-        "ef": "2026-12-20"
+        "nz": "2026-12-20"
       },
       "Quant SPA: FlexTrade Systems": {
         "since": "2026-10-01",
@@ -34626,7 +34634,9 @@
         "ats": "pagewatch",
         "ok": "2026-12-20",
         "n": 1,
-        "nz": "2026-12-20"
+        "nz": "2026-12-20",
+        "err": "403 Client Error: Forbidden for url: https://www.genevatrading.com/careers-open-positions/",
+        "ef": "2026-12-20"
       },
       "Cyber: Cloudflare": {
         "since": "2026-10-01",
@@ -34665,7 +34675,7 @@
         "ats": "greenhouse",
         "token": "stripe",
         "ok": "2026-12-20",
-        "n": 741,
+        "n": 740,
         "nz": "2026-12-20"
       },
       "Startup: Mercury": {
@@ -35005,7 +35015,9 @@
         "ats": "pagewatch",
         "ok": "2026-12-20",
         "n": 1,
-        "nz": "2026-12-20"
+        "nz": "2026-12-20",
+        "err": "403 Client Error: Forbidden for url: https://princint.ai/",
+        "ef": "2026-12-20"
       },
       "Safety: LASR Labs": {
         "since": "2026-11-19",
@@ -57090,9 +57102,9 @@
     "sig": "l3harris|software engineering intern"
   },
   "https://go.vansh.nyc/17s": {
-    "title": "Machine Learning MLOps Intern, Global SRE",
-    "url": "https://go.vansh.nyc/17S",
-    "sig": "tiktok|machine learning mlops intern global sre"
+    "title": "Quantitative Research Analyst Intern",
+    "url": "https://go.vansh.nyc/17s",
+    "sig": "scm|quantitative research analyst intern"
   },
   "https://go.vansh.nyc/17w": {
     "title": "Forward Deployed Engineer Intern",
@@ -57825,7 +57837,7 @@
     "sig": "tecsys|intern developer"
   },
   "https://plexus.wd504.myworkdayjobs.com/en-us/plexus_careers/job/neenah-wi/intern---software-engineer--fall-2026-_r035782": {
-    "title": "Intern - Software Engineer (Summer 2027)",
+    "title": "Intern - Software Engineer - Summer 2027",
     "url": "https://plexus.wd504.myworkdayjobs.com/en-US/plexus_careers/job/Neenah-WI/Intern---Software-Engineer--Fall-2026-_R035782",
     "sig": "plexus|intern software engineer"
   },
@@ -58970,8 +58982,8 @@
   },
   "https://boseallaboutme.wd503.myworkdayjobs.com/en-us/bose_careers/job/us-ma---framingham/software-dsp-research-engineer-co-op_r29369": {
     "title": "Software/DSP Research Engineer Co-op",
-    "url": "https://boseallaboutme.wd503.myworkdayjobs.com/en-US/Bose_Careers/job/US-MA---Framingham/Software-DSP-Research-Engineer-Co-op_R29369",
-    "sig": "boseallaboutme|software dsp research engineer coop"
+    "url": "https://boseallaboutme.wd503.myworkdayjobs.com/en-US/bose_careers/job/US-MA---Framingham/Software-DSP-Research-Engineer-Co-op_R29369",
+    "sig": "bose|software dsp research engineer coop"
   },
   "https://job-boards.greenhouse.io/schonfeld/jobs/8350719": {
     "title": "2027 Emerging Markets and Delta One Quantitative Researcher/Strat Intern",
@@ -71446,9 +71458,9 @@
     "sig": "ecjobb|software development engineer intern"
   },
   "https://job-boards.greenhouse.io/ecjobb/jobs/8230777": {
-    "title": "Software Development Engineer Intern (Full Stack)",
+    "title": "Software Engineer Intern - Full Stack",
     "url": "https://job-boards.greenhouse.io/ecjobb/jobs/8230777",
-    "sig": "ecjobb|software development engineer intern full stack"
+    "sig": "cargurus|software engineer intern full stack"
   },
   "https://jobs.smartrecruiters.com/beumergroup1/744000163483739": {
     "title": "AI Development Intern",
@@ -71511,9 +71523,9 @@
     "sig": "plainsallamericanpipeline|operations management system intern digital ai innovation"
   },
   "https://job-boards.greenhouse.io/ecjobb/jobs/8230763": {
-    "title": "Software Engineer Intern - Full Stack",
+    "title": "Software Development Engineer Intern (Full Stack)",
     "url": "https://job-boards.greenhouse.io/ecjobb/jobs/8230763",
-    "sig": "cargurus|software engineer intern full stack"
+    "sig": "ecjobb|software development engineer intern full stack"
   },
   "https://www.amazon.jobs/en/jobs/10609992/front-end-engineer-internship-2027-us": {
     "title": "Front-End Engineer Internship – 2027 (US)",
@@ -71561,7 +71573,7 @@
     "sig": "dominodatalab|forward deployed engineer intern campus recruiting"
   },
   "https://job-boards.greenhouse.io/dominodatalab/jobs/7992560": {
-    "title": "Software Engineer, Intern - Campus Recruiting 2027",
+    "title": "Software Engineer - Intern - Campus Recruiting 2027",
     "url": "https://job-boards.greenhouse.io/dominodatalab/jobs/7992560",
     "sig": "dominodatalab|software engineer intern campus recruiting"
   },
@@ -81336,5 +81348,30 @@
   "pw::https://grip.gtri.gatech.edu/::#5fb62bbeb107515e": {
     "title": "Page changed - check GT: GTRI GRIP summer program (2027 dates) (may mean applications opened)",
     "url": "https://grip.gtri.gatech.edu/"
+  },
+  "https://go.vansh.nyc/26k": {
+    "title": "AI & Automation Development Intern",
+    "url": "https://go.vansh.nyc/26k",
+    "sig": "spectrumbrands|ai automation development intern"
+  },
+  "https://go.vansh.nyc/26o": {
+    "title": "Project and Data Analytics Intern",
+    "url": "https://go.vansh.nyc/26o",
+    "sig": "chicagotransitauthority|project and data analytics intern"
+  },
+  "https://go.vansh.nyc/26r": {
+    "title": "Transportation Planning Analytics Intern",
+    "url": "https://go.vansh.nyc/26r",
+    "sig": "chicagotransitauthority|transportation planning analytics intern"
+  },
+  "https://go.vansh.nyc/26s": {
+    "title": "Governor's Intern, Office of Data and Analytics",
+    "url": "https://go.vansh.nyc/26s",
+    "sig": "indianadepartmentofcorrection|governor s intern office of data and analytics"
+  },
+  "https://my7elevenhr.wd12.myworkdayjobs.com/careers/job/ssc-irving-tx/data-engineer-intern_r26_6281": {
+    "title": "Data Engineer Intern",
+    "url": "https://my7elevenhr.wd12.myworkdayjobs.com/Careers/job/SSC-Irving-TX/Data-Engineer-Intern_R26_6281",
+    "sig": "7eleven|data engineer intern"
   }
 }
