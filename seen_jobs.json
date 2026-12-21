@@ -3703,8 +3703,8 @@
     "sig": "morsecorpcoop|security compliance coop"
   },
   "https://ancestry.wd501.myworkdayjobs.com/en-us/careers/job/draper-utah/software-engineer---observability--co-op_r003434": {
-    "title": "Software Engineer - Observability - Co-op",
-    "url": "https://ancestry.wd501.myworkdayjobs.com/en-US/careers/job/Draper-Utah/Software-Engineer---Observability--Co-op_R003434",
+    "title": "Software Engineer – Observability, Co-op",
+    "url": "https://ancestry.wd501.myworkdayjobs.com/en-US/Careers/job/Draper-Utah/Software-Engineer---Observability--Co-op_R003434",
     "sig": "ancestry|software engineer observability coop"
   },
   "https://ancestry.wd501.myworkdayjobs.com/en-us/careers/job/remote/applied-ai-science-co-op---embedding-models-and-personalization_r003442": {
@@ -21070,7 +21070,7 @@
     "sig": "robinhood|software developer intern web"
   },
   "https://boards.greenhouse.io/robinhood/jobs/8142961?t=gh_src=&gh_jid=8142961": {
-    "title": "Software Engineering Intern, Android (Summer 2027)",
+    "title": "Software Engineering Intern - Android - Summer 2027",
     "url": "https://boards.greenhouse.io/robinhood/jobs/8142961?t=gh_src=&gh_jid=8142961",
     "sig": "robinhood|software engineering intern android"
   },
@@ -32425,7 +32425,7 @@
         "since": "2026-10-01",
         "ats": "amazon",
         "ok": "2026-12-21",
-        "n": 518,
+        "n": 517,
         "nz": "2026-12-21"
       },
       "OpenAI": {
@@ -32433,7 +32433,7 @@
         "ats": "ashby",
         "token": "openai",
         "ok": "2026-12-21",
-        "n": 904,
+        "n": 905,
         "nz": "2026-12-21"
       },
       "Anthropic": {
@@ -32441,7 +32441,7 @@
         "ats": "greenhouse",
         "token": "anthropic",
         "ok": "2026-12-21",
-        "n": 724,
+        "n": 723,
         "nz": "2026-12-21"
       },
       "Databricks": {
@@ -32449,7 +32449,7 @@
         "ats": "greenhouse",
         "token": "databricks",
         "ok": "2026-12-21",
-        "n": 744,
+        "n": 745,
         "nz": "2026-12-21"
       },
       "Page: Microsoft Careers": {
@@ -32464,7 +32464,7 @@
         "ats": "greenhouse",
         "token": "andurilindustries",
         "ok": "2026-12-21",
-        "n": 2643,
+        "n": 2642,
         "nz": "2026-12-21"
       },
       "Palantir": {
@@ -32536,14 +32536,14 @@
         "ats": "greenhouse",
         "token": "imc",
         "ok": "2026-12-21",
-        "n": 135,
+        "n": 136,
         "nz": "2026-12-21"
       },
       "AUTO-DISCOVER (all boards found in trackers)": {
         "since": "2026-10-01",
         "ats": "autodiscover",
         "ok": "2026-12-21",
-        "n": 70374,
+        "n": 70954,
         "nz": "2026-12-21"
       },
       "USAJOBS (NASA / DOE labs / NSA / federal research)": {
@@ -32570,21 +32570,21 @@
         "since": "2026-10-01",
         "ats": "github_json",
         "ok": "2026-12-21",
-        "n": 2509,
+        "n": 2515,
         "nz": "2026-12-21"
       },
       "Tracker: SimplifyJobs Summer2027 (Simplify + Pitt CSC)": {
         "since": "2026-10-01",
         "ats": "github_json",
         "ok": "2026-12-21",
-        "n": 2259,
+        "n": 2249,
         "nz": "2026-12-21"
       },
       "Tracker: NUFT Quant (auto-discovers open boards)": {
         "since": "2026-10-01",
         "ats": "nuft",
         "ok": "2026-12-21",
-        "n": 114,
+        "n": 115,
         "nz": "2026-12-21"
       },
       "Startup: YC events": {
@@ -32800,7 +32800,7 @@
         "ats": "greenhouse",
         "token": "quberesearchandtechnologies",
         "ok": "2026-12-21",
-        "n": 209,
+        "n": 208,
         "nz": "2026-12-21"
       },
       "Quant: Schonfeld": {
@@ -33110,7 +33110,7 @@
         "ats": "greenhouse",
         "token": "robinhood",
         "ok": "2026-12-21",
-        "n": 215,
+        "n": 214,
         "nz": "2026-12-21"
       },
       "Quant/Tech: Scale AI": {
@@ -33276,7 +33276,7 @@
         "ats": "greenhouse",
         "token": "sevenresearch",
         "ok": "2026-12-21",
-        "n": 16,
+        "n": 14,
         "nz": "2026-12-21"
       },
       "Quant: Bracebridge Capital": {
@@ -33585,7 +33585,7 @@
         "ats": "greenhouse",
         "token": "yesenergy",
         "ok": "2026-12-21",
-        "n": 10,
+        "n": 9,
         "nz": "2026-12-21"
       },
       "Quant: Amperon": {
@@ -33729,7 +33729,7 @@
         "ats": "greenhouse",
         "token": "picoquantitativetrading",
         "ok": "2026-12-21",
-        "n": 39,
+        "n": 36,
         "nz": "2026-12-21"
       },
       "Quant: OneChronos": {
@@ -33804,7 +33804,9 @@
         "ats": "pagewatch",
         "ok": "2026-12-21",
         "n": 1,
-        "nz": "2026-12-21"
+        "nz": "2026-12-21",
+        "err": "HTTPSConnectionPool(host='volanttrading.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(ho",
+        "ef": "2026-12-21"
       },
       "Quant SPA: Archelon": {
         "since": "2026-10-01",
@@ -34633,7 +34635,7 @@
         "ats": "greenhouse",
         "token": "cloudflare",
         "ok": "2026-12-21",
-        "n": 560,
+        "n": 561,
         "nz": "2026-12-21"
       },
       "Cyber: Datadog": {
@@ -34641,7 +34643,7 @@
         "ats": "greenhouse",
         "token": "datadog",
         "ok": "2026-12-21",
-        "n": 392,
+        "n": 396,
         "nz": "2026-12-21"
       },
       "Startup: Figma": {
@@ -34665,7 +34667,7 @@
         "ats": "greenhouse",
         "token": "stripe",
         "ok": "2026-12-21",
-        "n": 740,
+        "n": 738,
         "nz": "2026-12-21"
       },
       "Startup: Mercury": {
@@ -34673,7 +34675,7 @@
         "ats": "greenhouse",
         "token": "mercury",
         "ok": "2026-12-21",
-        "n": 60,
+        "n": 61,
         "nz": "2026-12-21"
       },
       "Startup: Linear": {
@@ -34713,7 +34715,7 @@
         "ats": "ashby",
         "token": "elevenlabs",
         "ok": "2026-12-21",
-        "n": 87,
+        "n": 86,
         "nz": "2026-12-21"
       },
       "Startup: Harvey": {
@@ -34721,7 +34723,7 @@
         "ats": "ashby",
         "token": "harvey",
         "ok": "2026-12-21",
-        "n": 317,
+        "n": 320,
         "nz": "2026-12-21"
       },
       "Startup: Glean": {
@@ -34729,7 +34731,7 @@
         "ats": "greenhouse",
         "token": "gleanwork",
         "ok": "2026-12-21",
-        "n": 112,
+        "n": 113,
         "nz": "2026-12-21"
       },
       "Startup: Baseten": {
@@ -34782,7 +34784,7 @@
         "ats": "ashby",
         "token": "posthog",
         "ok": "2026-12-21",
-        "n": 6,
+        "n": 5,
         "nz": "2026-12-21"
       },
       "Startup: Sentry": {
@@ -34858,7 +34860,7 @@
         "ats": "greenhouse",
         "token": "flyzipline",
         "ok": "2026-12-21",
-        "n": 263,
+        "n": 262,
         "nz": "2026-12-21"
       },
       "Startup: Physical Intelligence": {
@@ -38921,7 +38923,7 @@
   },
   "https://modmed.wd501.myworkdayjobs.com/en-us/modmed12/job/boca-raton-fl/software-engineering-intern_r5148": {
     "title": "Software Engineering Intern",
-    "url": "https://modmed.wd501.myworkdayjobs.com/en-US/modmed12/job/Boca-Raton-FL/Software-Engineering-Intern_R5148",
+    "url": "https://modmed.wd501.myworkdayjobs.com/en-US/ModMed12/job/Boca-Raton-FL/Software-Engineering-Intern_R5148",
     "sig": "modmed|software engineering intern"
   },
   "https://jobs.lever.co/genbio/7d0b5764-48ce-4d06-93d2-431742d35604": {
@@ -41467,7 +41469,7 @@
     "sig": "brevanhoward|intern program trading london"
   },
   "https://brevanhoward.wd3.myworkdayjobs.com/en-us/bh_externalcareers/job/new-york/xmlname-2027-summer-internship-program---systematic-trading-technology-software-engineer--new-york_jr101597": {
-    "title": "2027 Summer Internship Program - Systematic Trading Technology Software Engineer - New York",
+    "title": "2027 Summer Internship Program – Systematic Trading Technology Software Engineer, New York",
     "url": "https://brevanhoward.wd3.myworkdayjobs.com/en-US/bh_externalcareers/job/New-York/XMLNAME-2027-Summer-Internship-Program---Systematic-Trading-Technology-Software-Engineer--New-York_JR101597",
     "sig": "brevanhoward|intern program systematic trading technology software engineer new york"
   },
@@ -67063,9 +67065,9 @@
     "sig": "lombardodier|intern ai and innovation in servicenow analyst"
   },
   "https://go.vansh.nyc/1ow": {
-    "title": "AI Governance & Automation Intern",
-    "url": "https://go.vansh.nyc/1Ow",
-    "sig": "ppl|ai governance automation intern"
+    "title": "Software Development Intern",
+    "url": "https://go.vansh.nyc/1OW",
+    "sig": "esri|software development intern"
   },
   "https://go.vansh.nyc/1yw": {
     "title": "Compiler Engineer Intern",
@@ -70917,9 +70919,9 @@
     "sig": "redbull|intern data science"
   },
   "https://jobs.lever.co/geocomply-2/247051e6-340d-475e-bf45-a710f339dcf4": {
-    "title": "Android Security Engineer Intern",
+    "title": "Android Engineer Intern",
     "url": "https://jobs.lever.co/geocomply-2/247051e6-340d-475e-bf45-a710f339dcf4",
-    "sig": "geocomply2|android security engineer intern"
+    "sig": "geocomply2|android engineer intern"
   },
   "https://jobs.lever.co/geocomply-2/18d27a96-37c0-4905-b84a-72c24aa48458": {
     "title": "Machine Learning Engineer Intern",
@@ -77440,8 +77442,8 @@
     "sig": "amentum|software programmer intern"
   },
   "https://draper.wd5.myworkdayjobs.com/en-us/draper_careers/job/cambridge-ma/software-engineering-intern--summer-2027-_jr003218-1": {
-    "title": "Software Engineering Intern - Summer 2027",
-    "url": "https://draper.wd5.myworkdayjobs.com/en-US/draper_careers/job/Cambridge-MA/Software-Engineering-Intern--Summer-2027-_JR003218-1",
+    "title": "Software Engineering Intern (Summer 2027)",
+    "url": "https://draper.wd5.myworkdayjobs.com/en-US/Draper_Careers/job/Cambridge-MA/Software-Engineering-Intern--Summer-2027-_JR003218-1",
     "sig": "draper|software engineering intern"
   },
   "https://formfactor.wd1.myworkdayjobs.com/en-us/ffi-careers/job/livermore-ca/intern--automation-software-engineer_jr101588": {
@@ -81207,7 +81209,7 @@
     "sig": "micron|intern ssd firmware"
   },
   "https://moog.wd5.myworkdayjobs.com/en-us/moog_external_career_site/job/blacksburg-va/intern--design-engineering---embedded-systems_r-26-22086": {
-    "title": "Intern - Design Engineering - Embedded Systems",
+    "title": "Intern, Design Engineering - Embedded Systems",
     "url": "https://moog.wd5.myworkdayjobs.com/en-US/moog_external_career_site/job/Blacksburg-VA/Intern--Design-Engineering---Embedded-Systems_R-26-22086",
     "sig": "moog|intern design engineering embedded systems"
   },
@@ -81376,5 +81378,90 @@
     "title": "Intern/Working Student (m/f/d) in FEM Simulation & Battery Development",
     "url": "https://clarios.wd5.myworkdayjobs.com/en-US/clarioscareers/job/Germany-Hannover/Intern-Working-Student--m-f-d--in-FEM-Simulation---Battery-Development_WD51505-1",
     "sig": "clarios|intern working student m f d in fem simulation battery development"
+  },
+  "https://jobs.smartrecruiters.com/boschgroup/744000168134419": {
+    "title": "[Bosch R&D – Internship] Product Development Engineering Intern",
+    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168134419",
+    "sig": "boschgroup|bosch r d intern product development engineering intern"
+  },
+  "https://jobs.smartrecruiters.com/boschgroup/744000168058164": {
+    "title": "[Bosch HcP - Internship] AI Deployment & Quality Digitalization Intern",
+    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168058164",
+    "sig": "boschgroup|bosch hcp intern ai deployment quality digitalization intern"
+  },
+  "https://moog.wd5.myworkdayjobs.com/en-us/moog_external_career_site/job/buffalo-ny/intern--product-engineering_r-26-21961": {
+    "title": "Intern, Product Engineering",
+    "url": "https://moog.wd5.myworkdayjobs.com/en-US/moog_external_career_site/job/Buffalo-NY/Intern--Product-Engineering_R-26-21961",
+    "sig": "moog|intern product engineering"
+  },
+  "https://moog.wd5.myworkdayjobs.com/en-us/moog_external_career_site/job/buffalo-ny/intern--development---additive-manufacturing---fastworks_r-26-22166": {
+    "title": "Intern, Development & Additive Manufacturing - FastWorks",
+    "url": "https://moog.wd5.myworkdayjobs.com/en-US/moog_external_career_site/job/Buffalo-NY/Intern--Development---Additive-Manufacturing---FastWorks_R-26-22166",
+    "sig": "moog|intern development additive manufacturing fastworks"
+  },
+  "https://moog.wd5.myworkdayjobs.com/en-us/moog_external_career_site/job/buffalo-ny/intern--it-computer-science---data-analytics_r-26-21766": {
+    "title": "Intern, IT Computer Science - Data Analytics",
+    "url": "https://moog.wd5.myworkdayjobs.com/en-US/moog_external_career_site/job/Buffalo-NY/Intern--IT-Computer-Science---Data-Analytics_R-26-21766",
+    "sig": "moog|intern it computer science data analytics"
+  },
+  "https://moog.wd5.myworkdayjobs.com/en-us/moog_external_career_site/job/wolverhampton-gbr/test-systems-intern_r-26-21797": {
+    "title": "Test Systems Intern",
+    "url": "https://moog.wd5.myworkdayjobs.com/en-US/moog_external_career_site/job/Wolverhampton-GBR/Test-Systems-Intern_R-26-21797",
+    "sig": "moog|test systems intern"
+  },
+  "https://draper.wd5.myworkdayjobs.com/en-us/draper_careers/job/cambridge-ma/simulation-engineering-intern--summer-2027-_jr003181": {
+    "title": "Simulation Engineering Intern (Summer 2027)",
+    "url": "https://draper.wd5.myworkdayjobs.com/en-US/Draper_Careers/job/Cambridge-MA/Simulation-Engineering-Intern--Summer-2027-_JR003181",
+    "sig": "draper|simulation engineering intern"
+  },
+  "https://draper.wd5.myworkdayjobs.com/en-us/draper_careers/job/cambridge-ma/cyber-effects-engineering-intern--summer-2027-_jr003189": {
+    "title": "Cyber Effects Engineering Intern (Summer 2027)",
+    "url": "https://draper.wd5.myworkdayjobs.com/en-US/Draper_Careers/job/Cambridge-MA/Cyber-Effects-Engineering-Intern--Summer-2027-_JR003189",
+    "sig": "draper|cyber effects engineering intern"
+  },
+  "https://draper.wd5.myworkdayjobs.com/en-us/draper_careers/job/cambridge-ma/systems-concepts---design-intern--summer-2027-_jr003210": {
+    "title": "Systems Concepts & Design Intern (Summer 2027)",
+    "url": "https://draper.wd5.myworkdayjobs.com/en-US/Draper_Careers/job/Cambridge-MA/Systems-Concepts---Design-Intern--Summer-2027-_JR003210",
+    "sig": "draper|systems concepts design intern"
+  },
+  "https://draper.wd5.myworkdayjobs.com/en-us/draper_careers/job/cambridge-ma/systems-integration---test-intern--summer-2027-_jr003156": {
+    "title": "Systems Integration & Test Intern (Summer 2027)",
+    "url": "https://draper.wd5.myworkdayjobs.com/en-US/Draper_Careers/job/Cambridge-MA/Systems-Integration---Test-Intern--Summer-2027-_JR003156",
+    "sig": "draper|systems integration test intern"
+  },
+  "https://draper.wd5.myworkdayjobs.com/en-us/draper_careers/job/cambridge-ma/systems-concepts-and-design-intern--summer-2027-_jr003219": {
+    "title": "Systems Concepts and Design Intern (Summer 2027)",
+    "url": "https://draper.wd5.myworkdayjobs.com/en-US/Draper_Careers/job/Cambridge-MA/Systems-Concepts-and-Design-Intern--Summer-2027-_JR003219",
+    "sig": "draper|systems concepts and design intern"
+  },
+  "https://go.vansh.nyc/26u": {
+    "title": "Undergraduate Business Technology Solutions Intern, Data & Software Engineering",
+    "url": "https://go.vansh.nyc/26u",
+    "sig": "abbvie|undergraduate business technology solutions intern data software engineering"
+  },
+  "https://go.vansh.nyc/26v": {
+    "title": "Strategic Student Program Software Development Intern",
+    "url": "https://go.vansh.nyc/26v",
+    "sig": "siemensdigitalindustriessoftware|strategic student program software development intern"
+  },
+  "https://go.vansh.nyc/26w": {
+    "title": "Strategic Student Program Software Engineering Intern",
+    "url": "https://go.vansh.nyc/26w",
+    "sig": "siemensdigitalindustriessoftware|strategic student program software engineering intern"
+  },
+  "https://go.vansh.nyc/26x": {
+    "title": "Strategic Student Program AI Software Development Intern",
+    "url": "https://go.vansh.nyc/26x",
+    "sig": "siemensdigitalindustriessoftware|strategic student program ai software development intern"
+  },
+  "https://go.vansh.nyc/26y": {
+    "title": "Strategic Student Program Infrastructure Security Software Engineering Intern",
+    "url": "https://go.vansh.nyc/26y",
+    "sig": "siemensdigitalindustriessoftware|strategic student program infrastructure security software engineering intern"
+  },
+  "https://go.vansh.nyc/26z": {
+    "title": "Strategic Student Program Software Development Intern",
+    "url": "https://go.vansh.nyc/26z",
+    "sig": "siemensdigitalindustriessoftware|strategic student program software development intern"
   }
 }

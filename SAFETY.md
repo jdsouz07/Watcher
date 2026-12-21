@@ -1,6 +1,6 @@
 # AI safety opportunities (auto-generated)
 
-_33 open item(s). Rebuilt every sweep: 2026-12-21 01:03 UTC. Includes fellowships, residencies and programs, not just internships. Program pages are listed with the date their application text last changed._
+_33 open item(s). Rebuilt every sweep: 2026-12-21 07:12 UTC. Includes fellowships, residencies and programs, not just internships. Program pages are listed with the date their application text last changed._
 
 - 2026-12-19 · [program page changed] [AI Safety Camp — check for new applications](https://www.aisafety.camp/) · key:cbe25d2b5200
 - 2026-12-18 · [program page changed] [Program: MATS (AI alignment research) — check for new applications](https://www.matsprogram.org/) · key:df5ed99f9ccb
@@ -10,7 +10,7 @@ _33 open item(s). Rebuilt every sweep: 2026-12-21 01:03 UTC. Includes fellowship
 - 2026-12-16 · [program page changed] [SPAR — check for new applications](https://sparai.org/) · key:84f8295ec7d6
 - 2026-12-16 · [program page changed] [GovAI fellowships — check for new applications](https://www.governance.ai/opportunities) · key:ce0d2ec3f924
 - 2026-12-04 · [role] [tri — Automated Driving Advanced Development Intern, Pre-training and Interpretability](https://jobs.lever.co/tri/435ea809-bafe-4fa8-99ae-f8b9668f3374) — Los Altos, CA · key:6fa78e11b736
-- 2026-12-02 · [role] [PPL — AI Governance & Automation Intern](https://go.vansh.nyc/1Ow) — Louisville, KY, Providence, RI, Allentown, PA · key:f0fce5e027b4
+- 2026-12-03 · [role] [PPL — AI Governance & Automation Intern](https://careers.pplweb.com/jobs/15403?icims=1&lang=en-us) — Louisville, KY, Providence, RI, Allentown, PA · key:e740139785d5
 - 2026-11-28 · [role] [Haize Labs — Software Engineer Intern](https://job-boards.greenhouse.io/haizelabs/jobs/4685944008) — NYC · key:f45a488c27f2
 - 2026-11-26 · [role] [Waymo — Summer Intern - Driver Understanding and Evaluation - Large Model Evaluation](https://careers.withwaymo.com/jobs?gh_jid=8415223) — Mountain View, CA · key:7ada5b2280df
 - 2026-11-26 · [program page changed] [Pivotal Research Fellowship — check for new applications](https://www.pivotal-research.org/) · key:4c841e90285e
