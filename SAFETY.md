@@ -1,6 +1,6 @@
 # AI safety opportunities (auto-generated)
 
-_33 open item(s). Rebuilt every sweep: 2026-12-21 07:12 UTC. Includes fellowships, residencies and programs, not just internships. Program pages are listed with the date their application text last changed._
+_32 open item(s). Rebuilt every sweep: 2026-12-21 17:46 UTC. Includes fellowships, residencies and programs, not just internships. Program pages are listed with the date their application text last changed._
 
 - 2026-12-19 · [program page changed] [AI Safety Camp — check for new applications](https://www.aisafety.camp/) · key:cbe25d2b5200
 - 2026-12-18 · [program page changed] [Program: MATS (AI alignment research) — check for new applications](https://www.matsprogram.org/) · key:df5ed99f9ccb
@@ -16,7 +16,6 @@ _33 open item(s). Rebuilt every sweep: 2026-12-21 07:12 UTC. Includes fellowship
 - 2026-11-26 · [program page changed] [Pivotal Research Fellowship — check for new applications](https://www.pivotal-research.org/) · key:4c841e90285e
 - 2026-11-23 · [program page changed] [LASR Labs — check for new applications](https://www.lasrlabs.org/) · key:89c152486b91
 - 2026-11-21 · [program page changed] [Program: OpenAI residency — check for new applications](https://openai.com/residency/) · key:013939c2e1d7
-- 2026-11-20 · [role] [UK AI Security Institute — Research Residency – Red Team ](https://job-boards.eu.greenhouse.io/aisi/jobs/5043106101) — London, UK · key:5beea3febc99
 - 2026-11-19 · [program page changed] [Program: Anthropic careers — check for new applications](https://www.anthropic.com/careers) · key:c44e1b14f439
 - 2026-11-19 · [program page changed] [PIBBSS Fellowship — check for new applications](https://princint.ai/) · key:608d4c7efaa6
 - 2026-11-19 · [program page changed] [IAPS AI Policy Fellowship — check for new applications](https://www.iaps.ai/fellowship) · key:158032c7022c

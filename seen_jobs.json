@@ -1370,7 +1370,8 @@
   },
   "https://jobs.ashbyhq.com/fab2/602d73a8-d190-4fc1-97e9-99b7f5fa7475": {
     "title": "Automation Software Engineering Intern - Summer",
-    "url": "https://jobs.ashbyhq.com/fab2/602d73a8-d190-4fc1-97e9-99b7f5fa7475"
+    "url": "https://jobs.ashbyhq.com/Fab2/602d73a8-d190-4fc1-97e9-99b7f5fa7475",
+    "sig": "fab2|automation software engineering intern"
   },
   "https://jobs.ashbyhq.com/fab2/15020e6e-be1c-4455-95a3-aa798474cec4": {
     "title": "Embedded Software Engineering Intern - Summer",
@@ -1379,11 +1380,13 @@
   },
   "https://jobs.ashbyhq.com/fab2/36ab33ab-82e7-4cc4-8137-f451fd6036a0": {
     "title": "Fab Software Engineering Intern - Summer",
-    "url": "https://jobs.ashbyhq.com/fab2/36ab33ab-82e7-4cc4-8137-f451fd6036a0"
+    "url": "https://jobs.ashbyhq.com/Fab2/36ab33ab-82e7-4cc4-8137-f451fd6036a0",
+    "sig": "fab2|fab software engineering intern"
   },
   "https://jobs.ashbyhq.com/fab2/2b0ab443-c7d8-4547-9766-111747f0b361": {
     "title": "Rust Software Engineering Intern, Chip Design Tools - Summer",
-    "url": "https://jobs.ashbyhq.com/fab2/2b0ab443-c7d8-4547-9766-111747f0b361"
+    "url": "https://jobs.ashbyhq.com/Fab2/2b0ab443-c7d8-4547-9766-111747f0b361",
+    "sig": "fab2|rust software engineering intern chip design tools"
   },
   "https://jobs.ashbyhq.com/fab2/53f3fe23-9d2d-4eef-bd28-968d011f86c7": {
     "title": "Infrastructure Software Engineering Intern - Summer",
@@ -3645,12 +3648,12 @@
   "https://job-boards.greenhouse.io/morsecorpcoop/jobs/7968605003": {
     "title": "Embedded Software Engineer Co-op",
     "url": "https://job-boards.greenhouse.io/morsecorpcoop/jobs/7968605003",
-    "sig": "morsecorpcoop|embedded software engineer coop"
+    "sig": "morse|embedded software engineer coop"
   },
   "https://job-boards.greenhouse.io/morsecorpcoop/jobs/7968523003": {
     "title": "Embedded Software Engineer Graduate Co-op",
     "url": "https://job-boards.greenhouse.io/morsecorpcoop/jobs/7968523003",
-    "sig": "morsecorpcoop|embedded software engineer graduate coop"
+    "sig": "morse|embedded software engineer graduate coop"
   },
   "https://job-boards.greenhouse.io/morsecorpcoop/jobs/7967400003": {
     "title": "Flight Software Engineer Co-op ",
@@ -3665,7 +3668,7 @@
   "https://job-boards.greenhouse.io/morsecorpcoop/jobs/7968076003": {
     "title": "Front End Software Engineer Graduate Co-op",
     "url": "https://job-boards.greenhouse.io/morsecorpcoop/jobs/7968076003",
-    "sig": "morsecorpcoop|front end software engineer graduate coop"
+    "sig": "morse|front end software engineer graduate coop"
   },
   "https://job-boards.greenhouse.io/morsecorpcoop/jobs/7968093003": {
     "title": "Full Stack Software Engineer Co-op",
@@ -3690,12 +3693,12 @@
   "https://job-boards.greenhouse.io/morsecorpcoop/jobs/7968338003": {
     "title": "Python Software Engineer Co-op",
     "url": "https://job-boards.greenhouse.io/morsecorpcoop/jobs/7968338003",
-    "sig": "morsecorpcoop|python software engineer coop"
+    "sig": "morse|python software engineer coop"
   },
   "https://job-boards.greenhouse.io/morsecorpcoop/jobs/7968485003": {
     "title": "Python Software Engineer Graduate Co-op",
     "url": "https://job-boards.greenhouse.io/morsecorpcoop/jobs/7968485003",
-    "sig": "morsecorpcoop|python software engineer graduate coop"
+    "sig": "morse|python software engineer graduate coop"
   },
   "https://job-boards.greenhouse.io/morsecorpcoop/jobs/7968518003": {
     "title": "Security Compliance Co-op ",
@@ -3703,8 +3706,8 @@
     "sig": "morsecorpcoop|security compliance coop"
   },
   "https://ancestry.wd501.myworkdayjobs.com/en-us/careers/job/draper-utah/software-engineer---observability--co-op_r003434": {
-    "title": "Software Engineer – Observability, Co-op",
-    "url": "https://ancestry.wd501.myworkdayjobs.com/en-US/Careers/job/Draper-Utah/Software-Engineer---Observability--Co-op_R003434",
+    "title": "Software Engineer - Observability - Co-op",
+    "url": "https://ancestry.wd501.myworkdayjobs.com/en-US/careers/job/Draper-Utah/Software-Engineer---Observability--Co-op_R003434",
     "sig": "ancestry|software engineer observability coop"
   },
   "https://ancestry.wd501.myworkdayjobs.com/en-us/careers/job/remote/applied-ai-science-co-op---embedding-models-and-personalization_r003442": {
@@ -26798,7 +26801,7 @@
   },
   "https://symbotic.wd504.myworkdayjobs.com/en-us/symbotic/job/usa-wilmington--ma---hq/software-engineer_r7963": {
     "title": "Intern- Software Engineer",
-    "url": "https://symbotic.wd504.myworkdayjobs.com/en-US/Symbotic/job/USA-Wilmington--MA---HQ/Software-Engineer_R7963",
+    "url": "https://symbotic.wd504.myworkdayjobs.com/en-US/symbotic/job/USA-Wilmington--MA---HQ/Software-Engineer_R7963",
     "sig": "symbotic|intern software engineer"
   },
   "https://symbotic.wd504.myworkdayjobs.com/en-us/symbotic/job/usa-wilmington--ma---hq/data-engineer_r7967": {
@@ -27017,9 +27020,9 @@
     "sig": "astranis|software engineer backend intern"
   },
   "https://job-boards.greenhouse.io/astranis/jobs/4705610006": {
-    "title": "Software Engineer - Enterprise Systems Intern (Summer 2027)",
+    "title": "Software Engineer - Enterprise Systems Intern - Summer 2027",
     "url": "https://job-boards.greenhouse.io/astranis/jobs/4705610006",
-    "sig": "astranis|software engineer enterprise systems intern"
+    "sig": "astranisspace|software engineer enterprise systems intern"
   },
   "https://motorolasolutions.wd5.myworkdayjobs.com/en-us/careers/job/chicago-il/business-systems-analyst-internship-summer-2027_r68572": {
     "title": "Business Systems Analyst Internship Summer 2027",
@@ -32325,7 +32328,7 @@
         "ats": "greenhouse",
         "token": "akunacapital",
         "ok": "2026-12-21",
-        "n": 31,
+        "n": 32,
         "nz": "2026-12-21"
       },
       "Hudson River Trading": {
@@ -32341,7 +32344,7 @@
         "ats": "greenhouse",
         "token": "optiverus",
         "ok": "2026-12-21",
-        "n": 131,
+        "n": 130,
         "nz": "2026-12-21"
       },
       "Optiver (Campus)": {
@@ -32433,7 +32436,7 @@
         "ats": "ashby",
         "token": "openai",
         "ok": "2026-12-21",
-        "n": 905,
+        "n": 898,
         "nz": "2026-12-21"
       },
       "Anthropic": {
@@ -32441,7 +32444,7 @@
         "ats": "greenhouse",
         "token": "anthropic",
         "ok": "2026-12-21",
-        "n": 723,
+        "n": 720,
         "nz": "2026-12-21"
       },
       "Databricks": {
@@ -32449,7 +32452,7 @@
         "ats": "greenhouse",
         "token": "databricks",
         "ok": "2026-12-21",
-        "n": 745,
+        "n": 733,
         "nz": "2026-12-21"
       },
       "Page: Microsoft Careers": {
@@ -32464,7 +32467,7 @@
         "ats": "greenhouse",
         "token": "andurilindustries",
         "ok": "2026-12-21",
-        "n": 2642,
+        "n": 2639,
         "nz": "2026-12-21"
       },
       "Palantir": {
@@ -32528,7 +32531,7 @@
         "ats": "greenhouse",
         "token": "flowtraders",
         "ok": "2026-12-21",
-        "n": 43,
+        "n": 41,
         "nz": "2026-12-21"
       },
       "IMC Trading": {
@@ -32536,14 +32539,14 @@
         "ats": "greenhouse",
         "token": "imc",
         "ok": "2026-12-21",
-        "n": 136,
+        "n": 140,
         "nz": "2026-12-21"
       },
       "AUTO-DISCOVER (all boards found in trackers)": {
         "since": "2026-10-01",
         "ats": "autodiscover",
         "ok": "2026-12-21",
-        "n": 70954,
+        "n": 69622,
         "nz": "2026-12-21"
       },
       "USAJOBS (NASA / DOE labs / NSA / federal research)": {
@@ -32570,21 +32573,21 @@
         "since": "2026-10-01",
         "ats": "github_json",
         "ok": "2026-12-21",
-        "n": 2515,
+        "n": 2512,
         "nz": "2026-12-21"
       },
       "Tracker: SimplifyJobs Summer2027 (Simplify + Pitt CSC)": {
         "since": "2026-10-01",
         "ats": "github_json",
         "ok": "2026-12-21",
-        "n": 2249,
+        "n": 2247,
         "nz": "2026-12-21"
       },
       "Tracker: NUFT Quant (auto-discovers open boards)": {
         "since": "2026-10-01",
         "ats": "nuft",
         "ok": "2026-12-21",
-        "n": 115,
+        "n": 112,
         "nz": "2026-12-21"
       },
       "Startup: YC events": {
@@ -32657,7 +32660,7 @@
         "ats": "lever",
         "token": "belvederetrading",
         "ok": "2026-12-21",
-        "n": 9,
+        "n": 8,
         "nz": "2026-12-21"
       },
       "Quant: Chicago Trading (CTC)": {
@@ -32673,7 +32676,7 @@
         "ats": "greenhouse",
         "token": "drweng",
         "ok": "2026-12-21",
-        "n": 144,
+        "n": 142,
         "nz": "2026-12-21"
       },
       "Quant: DV Trading": {
@@ -32753,7 +32756,7 @@
         "ats": "greenhouse",
         "token": "mangroup",
         "ok": "2026-12-21",
-        "n": 53,
+        "n": 54,
         "nz": "2026-12-21"
       },
       "Quant: Marshall Wace": {
@@ -32792,7 +32795,7 @@
         "ats": "greenhouse",
         "token": "point72",
         "ok": "2026-12-21",
-        "n": 200,
+        "n": 199,
         "nz": "2026-12-21"
       },
       "Quant: Qube RT": {
@@ -32808,7 +32811,7 @@
         "ats": "greenhouse",
         "token": "schonfeld",
         "ok": "2026-12-21",
-        "n": 63,
+        "n": 64,
         "nz": "2026-12-21"
       },
       "Quant: Squarepoint": {
@@ -32887,7 +32890,7 @@
         "ats": "greenhouse",
         "token": "xtxmarketstechnologies",
         "ok": "2026-12-21",
-        "n": 8,
+        "n": 9,
         "nz": "2026-12-21"
       },
       "Quant SPA: Balyasny": {
@@ -33062,7 +33065,7 @@
         "ats": "greenhouse",
         "token": "galaxydigitalservices",
         "ok": "2026-12-21",
-        "n": 61,
+        "n": 60,
         "nz": "2026-12-21"
       },
       "Quant/Tech: B2C2": {
@@ -33110,7 +33113,7 @@
         "ats": "greenhouse",
         "token": "robinhood",
         "ok": "2026-12-21",
-        "n": 214,
+        "n": 213,
         "nz": "2026-12-21"
       },
       "Quant/Tech: Scale AI": {
@@ -33118,7 +33121,7 @@
         "ats": "greenhouse",
         "token": "scaleai",
         "ok": "2026-12-21",
-        "n": 152,
+        "n": 151,
         "nz": "2026-12-21"
       },
       "Quant/Tech: Anyscale": {
@@ -33142,7 +33145,7 @@
         "ats": "ashby",
         "token": "cohere",
         "ok": "2026-12-21",
-        "n": 135,
+        "n": 138,
         "nz": "2026-12-21"
       },
       "Startup: Sierra": {
@@ -33418,7 +33421,7 @@
         "ats": "greenhouse",
         "token": "falconx",
         "ok": "2026-12-21",
-        "n": 16,
+        "n": 15,
         "nz": "2026-12-21"
       },
       "Quant: Anchorage Digital": {
@@ -33458,7 +33461,7 @@
         "ats": "ashby",
         "token": "polymarket",
         "ok": "2026-12-21",
-        "n": 25,
+        "n": 22,
         "nz": "2026-12-21"
       },
       "Quant: Gauntlet": {
@@ -33490,7 +33493,7 @@
         "ats": "greenhouse",
         "token": "engineersgate",
         "ok": "2026-12-21",
-        "n": 9,
+        "n": 8,
         "nz": "2026-12-21"
       },
       "Quant: Capstone Investment Advisors": {
@@ -33545,7 +33548,7 @@
         "ats": "greenhouse",
         "token": "gridmaticinc",
         "ok": "2026-12-21",
-        "n": 11,
+        "n": 12,
         "nz": "2026-12-21"
       },
       "Quant: Spearmint Energy": {
@@ -33569,7 +33572,7 @@
         "ats": "workable",
         "token": "habitat-energy",
         "ok": "2026-12-21",
-        "n": 9,
+        "n": 8,
         "nz": "2026-12-21"
       },
       "Quant: Modo Energy": {
@@ -33601,7 +33604,7 @@
         "ats": "lever",
         "token": "kpler",
         "ok": "2026-12-21",
-        "n": 88,
+        "n": 86,
         "nz": "2026-12-21"
       },
       "Quant: Onyx Capital Group": {
@@ -33729,7 +33732,7 @@
         "ats": "greenhouse",
         "token": "picoquantitativetrading",
         "ok": "2026-12-21",
-        "n": 36,
+        "n": 37,
         "nz": "2026-12-21"
       },
       "Quant: OneChronos": {
@@ -34635,7 +34638,7 @@
         "ats": "greenhouse",
         "token": "cloudflare",
         "ok": "2026-12-21",
-        "n": 561,
+        "n": 559,
         "nz": "2026-12-21"
       },
       "Cyber: Datadog": {
@@ -34643,7 +34646,7 @@
         "ats": "greenhouse",
         "token": "datadog",
         "ok": "2026-12-21",
-        "n": 396,
+        "n": 393,
         "nz": "2026-12-21"
       },
       "Startup: Figma": {
@@ -34667,7 +34670,7 @@
         "ats": "greenhouse",
         "token": "stripe",
         "ok": "2026-12-21",
-        "n": 738,
+        "n": 732,
         "nz": "2026-12-21"
       },
       "Startup: Mercury": {
@@ -34691,7 +34694,7 @@
         "ats": "ashby",
         "token": "vanta",
         "ok": "2026-12-21",
-        "n": 37,
+        "n": 38,
         "nz": "2026-12-21"
       },
       "Startup: Replit": {
@@ -34707,7 +34710,7 @@
         "ats": "ashby",
         "token": "perplexity",
         "ok": "2026-12-21",
-        "n": 152,
+        "n": 151,
         "nz": "2026-12-21"
       },
       "Startup: ElevenLabs": {
@@ -34715,7 +34718,7 @@
         "ats": "ashby",
         "token": "elevenlabs",
         "ok": "2026-12-21",
-        "n": 86,
+        "n": 81,
         "nz": "2026-12-21"
       },
       "Startup: Harvey": {
@@ -34723,7 +34726,7 @@
         "ats": "ashby",
         "token": "harvey",
         "ok": "2026-12-21",
-        "n": 320,
+        "n": 317,
         "nz": "2026-12-21"
       },
       "Startup: Glean": {
@@ -34768,7 +34771,7 @@
         "ats": "ashby",
         "token": "supabase",
         "ok": "2026-12-21",
-        "n": 83,
+        "n": 84,
         "nz": "2026-12-21"
       },
       "Startup: Clerk": {
@@ -34784,7 +34787,7 @@
         "ats": "ashby",
         "token": "posthog",
         "ok": "2026-12-21",
-        "n": 5,
+        "n": 6,
         "nz": "2026-12-21"
       },
       "Startup: Sentry": {
@@ -34799,7 +34802,7 @@
         "ats": "greenhouse",
         "token": "tailscale",
         "ok": "2026-12-21",
-        "n": 98,
+        "n": 99,
         "nz": "2026-12-21"
       },
       "Startup: Rippling": {
@@ -34845,7 +34848,7 @@
         "ats": "ashby",
         "token": "decagon",
         "ok": "2026-12-21",
-        "n": 87,
+        "n": 86,
         "nz": "2026-12-21"
       },
       "Startup: Applied Intuition": {
@@ -34860,7 +34863,7 @@
         "ats": "greenhouse",
         "token": "flyzipline",
         "ok": "2026-12-21",
-        "n": 262,
+        "n": 258,
         "nz": "2026-12-21"
       },
       "Startup: Physical Intelligence": {
@@ -34961,7 +34964,7 @@
         "ats": "greenhouse",
         "token": "aisi",
         "ok": "2026-12-21",
-        "n": 12,
+        "n": 11,
         "nz": "2026-12-21"
       },
       "Safety: Center for AI Safety": {
@@ -38923,7 +38926,7 @@
   },
   "https://modmed.wd501.myworkdayjobs.com/en-us/modmed12/job/boca-raton-fl/software-engineering-intern_r5148": {
     "title": "Software Engineering Intern",
-    "url": "https://modmed.wd501.myworkdayjobs.com/en-US/ModMed12/job/Boca-Raton-FL/Software-Engineering-Intern_R5148",
+    "url": "https://modmed.wd501.myworkdayjobs.com/en-US/modmed12/job/Boca-Raton-FL/Software-Engineering-Intern_R5148",
     "sig": "modmed|software engineering intern"
   },
   "https://jobs.lever.co/genbio/7d0b5764-48ce-4d06-93d2-431742d35604": {
@@ -41469,7 +41472,7 @@
     "sig": "brevanhoward|intern program trading london"
   },
   "https://brevanhoward.wd3.myworkdayjobs.com/en-us/bh_externalcareers/job/new-york/xmlname-2027-summer-internship-program---systematic-trading-technology-software-engineer--new-york_jr101597": {
-    "title": "2027 Summer Internship Program – Systematic Trading Technology Software Engineer, New York",
+    "title": "2027 Summer Internship Program - Systematic Trading Technology Software Engineer - New York",
     "url": "https://brevanhoward.wd3.myworkdayjobs.com/en-US/bh_externalcareers/job/New-York/XMLNAME-2027-Summer-Internship-Program---Systematic-Trading-Technology-Software-Engineer--New-York_JR101597",
     "sig": "brevanhoward|intern program systematic trading technology software engineer new york"
   },
@@ -54024,12 +54027,12 @@
   },
   "https://chathamfinancial.wd501.myworkdayjobs.com/en-us/chathamfinancial/job/kennett-square/xmlname-2027-software-engineering-intern_r-100348": {
     "title": "2027 Software Engineering Intern",
-    "url": "https://chathamfinancial.wd501.myworkdayjobs.com/en-US/chathamfinancial/job/Kennett-Square/XMLNAME-2027-Software-Engineering-Intern_R-100348",
+    "url": "https://chathamfinancial.wd501.myworkdayjobs.com/en-US/ChathamFinancial/job/Kennett-Square/XMLNAME-2027-Software-Engineering-Intern_R-100348",
     "sig": "chathamfinancial|software engineering intern"
   },
   "https://chathamfinancial.wd501.myworkdayjobs.com/en-us/chathamfinancial/job/denver/xmlname-2027-software-engineering-intern_r-100349": {
     "title": "2027 Software Engineering Intern",
-    "url": "https://chathamfinancial.wd501.myworkdayjobs.com/en-US/chathamfinancial/job/Denver/XMLNAME-2027-Software-Engineering-Intern_R-100349",
+    "url": "https://chathamfinancial.wd501.myworkdayjobs.com/en-US/ChathamFinancial/job/Denver/XMLNAME-2027-Software-Engineering-Intern_R-100349",
     "sig": "chathamfinancial|software engineering intern"
   },
   "https://careers-gdms.icims.com/jobs/75626/software-engineer---intern/job": {
@@ -57827,7 +57830,7 @@
     "sig": "tecsys|intern developer"
   },
   "https://plexus.wd504.myworkdayjobs.com/en-us/plexus_careers/job/neenah-wi/intern---software-engineer--fall-2026-_r035782": {
-    "title": "Intern - Software Engineer (Summer 2027)",
+    "title": "Intern - Software Engineer - Summer 2027",
     "url": "https://plexus.wd504.myworkdayjobs.com/en-US/plexus_careers/job/Neenah-WI/Intern---Software-Engineer--Fall-2026-_R035782",
     "sig": "plexus|intern software engineer"
   },
@@ -58972,8 +58975,8 @@
   },
   "https://boseallaboutme.wd503.myworkdayjobs.com/en-us/bose_careers/job/us-ma---framingham/software-dsp-research-engineer-co-op_r29369": {
     "title": "Software/DSP Research Engineer Co-op",
-    "url": "https://boseallaboutme.wd503.myworkdayjobs.com/en-US/Bose_Careers/job/US-MA---Framingham/Software-DSP-Research-Engineer-Co-op_R29369",
-    "sig": "boseallaboutme|software dsp research engineer coop"
+    "url": "https://boseallaboutme.wd503.myworkdayjobs.com/en-US/bose_careers/job/US-MA---Framingham/Software-DSP-Research-Engineer-Co-op_R29369",
+    "sig": "bose|software dsp research engineer coop"
   },
   "https://job-boards.greenhouse.io/schonfeld/jobs/8350719": {
     "title": "2027 Emerging Markets and Delta One Quantitative Researcher/Strat Intern",
@@ -61209,12 +61212,12 @@
     "sig": "zoox|software engineer intern autonomy software"
   },
   "https://jobs.lever.co/zoox/88f6cb68-1534-44af-80db-10e43c203520": {
-    "title": "Software Engineer Intern, Software Platforms & Product [Summer 2027]",
+    "title": "Software Engineer Intern - Software Platforms & Product - Summer 2027",
     "url": "https://jobs.lever.co/zoox/88f6cb68-1534-44af-80db-10e43c203520",
     "sig": "zoox|software engineer intern software platforms product"
   },
   "https://jobs.lever.co/zoox/8b32157b-ab44-4078-85ea-1d8d7b747a20": {
-    "title": "Software Engineer Intern, Software Systems [Summer 2027]",
+    "title": "Software Engineer Intern - Software Systems - Summer 2027",
     "url": "https://jobs.lever.co/zoox/8b32157b-ab44-4078-85ea-1d8d7b747a20",
     "sig": "zoox|software engineer intern software systems"
   },
@@ -62812,9 +62815,9 @@
     "sig": "arkbluecross|federal employee program developer intern"
   },
   "https://go.vansh.nyc/1lq": {
-    "title": "Software Engineer Intern",
-    "url": "https://go.vansh.nyc/1LQ",
-    "sig": "michaelsstores|software engineer intern"
+    "title": "Data Science Intern",
+    "url": "https://go.vansh.nyc/1lQ",
+    "sig": "zoox|data science intern"
   },
   "https://go.vansh.nyc/1n0": {
     "title": "Software Engineer Intern",
@@ -68889,7 +68892,7 @@
     "sig": "boschgroup|robot learning research intern"
   },
   "https://job-boards.greenhouse.io/attainpartners/jobs/5485427008": {
-    "title": "Summer 2027 Data Analytics Intern",
+    "title": "Data Analytics Intern",
     "url": "https://job-boards.greenhouse.io/attainpartners/jobs/5485427008",
     "sig": "attainpartners|data analytics intern"
   },
@@ -76277,7 +76280,7 @@
     "sig": "krollbondratingagency|intern quantitative modeling ny"
   },
   "https://job-boards.eu.greenhouse.io/bybit/jobs/5072032101": {
-    "title": "Test Development Engineer Intern / 测试实习生 - Fiat",
+    "title": "Test Development Engineer Intern - Fiat",
     "url": "https://job-boards.eu.greenhouse.io/bybit/jobs/5072032101",
     "sig": "bybit|test development engineer intern fiat"
   },
@@ -76445,7 +76448,7 @@
     "sig": "smartsheetjobads|software engineering intern knowledge graph team"
   },
   "https://jobs.ashbyhq.com/american-housing/b74655eb-0ac4-4603-8fbc-557b14247c9b": {
-    "title": "Software Engineering Internship (Summer 2027)",
+    "title": "Software Engineering Internship - Summer 2027",
     "url": "https://jobs.ashbyhq.com/american-housing/b74655eb-0ac4-4603-8fbc-557b14247c9b",
     "sig": "americanhousing|software engineering intern"
   },
@@ -77442,8 +77445,8 @@
     "sig": "amentum|software programmer intern"
   },
   "https://draper.wd5.myworkdayjobs.com/en-us/draper_careers/job/cambridge-ma/software-engineering-intern--summer-2027-_jr003218-1": {
-    "title": "Software Engineering Intern (Summer 2027)",
-    "url": "https://draper.wd5.myworkdayjobs.com/en-US/Draper_Careers/job/Cambridge-MA/Software-Engineering-Intern--Summer-2027-_JR003218-1",
+    "title": "Software Engineering Intern - Summer 2027",
+    "url": "https://draper.wd5.myworkdayjobs.com/en-US/draper_careers/job/Cambridge-MA/Software-Engineering-Intern--Summer-2027-_JR003218-1",
     "sig": "draper|software engineering intern"
   },
   "https://formfactor.wd1.myworkdayjobs.com/en-us/ffi-careers/job/livermore-ca/intern--automation-software-engineer_jr101588": {
@@ -81209,7 +81212,7 @@
     "sig": "micron|intern ssd firmware"
   },
   "https://moog.wd5.myworkdayjobs.com/en-us/moog_external_career_site/job/blacksburg-va/intern--design-engineering---embedded-systems_r-26-22086": {
-    "title": "Intern, Design Engineering - Embedded Systems",
+    "title": "Intern - Design Engineering - Embedded Systems",
     "url": "https://moog.wd5.myworkdayjobs.com/en-US/moog_external_career_site/job/Blacksburg-VA/Intern--Design-Engineering---Embedded-Systems_R-26-22086",
     "sig": "moog|intern design engineering embedded systems"
   },
@@ -81463,5 +81466,120 @@
     "title": "Strategic Student Program Software Development Intern",
     "url": "https://go.vansh.nyc/26z",
     "sig": "siemensdigitalindustriessoftware|strategic student program software development intern"
+  },
+  "https://jobs.smartrecruiters.com/boschgroup/744000168250950": {
+    "title": "AI-Native Software Engineering Intern ",
+    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168250950",
+    "sig": "boschgroup|ai native software engineering intern"
+  },
+  "https://jobs.smartrecruiters.com/boschgroup/744000168197530": {
+    "title": "Paid Internship in AI Application Team (f/m)",
+    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168197530",
+    "sig": "boschgroup|paid intern in ai application team f m"
+  },
+  "https://jobs.smartrecruiters.com/boschgroup/744000168172389": {
+    "title": "[Bosch R&D - Internship] Product Development Intern (Mechanical)",
+    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168172389",
+    "sig": "boschgroup|bosch r d intern product development intern mechanical"
+  },
+  "https://job-boards.greenhouse.io/thenewyorktimes/jobs/4766224005": {
+    "title": "Program Operations Intern, Global Security",
+    "url": "https://job-boards.greenhouse.io/thenewyorktimes/jobs/4766224005",
+    "sig": "thenewyorktimes|program operations intern global security"
+  },
+  "https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4731398006": {
+    "title": "Summer 2027: Product Development Intern, Ninja (May to August)",
+    "url": "https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4731398006",
+    "sig": "sharkninjaoperatingllc|product development intern ninja may to august"
+  },
+  "https://jobs.smartrecruiters.com/redbull/744000168171900": {
+    "title": "Internship AI Product Engineering",
+    "url": "https://jobs.smartrecruiters.com/RedBull/744000168171900",
+    "sig": "redbull|intern ai product engineering"
+  },
+  "https://jobs.ashbyhq.com/spaice-tech/e3f67cc8-c383-478a-89dc-bd535605cd9b": {
+    "title": "Computer Vision Intern (Summer 2027)",
+    "url": "https://jobs.ashbyhq.com/spaice-tech/e3f67cc8-c383-478a-89dc-bd535605cd9b",
+    "sig": "spaicetech|computer vision intern"
+  },
+  "https://lilly.wd115.myworkdayjobs.com/en-us/cmp/job/us-indianapolis-in/campus---ms-statistics-intern_r-110151": {
+    "title": "Campus - MS Statistics Intern",
+    "url": "https://lilly.wd115.myworkdayjobs.com/en-US/cmp/job/US-Indianapolis-IN/Campus---MS-Statistics-Intern_R-110151",
+    "sig": "lilly|campus ms statistics intern"
+  },
+  "https://lilly.wd115.myworkdayjobs.com/en-us/cmp/job/ireland-cork/intern---master-s-statistical-analyst_r-117460": {
+    "title": "Intern – Master’s Statistical Analyst",
+    "url": "https://lilly.wd115.myworkdayjobs.com/en-US/cmp/job/Ireland-Cork/Intern---Master-s-Statistical-Analyst_R-117460",
+    "sig": "lilly|intern master s statistical analyst"
+  },
+  "https://lilly.wd115.myworkdayjobs.com/en-us/cmp/job/china-shang-hai-/xmlname-2027-mba-summer-internship-of-lilly-china-leadership-development-program_r-114342-1": {
+    "title": "2027 MBA Summer Internship of Lilly China Leadership Development Program",
+    "url": "https://lilly.wd115.myworkdayjobs.com/en-US/cmp/job/China-Shang-Hai-/XMLNAME-2027-MBA-Summer-Internship-of-Lilly-China-Leadership-Development-Program_R-114342-1",
+    "sig": "lilly|mba intern of lilly china leadership development program"
+  },
+  "https://jobs.smartrecruiters.com/endava/744000168170694": {
+    "title": "Software Developer Intern (C++)",
+    "url": "https://jobs.smartrecruiters.com/Endava/744000168170694",
+    "sig": "endava|software developer intern c++"
+  },
+  "https://apply.workable.com/raveaerospace/j/0bce5b00a6/": {
+    "title": "Intern - Software Engineering",
+    "url": "https://apply.workable.com/raveaerospace/j/0BCE5B00A6/",
+    "sig": "raveaerospace|intern software engineering"
+  },
+  "https://apply.workable.com/pacific-defense/j/c5edc22a89/": {
+    "title": "Software Engineering Intern- Mukilteo - WA",
+    "url": "https://apply.workable.com/pacific-defense/j/C5EDC22A89/",
+    "sig": "pacificdefense|software engineering intern mukilteo wa"
+  },
+  "https://go.vansh.nyc/26d": {
+    "title": "Data Science Intern",
+    "url": "https://go.vansh.nyc/26D",
+    "sig": "appliedresearchassociates|data science intern"
+  },
+  "https://go.vansh.nyc/26e": {
+    "title": "Engineer Intern, Infrastructure, Data Foundry",
+    "url": "https://go.vansh.nyc/26E",
+    "sig": "motional|engineer intern infrastructure data foundry"
+  },
+  "https://menasha.wd12.myworkdayjobs.com/menashacorp/job/neenah-wisconsin/data-analytics-intern_r16535": {
+    "title": "Data Analytics Intern",
+    "url": "https://menasha.wd12.myworkdayjobs.com/menashacorp/job/Neenah-Wisconsin/Data-Analytics-Intern_R16535",
+    "sig": "menasha|data analytics intern"
+  },
+  "https://jobs.lever.co/questanalytics/1ae59516-1e3c-4206-b9c5-9b6bf79b63c0/apply": {
+    "title": "Data Engineer Intern - Summer 2027",
+    "url": "https://jobs.lever.co/questanalytics/1ae59516-1e3c-4206-b9c5-9b6bf79b63c0/apply",
+    "sig": "questanalytics|data engineer intern"
+  },
+  "https://mantech.avature.net/en_us/careers/jobdetail/66031": {
+    "title": "Computer Network Operations Developer Intern",
+    "url": "https://mantech.avature.net/en_US/careers/JobDetail/66031",
+    "sig": "mantech|computer network operations developer intern"
+  },
+  "https://jobs.ashbyhq.com/spaice-tech/e3f67cc8-c383-478a-89dc-bd535605cd9b/application?embed=true": {
+    "title": "Computer Vision Intern",
+    "url": "https://jobs.ashbyhq.com/spaice-tech/e3f67cc8-c383-478a-89dc-bd535605cd9b/application?embed=true",
+    "sig": "spaice|computer vision intern"
+  },
+  "https://motorolasolutions.wd5.myworkdayjobs.com/careers/job/glasgow-uk-zuk118/intern-front-end-software-engineer_r70544": {
+    "title": "Front End Software Engineer Intern",
+    "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Glasgow-UK-ZUK118/Intern-Front-End-Software-Engineer_R70544",
+    "sig": "motorolasolutions|front end software engineer intern"
+  },
+  "https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/toronto-ontario-canada/xmlname-2027-summer---grm--quantitative-risk-intern--4-months-_r-0000195404": {
+    "title": "Quantitative Risk Intern - Group Risk Management",
+    "url": "https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer---GRM--Quantitative-Risk-Intern--4-Months-_R-0000195404",
+    "sig": "royalbankofcanada|quantitative risk intern group risk management"
+  },
+  "https://ncr.wd1.myworkdayjobs.com/ext_non_us/job/bath-gbr/software-engineer-intern-_r0159242": {
+    "title": "Software Engineer Intern",
+    "url": "https://ncr.wd1.myworkdayjobs.com/ext_non_us/job/BATH-GBR/Software-Engineer-Intern-_R0159242",
+    "sig": "ncrvoyix|software engineer intern"
+  },
+  "https://motional.com/open-positions/?gh_jid=8238532003#/8238532003": {
+    "title": "Research Engineering Intern - Behaviors",
+    "url": "https://motional.com/open-positions/?gh_jid=8238532003#/8238532003",
+    "sig": "motional|research engineering intern behaviors"
   }
 }
