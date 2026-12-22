@@ -3060,7 +3060,7 @@
   "https://job-boards.greenhouse.io/stokespacetechnologies/jobs/6176786004": {
     "title": "Summer 2027 Internship - Software",
     "url": "https://job-boards.greenhouse.io/stokespacetechnologies/jobs/6176786004",
-    "sig": "stokespacetechnologies|intern software"
+    "sig": "stokespace|intern software"
   },
   "https://medline.wd5.myworkdayjobs.com/en-us/medline/job/mundelein-illinois/software-development-intern---summer-2027_r2617613": {
     "title": "Software Development Intern - Summer 2027",
@@ -32392,11 +32392,9 @@
       "Arrowstreet Capital": {
         "since": "2026-10-01",
         "ats": "workday",
-        "ok": "2026-12-20",
+        "ok": "2026-12-22",
         "n": 5,
-        "nz": "2026-12-20",
-        "err": "429 Client Error: Too Many Requests for url: https://arrowstreetcapital.wd5.myworkdayjobs.com/wday/cxs/arrowstreetcapital/Campus_Careers/job",
-        "ef": "2026-12-20"
+        "nz": "2026-12-22"
       },
       "NVIDIA": {
         "since": "2026-10-01",
@@ -32429,7 +32427,7 @@
         "since": "2026-10-01",
         "ats": "amazon",
         "ok": "2026-12-22",
-        "n": 519,
+        "n": 518,
         "nz": "2026-12-22"
       },
       "OpenAI": {
@@ -32437,7 +32435,7 @@
         "ats": "ashby",
         "token": "openai",
         "ok": "2026-12-22",
-        "n": 896,
+        "n": 892,
         "nz": "2026-12-22"
       },
       "Anthropic": {
@@ -32445,7 +32443,7 @@
         "ats": "greenhouse",
         "token": "anthropic",
         "ok": "2026-12-22",
-        "n": 728,
+        "n": 732,
         "nz": "2026-12-22"
       },
       "Databricks": {
@@ -32453,7 +32451,7 @@
         "ats": "greenhouse",
         "token": "databricks",
         "ok": "2026-12-22",
-        "n": 730,
+        "n": 729,
         "nz": "2026-12-22"
       },
       "Page: Microsoft Careers": {
@@ -32468,7 +32466,7 @@
         "ats": "greenhouse",
         "token": "andurilindustries",
         "ok": "2026-12-22",
-        "n": 2639,
+        "n": 2646,
         "nz": "2026-12-22"
       },
       "Palantir": {
@@ -32532,7 +32530,7 @@
         "ats": "greenhouse",
         "token": "flowtraders",
         "ok": "2026-12-22",
-        "n": 41,
+        "n": 40,
         "nz": "2026-12-22"
       },
       "IMC Trading": {
@@ -32547,7 +32545,7 @@
         "since": "2026-10-01",
         "ats": "autodiscover",
         "ok": "2026-12-22",
-        "n": 70241,
+        "n": 70168,
         "nz": "2026-12-22"
       },
       "USAJOBS (NASA / DOE labs / NSA / federal research)": {
@@ -32574,14 +32572,14 @@
         "since": "2026-10-01",
         "ats": "github_json",
         "ok": "2026-12-22",
-        "n": 2509,
+        "n": 2523,
         "nz": "2026-12-22"
       },
       "Tracker: SimplifyJobs Summer2027 (Simplify + Pitt CSC)": {
         "since": "2026-10-01",
         "ats": "github_json",
         "ok": "2026-12-22",
-        "n": 2253,
+        "n": 2266,
         "nz": "2026-12-22"
       },
       "Tracker: NUFT Quant (auto-discovers open boards)": {
@@ -32637,7 +32635,7 @@
         "since": "2026-10-01",
         "ats": "github_md",
         "ok": "2026-12-22",
-        "n": 138,
+        "n": 137,
         "nz": "2026-12-22"
       },
       "Quant: 3Red Partners": {
@@ -32653,7 +32651,7 @@
         "ats": "greenhouse",
         "token": "aqr",
         "ok": "2026-12-22",
-        "n": 47,
+        "n": 46,
         "nz": "2026-12-22"
       },
       "Quant: Belvedere Trading": {
@@ -32741,7 +32739,7 @@
         "ats": "greenhouse",
         "token": "jumptrading",
         "ok": "2026-12-22",
-        "n": 57,
+        "n": 58,
         "nz": "2026-12-22"
       },
       "Quant: Mako Trading": {
@@ -32796,7 +32794,7 @@
         "ats": "greenhouse",
         "token": "point72",
         "ok": "2026-12-22",
-        "n": 197,
+        "n": 198,
         "nz": "2026-12-22"
       },
       "Quant: Qube RT": {
@@ -32804,7 +32802,7 @@
         "ats": "greenhouse",
         "token": "quberesearchandtechnologies",
         "ok": "2026-12-22",
-        "n": 208,
+        "n": 207,
         "nz": "2026-12-22"
       },
       "Quant: Schonfeld": {
@@ -33106,7 +33104,7 @@
         "ats": "ashby",
         "token": "modal",
         "ok": "2026-12-22",
-        "n": 70,
+        "n": 71,
         "nz": "2026-12-22"
       },
       "Startup: Robinhood": {
@@ -33162,7 +33160,7 @@
         "ats": "ashby",
         "token": "notion",
         "ok": "2026-12-22",
-        "n": 175,
+        "n": 176,
         "nz": "2026-12-22"
       },
       "Startup: Vercel": {
@@ -33533,7 +33531,7 @@
         "ats": "ashby",
         "token": "voleon",
         "ok": "2026-12-22",
-        "n": 60,
+        "n": 59,
         "nz": "2026-12-22"
       },
       "Quant: Engelhart (incl. Trailstone)": {
@@ -34647,7 +34645,7 @@
         "ats": "greenhouse",
         "token": "datadog",
         "ok": "2026-12-22",
-        "n": 394,
+        "n": 395,
         "nz": "2026-12-22"
       },
       "Startup: Figma": {
@@ -34671,7 +34669,7 @@
         "ats": "greenhouse",
         "token": "stripe",
         "ok": "2026-12-22",
-        "n": 732,
+        "n": 730,
         "nz": "2026-12-22"
       },
       "Startup: Mercury": {
@@ -34727,7 +34725,7 @@
         "ats": "ashby",
         "token": "harvey",
         "ok": "2026-12-22",
-        "n": 318,
+        "n": 320,
         "nz": "2026-12-22"
       },
       "Startup: Glean": {
@@ -34841,7 +34839,7 @@
         "ats": "ashby",
         "token": "cognition",
         "ok": "2026-12-22",
-        "n": 180,
+        "n": 181,
         "nz": "2026-12-22"
       },
       "Startup: Decagon": {
@@ -34864,7 +34862,7 @@
         "ats": "greenhouse",
         "token": "flyzipline",
         "ok": "2026-12-22",
-        "n": 257,
+        "n": 254,
         "nz": "2026-12-22"
       },
       "Startup: Physical Intelligence": {
@@ -38927,7 +38925,7 @@
   },
   "https://modmed.wd501.myworkdayjobs.com/en-us/modmed12/job/boca-raton-fl/software-engineering-intern_r5148": {
     "title": "Software Engineering Intern",
-    "url": "https://modmed.wd501.myworkdayjobs.com/en-US/modmed12/job/Boca-Raton-FL/Software-Engineering-Intern_R5148",
+    "url": "https://modmed.wd501.myworkdayjobs.com/en-US/ModMed12/job/Boca-Raton-FL/Software-Engineering-Intern_R5148",
     "sig": "modmed|software engineering intern"
   },
   "https://jobs.lever.co/genbio/7d0b5764-48ce-4d06-93d2-431742d35604": {
@@ -49982,9 +49980,9 @@
     "sig": "asteralabs|platform solutions product management intern"
   },
   "https://go.vansh.nyc/fx": {
-    "title": "Software Consulting Engineer I Intern",
-    "url": "https://go.vansh.nyc/fX",
-    "sig": "cisco|software consulting engineer i intern"
+    "title": "Hardware Intern, AI HW & System on a Chip",
+    "url": "https://go.vansh.nyc/Fx",
+    "sig": "tenstorrent|hardware intern ai hw system on a chip"
   },
   "https://go.vansh.nyc/g0": {
     "title": "Software Development Engineer Intern, Embedded Systems",
@@ -58976,8 +58974,8 @@
   },
   "https://boseallaboutme.wd503.myworkdayjobs.com/en-us/bose_careers/job/us-ma---framingham/software-dsp-research-engineer-co-op_r29369": {
     "title": "Software/DSP Research Engineer Co-op",
-    "url": "https://boseallaboutme.wd503.myworkdayjobs.com/en-US/Bose_Careers/job/US-MA---Framingham/Software-DSP-Research-Engineer-Co-op_R29369",
-    "sig": "boseallaboutme|software dsp research engineer coop"
+    "url": "https://boseallaboutme.wd503.myworkdayjobs.com/en-US/bose_careers/job/US-MA---Framingham/Software-DSP-Research-Engineer-Co-op_R29369",
+    "sig": "bose|software dsp research engineer coop"
   },
   "https://job-boards.greenhouse.io/schonfeld/jobs/8350719": {
     "title": "2027 Emerging Markets and Delta One Quantitative Researcher/Strat Intern",
@@ -67669,9 +67667,9 @@
     "sig": "cai|gis software developer intern"
   },
   "https://go.vansh.nyc/1dk": {
-    "title": "Software Engineer Intern",
-    "url": "https://go.vansh.nyc/1dK",
-    "sig": "arrowstreetcapital|software engineer intern"
+    "title": "Data Engineering Intern",
+    "url": "https://go.vansh.nyc/1Dk",
+    "sig": "lutron|data engineering intern"
   },
   "https://go.vansh.nyc/1e9": {
     "title": "Technology Intern, Software Engineering",
@@ -71452,9 +71450,9 @@
     "sig": "ecjobb|software development engineer intern"
   },
   "https://job-boards.greenhouse.io/ecjobb/jobs/8230777": {
-    "title": "Software Development Engineer Intern (Full Stack)",
+    "title": "Software Engineer Intern - Full Stack",
     "url": "https://job-boards.greenhouse.io/ecjobb/jobs/8230777",
-    "sig": "ecjobb|software development engineer intern full stack"
+    "sig": "cargurus|software engineer intern full stack"
   },
   "https://jobs.smartrecruiters.com/beumergroup1/744000163483739": {
     "title": "AI Development Intern",
@@ -71517,9 +71515,9 @@
     "sig": "plainsallamericanpipeline|operations management system intern digital ai innovation"
   },
   "https://job-boards.greenhouse.io/ecjobb/jobs/8230763": {
-    "title": "Software Engineer Intern - Full Stack",
+    "title": "Software Development Engineer Intern (Full Stack)",
     "url": "https://job-boards.greenhouse.io/ecjobb/jobs/8230763",
-    "sig": "cargurus|software engineer intern full stack"
+    "sig": "ecjobb|software development engineer intern full stack"
   },
   "https://www.amazon.jobs/en/jobs/10609992/front-end-engineer-internship-2027-us": {
     "title": "Front-End Engineer Internship – 2027 (US)",
@@ -71567,7 +71565,7 @@
     "sig": "dominodatalab|forward deployed engineer intern campus recruiting"
   },
   "https://job-boards.greenhouse.io/dominodatalab/jobs/7992560": {
-    "title": "Software Engineer, Intern - Campus Recruiting 2027",
+    "title": "Software Engineer - Intern - Campus Recruiting 2027",
     "url": "https://job-boards.greenhouse.io/dominodatalab/jobs/7992560",
     "sig": "dominodatalab|software engineer intern campus recruiting"
   },
@@ -75194,8 +75192,8 @@
   },
   "https://firstpremier.wd503.myworkdayjobs.com/en-us/premier_careers/job/sioux-falls-sd/premier-software-development-internship_r-557-1": {
     "title": "PREMIER Software Development Internship",
-    "url": "https://firstpremier.wd503.myworkdayjobs.com/en-US/premier_careers/job/Sioux-Falls-SD/PREMIER-Software-Development-Internship_R-557-1",
-    "sig": "firstpremierbank|premier software development intern"
+    "url": "https://firstpremier.wd503.myworkdayjobs.com/en-US/PREMIER_Careers/job/Sioux-Falls-SD/PREMIER-Software-Development-Internship_R-557-1",
+    "sig": "firstpremier|premier software development intern"
   },
   "https://modernatx.wd1.myworkdayjobs.com/en-us/m_tx/job/norwood-massachusetts/maintenance---operations--m-o--co-op---software-focus_r20036": {
     "title": "Maintenance & Operations - M&O Co-Op - Software Focus",
@@ -75966,9 +75964,9 @@
     "sig": "wovenbytoyota|ai ml engineer digital twin platform intern"
   },
   "https://jobs.lever.co/woven-by-toyota/32514b0d-47b7-45d8-b62a-3910e7bd22f1": {
-    "title": "Applied Machine Learning Engineer (Internship)",
+    "title": "Machine Learning Engineer (Internship)",
     "url": "https://jobs.lever.co/woven-by-toyota/32514b0d-47b7-45d8-b62a-3910e7bd22f1",
-    "sig": "wovenbytoyota|applied machine learning engineer intern"
+    "sig": "wovenbytoyota|machine learning engineer intern"
   },
   "https://jobs.lever.co/woven-by-toyota/0246a3d2-2a48-4bcd-9726-876322867986": {
     "title": "Junior ML Platform Engineer, AD (Internship)",
@@ -81792,5 +81790,150 @@
     "title": "Software Engineer Intern",
     "url": "https://myjobs.adp.com/bessemer/job/5001244571500",
     "sig": "bessemertrust|software engineer intern"
+  },
+  "https://jobs.smartrecruiters.com/boschgroup/744000168450649": {
+    "title": "[SX/BSV-VN] Android Engineer Intern (Embedded/Automotive domain)",
+    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168450649",
+    "sig": "boschgroup|sx bsv vn android engineer intern embedded automotive domain"
+  },
+  "https://selfhelp.wd108.myworkdayjobs.com/en-us/self_help_careers/job/fl-deland/community-engagement-strategy-and-research-intern_r-100594": {
+    "title": "Community Engagement Strategy and Research Intern",
+    "url": "https://selfhelp.wd108.myworkdayjobs.com/en-US/SELF_HELP_CAREERS/job/FL-Deland/Community-Engagement-Strategy-and-Research-Intern_R-100594",
+    "sig": "selfhelp|community engagement strategy and research intern"
+  },
+  "https://selfhelp.wd108.myworkdayjobs.com/en-us/self_help_careers/job/fl-jacksonville-lenox-ave/community-engagement-strategy-and-research-intern_r-100596": {
+    "title": "Community Engagement Strategy and Research Intern",
+    "url": "https://selfhelp.wd108.myworkdayjobs.com/en-US/SELF_HELP_CAREERS/job/FL-Jacksonville-Lenox-Ave/Community-Engagement-Strategy-and-Research-Intern_R-100596",
+    "sig": "selfhelp|community engagement strategy and research intern"
+  },
+  "https://selfhelp.wd108.myworkdayjobs.com/en-us/self_help_careers/job/fl-miami-springs/community-engagement-strategy-and-research-intern_r-100597": {
+    "title": "Community Engagement Strategy and Research Intern",
+    "url": "https://selfhelp.wd108.myworkdayjobs.com/en-US/SELF_HELP_CAREERS/job/FL-Miami-Springs/Community-Engagement-Strategy-and-Research-Intern_R-100597",
+    "sig": "selfhelp|community engagement strategy and research intern"
+  },
+  "https://selfhelp.wd108.myworkdayjobs.com/en-us/self_help_careers/job/nc-raleigh/community-engagement-strategy-and-research-intern_r-100600": {
+    "title": "Community Engagement Strategy and Research Intern",
+    "url": "https://selfhelp.wd108.myworkdayjobs.com/en-US/SELF_HELP_CAREERS/job/NC-Raleigh/Community-Engagement-Strategy-and-Research-Intern_R-100600",
+    "sig": "selfhelp|community engagement strategy and research intern"
+  },
+  "https://selfhelp.wd108.myworkdayjobs.com/en-us/self_help_careers/job/nc-charlotte-providence/community-engagement-strategy-and-research-intern_r-100602": {
+    "title": "Community Engagement Strategy and Research Intern",
+    "url": "https://selfhelp.wd108.myworkdayjobs.com/en-US/SELF_HELP_CAREERS/job/NC-Charlotte-Providence/Community-Engagement-Strategy-and-Research-Intern_R-100602",
+    "sig": "selfhelp|community engagement strategy and research intern"
+  },
+  "https://selfhelp.wd108.myworkdayjobs.com/en-us/self_help_careers/job/sc-summerville-n-main-st/community-engagement-strategy-and-research-intern_r-100584": {
+    "title": "Community Engagement Strategy and Research Intern",
+    "url": "https://selfhelp.wd108.myworkdayjobs.com/en-US/SELF_HELP_CAREERS/job/SC-Summerville-N-Main-St/Community-Engagement-Strategy-and-Research-Intern_R-100584",
+    "sig": "selfhelp|community engagement strategy and research intern"
+  },
+  "https://selfhelp.wd108.myworkdayjobs.com/en-us/self_help_careers/job/fl-tallahassee/community-engagement-strategy-and-research-intern_r-100590": {
+    "title": "Community Engagement Strategy and Research Intern",
+    "url": "https://selfhelp.wd108.myworkdayjobs.com/en-US/SELF_HELP_CAREERS/job/FL-Tallahassee/Community-Engagement-Strategy-and-Research-Intern_R-100590",
+    "sig": "selfhelp|community engagement strategy and research intern"
+  },
+  "https://go.vansh.nyc/278": {
+    "title": "Embedded Software Intern, R&D",
+    "url": "https://go.vansh.nyc/278",
+    "sig": "baxterinternational|embedded software intern r d"
+  },
+  "https://go.vansh.nyc/279": {
+    "title": "Research and Development Intern, Embedded Software",
+    "url": "https://go.vansh.nyc/279",
+    "sig": "baxterinternational|research and development intern embedded software"
+  },
+  "https://go.vansh.nyc/27a": {
+    "title": "AI Intern",
+    "url": "https://go.vansh.nyc/27a",
+    "sig": "rydersystem|ai intern"
+  },
+  "https://go.vansh.nyc/27b": {
+    "title": "Machine Learning Intern",
+    "url": "https://go.vansh.nyc/27b",
+    "sig": "echoneurotechnologies|machine learning intern"
+  },
+  "https://go.vansh.nyc/27c": {
+    "title": "C/C++ Developer Intern",
+    "url": "https://go.vansh.nyc/27c",
+    "sig": "mantech|c c++ developer intern"
+  },
+  "https://go.vansh.nyc/27d": {
+    "title": "Payment Analytics Intern",
+    "url": "https://go.vansh.nyc/27d",
+    "sig": "racetrac|payment analytics intern"
+  },
+  "https://go.vansh.nyc/27f": {
+    "title": "AI and Automation Intern",
+    "url": "https://go.vansh.nyc/27f",
+    "sig": "riddell|ai and automation intern"
+  },
+  "https://go.vansh.nyc/27g": {
+    "title": "Site Reliability Engineer I Intern",
+    "url": "https://go.vansh.nyc/27g",
+    "sig": "cisco|site reliability engineer i intern"
+  },
+  "https://go.vansh.nyc/27h": {
+    "title": "Foundation Models Intern, AI/ML",
+    "url": "https://go.vansh.nyc/27h",
+    "sig": "bosch|foundation models intern ai ml"
+  },
+  "https://go.vansh.nyc/27i": {
+    "title": "Software Engineer Co-op, Data/AI",
+    "url": "https://go.vansh.nyc/27i",
+    "sig": "rollsroycemotorcars|software engineer coop data ai"
+  },
+  "https://go.vansh.nyc/27j": {
+    "title": "Digitalization Software Developer Intern",
+    "url": "https://go.vansh.nyc/27j",
+    "sig": "rollsroycemotorcars|digitalization software developer intern"
+  },
+  "https://go.vansh.nyc/27l": {
+    "title": "IT Innovation & Research Intern",
+    "url": "https://go.vansh.nyc/27l",
+    "sig": "rollsroycemotorcars|it innovation research intern"
+  },
+  "https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/us-ca-santa-clara/treasury-accounting-ai-solution-engineer-intern---summer-2027_jr2031589": {
+    "title": "Treasury Accounting AI Solution Engineer Intern",
+    "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Treasury-Accounting-AI-Solution-Engineer-Intern---Summer-2027_JR2031589",
+    "sig": "nvidia|treasury accounting ai solution engineer intern"
+  },
+  "https://seagatecareers.com/job/bloomington-summer-intern-gpu-accelerated-atomistic-magnetic-modeling-(phd)-mn/1460325700/?ats=successfactors": {
+    "title": "Summer Intern - GPU-Accelerated Atomistic Magnetic Modeling",
+    "url": "https://seagatecareers.com/job/Bloomington-Summer-Intern-GPU-Accelerated-Atomistic-Magnetic-Modeling-(PhD)-MN/1460325700/?ats=successfactors",
+    "sig": "seagate|intern gpu accelerated atomistic magnetic modeling"
+  },
+  "https://jobs.bmwgroup.com/job/spartanburg-quality-&-data-analytics-co-op-(summer-2027)-sout/1463511533/?ats=successfactors": {
+    "title": "Quality & Data Analytics Co-op",
+    "url": "https://jobs.bmwgroup.com/job/Spartanburg-Quality-&-Data-Analytics-Co-Op-(Summer-2027)-Sout/1463511533/?ats=successfactors",
+    "sig": "rollsroycemotorcars|quality data analytics coop"
+  },
+  "https://seagatecareers.com/job/bloomington-summer-intern-afm-software-and-data-analytics-development-mn/1438719100/?ats=successfactors": {
+    "title": "AFM Software and Data Analytics Development Intern",
+    "url": "https://seagatecareers.com/job/Bloomington-Summer-Intern-AFM-Software-and-Data-Analytics-Development-MN/1438719100/?ats=successfactors",
+    "sig": "seagate|afm software and data analytics development intern"
+  },
+  "https://seagatecareers.com/job/shakopee-research-intern-(summer-2027),-ml-and-security-mn/1439286800/?ats=successfactors": {
+    "title": "Research Intern - ML and Security",
+    "url": "https://seagatecareers.com/job/Shakopee-Research-Intern-(Summer-2027),-ML-and-Security-MN/1439286800/?ats=successfactors",
+    "sig": "seagate|research intern ml and security"
+  },
+  "https://jobs.bmwgroup.com/job/spartanburg-quality-systems-apex-co-op-(summer-2027)-sout/1464099533/?ats=successfactors": {
+    "title": "Quality Systems Apex Co-op",
+    "url": "https://jobs.bmwgroup.com/job/Spartanburg-Quality-Systems-Apex-Co-Op-(Summer-2027)-Sout/1464099533/?ats=successfactors",
+    "sig": "rollsroycemotorcars|quality systems apex coop"
+  },
+  "https://seagatecareers.com/job/fremont-software-engineering-summer-2027-intern-edge-engineering-client-software-ca-94536/1457786400/?ats=successfactors": {
+    "title": "Software Engineer Intern - Edge Engineering, Client Software",
+    "url": "https://seagatecareers.com/job/Fremont-Software-Engineering-Summer-2027-Intern-Edge-Engineering-Client-Software-CA-94536/1457786400/?ats=successfactors",
+    "sig": "seagate|software engineer intern edge engineering client software"
+  },
+  "https://seagatecareers.com/job/bloomington-generative-ai-&-machine-learning-engineering-intern-(summer-2027)-mn/1449487200/?ats=successfactors": {
+    "title": "Generative AI & Machine Learning Engineer Intern",
+    "url": "https://seagatecareers.com/job/Bloomington-Generative-AI-&-Machine-Learning-Engineering-Intern-(Summer-2027)-MN/1449487200/?ats=successfactors",
+    "sig": "seagate|generative ai machine learning engineer intern"
+  },
+  "https://www.tesla.com/careers/search/job/293543": {
+    "title": "Software Engineer Intern - Integration Tools",
+    "url": "https://www.tesla.com/careers/search/job/293543",
+    "sig": "tesla|software engineer intern integration tools"
   }
 }
