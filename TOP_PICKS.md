@@ -1,6 +1,6 @@
 # Top picks (auto-generated)
 
-_2950 role(s) worth a look, out of 4202 tracked items. Rebuilt every sweep: 2026-12-23 08:45 UTC. 37 role(s) you already applied to or skipped are hidden._
+_2962 role(s) worth a look, out of 4218 tracked items. Rebuilt every sweep: 2026-12-23 16:29 UTC. 38 role(s) you already applied to or skipped are hidden._
 
 Grouped by lane in the order set by `filters.lane_order` in config.json: ai → cyber → quant → startup → swe → other. Within a lane, best **fit** first (0–4, from the title; same scale as SHORTLIST.md), then preferred locations.
 
@@ -280,7 +280,6 @@ Grouped by lane in the order set by `filters.lane_order` in config.json: ai → 
 - `3.5` [luminance-1 — AI Engineering Intern](https://apply.workable.com/j/E045EF5A7A) — Cambridge, England, United Kingdom
 - `3.5` [Lutron — Data Science and Machine Learning Intern](https://go.vansh.nyc/1Dl) — Philadelphia, PA
 - `3.5` [Lyft — Data Science Intern - Algorithms](https://app.careerpuck.com/job-board/lyft/job/8796124002?gh_jid=8796124002) — NYC
-- `3.5` [marmon — AI Development Intern, Data Services Intern](https://marmon.wd501.myworkdayjobs.com/en-US/Marmon_Careers/job/Chicago-IL/AI-Development-Intern--Data-Services-Intern_JR0000047460-1) — Chicago, IL
 - `3.5` [Marmon Holdings — AI Development Intern, Data Services](https://go.vansh.nyc/1V0) — Chicago, IL
 - `3.5` [Marvell — AI Infrastructure Engineer Intern](https://marvell.wd1.myworkdayjobs.com/MarvellCareers2/job/Santa-Clara-CA/AI-Infrastructure-Engineer-Intern--MS---Summer-2027_2604829) — Santa Clara, CA
 - `3.5` [Marvell — Legal AI Enablement Intern](https://marvell.wd1.myworkdayjobs.com/MarvellCareers2/job/Santa-Clara-CA/Legal-Operations-Intern--BS-BA---Summer-2027_2605582) — Santa Clara, CA
@@ -343,6 +342,8 @@ Grouped by lane in the order set by `filters.lane_order` in config.json: ai → 
 - `3.5` [Q2 — Machine Learning Engineer Intern](https://go.vansh.nyc/1de) — Austin, TX
 - `3.5` [Qualcomm — Machine Learning & Artificial Intelligence Engineering Intern](https://go.vansh.nyc/Rr) — San Diego, CA, Austin, TX, Boxborough, MA, United States, New York, NY, Raleigh, NC, Santa Clara, CA
 - `3.5` [Qualcomm — Machine Learning and Artificial Intelligence Engineering Intern](https://qualcomm.eightfold.ai/careers/job/446720740525) — San Diego, CA
+- `3.5` [QuEra Computing — Applied AI Engineer Intern](https://go.vansh.nyc/289) — Boston, MA
+- `3.5` [queracomputinginc — Applied AI Engineer-Intern](https://job-boards.greenhouse.io/queracomputinginc/jobs/5519208008) — Boston, MA, USA
 - `3.5` [RaceTrac — Data Science Intern](https://go.vansh.nyc/1NW) — Atlanta, GA
 - `3.5` [RaceTrac — Fuels and Energy Data and AI Intern](https://racetrac.wd5.myworkdayjobs.com/ssc/job/200-Galleria-Parkway-SE-Suite-900-Atlanta-GA-30339/Fuels-and-Energy-Data-and-AI-Intern_R10021038) — Atlanta, GA
 - `3.5` [Raft Company Website — AI/ML Intern](https://go.vansh.nyc/1Qd) 🇺🇸 — McLean, VA
@@ -358,6 +359,7 @@ Grouped by lane in the order set by `filters.lane_order` in config.json: ai → 
 - `3.5` [Rivian and Volkswagen Group Technologies — Data Engineering Intern, AI & Analytics](https://go.vansh.nyc/fI) — Palo Alto, CA, Irvine, CA
 - `3.5` [rivianvw.tech — Data Engineering Intern - AI & Analytics (May/June - December 2027)](https://jobs.ashbyhq.com/rivianvw.tech/bd4056f5-e391-4d27-9314-70122a4fa34c) 🇺🇸 — Palo Alto, California
 - `3.5` [rivianvw.tech — Data Engineering Intern - AI & Analytics (Summer 2027)](https://jobs.ashbyhq.com/rivianvw.tech/7967cd44-5469-48b8-b69f-f036e4098464) 🇺🇸 — Palo Alto, California
+- `3.5` [Robert Bosch LLC — Software Engineering Intern, Agentic AI Platform](https://go.vansh.nyc/284) — Sunnyvale, CA
 - `3.5` [Roku — AI Engineering Intern](https://www.weareroku.com/jobs/8345947?gh_jid=8345947) — Cambridge, UK
 - `3.5` [RTX — Networking Research Engineer Intern](https://go.vansh.nyc/1Xh) — Cambridge, MA
 - `3.5` [RTX — Networking and Machine Learning Research Intern](https://go.vansh.nyc/24e) — Cambridge, MA
@@ -406,7 +408,6 @@ Grouped by lane in the order set by `filters.lane_order` in config.json: ai → 
 - `3.5` [T-Mobile — AI Engineer Intern](https://go.vansh.nyc/20b) — Bellevue, WA
 - `3.5` [T-Mobile — AI Engineering Intern, IntentCX AI Agents Team](https://go.vansh.nyc/20c) — Bellevue, WA
 - `3.5` [T-Mobile — AI Platform Engineering Intern](https://go.vansh.nyc/1Ok) — Atlanta, GA, Frisco, TX
-- `3.5` [T-Mobile — AI Product Innovation Intern](https://tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Summer-2027-AI-Product-Innovation-Internship_REQ385135) — Bellevue, WA
 - `3.5` [T-Mobile — Software Engineering Intern, AI & Data Intelligence](https://go.vansh.nyc/1Vu) — Bellevue, WA
 - `3.5` [Tahoe Therapeutics — Machine Learning Research Intern](https://go.vansh.nyc/215) — San Francisco, CA
 - `3.5` [tahoebio-ai — Machine Learning Research Intern (Summer 2027)](https://jobs.lever.co/tahoebio-ai/8c201ed5-7ee1-4fdf-aa6b-fa8efb43c336) — South San Francisco
@@ -614,7 +615,6 @@ Grouped by lane in the order set by `filters.lane_order` in config.json: ai → 
 - `3.5` [Biodesix — AI Research & Development Intern](https://go.vansh.nyc/1pq) — Louisville, CO
 - `3.5` [Birdseye Security Solutions — AI Systems Intern](https://go.vansh.nyc/1AX) — Mississauga, Canada
 - `3.5` [Birdseye Security Solutions — Computer Vision Intern](https://go.vansh.nyc/1AY) — Mississauga, Canada
-- `3.5` [Blue Cross Blue Shield of Michigan — Data Science / Biostatistician Intern](https://go.vansh.nyc/1xL) — Detroit, MI
 - `3.5` [BNY — Data Science Intern - Engineering](https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/81241) — Pittsburgh, PA
 - `3.5` [BNY — Data Science Intern - Engineering](https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/81239) — Lake Mary, FL
 - `3.5` [BNY — Engineering Intern - Data Science](https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/81322) — Manchester, UK
@@ -696,7 +696,6 @@ Grouped by lane in the order set by `filters.lane_order` in config.json: ai → 
 - `3.5` [Ericsson — AI and Automation Engineer Intern](https://go.vansh.nyc/YK) — Plano, TX
 - `3.5` [Ericsson — Technology and AI Intern](https://go.vansh.nyc/1gz) — Plano, TX
 - `3.5` [Faith Technologies — AI Engineer Intern](https://faithtechnologies.wd1.myworkdayjobs.com/fti/job/WI---Menasha/AI-Engineer-Intern--Summer-2027_R13516) — Menasha, WI
-- `3.5` [Faith Technologies — Data Engineering Intern](https://faithtechnologies.wd1.myworkdayjobs.com/fti/job/WI---Menasha/Data-Engineering-Internships--Summer-2027_R13513) — Menasha, WI
 - `3.5` [FormFactor — AI/ML Engineering Intern](https://go.vansh.nyc/1K1) — Livermore, CA
 - `3.5` [Frazer-Nash Consultancy — Data Science & Software Engineer Intern](https://apply.workable.com/frazer-nash-15/j/BD645E702D/apply) — Leatherhead, UK
 - `3.5` [GDIT — GDIT Summer Internship Program - Summer 2027 AI/ML Software Development and Engineering Internship](https://gdit.wd5.myworkdayjobs.com/en-US/gdit_earlytalent/job/USA-LA-Bossier-City/GDIT-Summer-Internship-Program---Summer-2027-AI-ML-Software-Development-and-Engineering-Internship_RQ233023) — Bossier City, LA
@@ -814,6 +813,7 @@ Grouped by lane in the order set by `filters.lane_order` in config.json: ai → 
 - `3.5` [parspec — Applied AI Engineer Intern](https://jobs.ashbyhq.com/parspec/0a897c21-0df7-40ba-85f2-694bf6678504) — Hybrid - San Mateo, California
 - `3.5` [parspec — Product Management Intern, Agentic AI](https://jobs.ashbyhq.com/parspec/aa7b7f63-b31f-47fa-a711-b76d93028e56) — Hybrid - San Mateo, California
 - `3.5` [Peraton — Cyber Research Intern](https://careers-peraton.icims.com/jobs/170120/job?mobile=true&needsRedirect=false) — West Lafayette, IN, Basking Ridge, Bernards, NJ, Silver Spring, MD, Bedford, NH
+- `3.5` [plexus — Intern - IT Data Science (Summer 2027)](https://plexus.wd504.myworkdayjobs.com/en-US/plexus_careers/job/Neenah-WI/Intern---IT-Data-Science--Summer-2027-_R041586) — Neenah, WI
 - `3.5` [PODS — Operations Data Science Intern](https://go.vansh.nyc/1yX) — Clearwater, FL
 - `3.5` [PPL — AI Governance & Automation Intern](https://careers.pplweb.com/jobs/15403?icims=1&lang=en-us) — Louisville, KY, Providence, RI, Allentown, PA
 - `3.5` [Procter & Gamble — Data & AI Engineering Intern](https://pg.wd5.myworkdayjobs.com/1000/job/CINCINNATI-GENERAL-OFFICES/Data---AI-Engineering-Internship_R000157499) — Cincinnati, OH
@@ -948,6 +948,10 @@ Grouped by lane in the order set by `filters.lane_order` in config.json: ai → 
 - `3.5` [Walmart — Data Science & Data Analytics Intern, Last Mile Delivery](https://go.vansh.nyc/1sh) — Bentonville, AR
 - `3.5` [Walmart — Data Science Intern 3](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-ISD-Office---DGTC-AR-BENTONVILLE-Home-Office/Summer-2027-Intern---Data-Science-III_R-2630030) — Bentonville, AR
 - `3.5` [Walmart — Data Science Intern, Last Mile Delivery](https://go.vansh.nyc/1jy) — Bentonville, AR
+- `3.5` [walmart — Summer 2027 Corporate Intern: Data Science & Data Analytics – Last Mile Delivery](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/Bentonville-AR/Summer-2027-Corporate-Intern--Data-Science---Data-Analytics---Last-Mile-Delivery_R-2690193) — Bentonville, AR
+- `3.5` [walmart — Summer 2027 Corporate Intern: Last Mile Delivery Data Science Intern](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/USA-Together-Building-AR-Bentonville-Home-Office/Summer-2027-Corporate-Intern--Last-Mile-Delivery-Data-Science-Intern_R-2686435) — (USA) Together Building AR Bentonville Home Office
+- `3.5` [walmart — Summer 2027 Intern: Intern: Sr Data Science](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/USA-ISD-Office---DGTC-AR-BENTONVILLE-Home-Office/Summer-2027-Intern--Intern--Sr-Data-Science_R-2630032) — (USA) ISD Office - DGTC AR BENTONVILLE Home Office
+- `3.5` [walmart — Summer 2027 Intern:: Data Science III](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/USA-ISD-Office---DGTC-AR-BENTONVILLE-Home-Office/Summer-2027-Intern---Data-Science-III_R-2630030) — (USA) ISD Office - DGTC AR BENTONVILLE Home Office
 - `3.5` [Waters — IT Intern - AI Center of Excellence](https://uscareers-waters.icims.com/jobs/30398/job?mobile=true&needsRedirect=false) — Milford, MA
 - `3.5` [Wellmark — Software Engineer Internship - AI Platform Team](https://jobs.smartrecruiters.com/WellmarkInc/744000159260670-software-engineer-internship-ai-platform-team?oga=true) — Des Moines, IA
 - `3.5` [WellmarkInc — Software Engineer Internship – AI Platform Team](https://jobs.smartrecruiters.com/WellmarkInc/744000159260670) — Des Moines, IA, us
@@ -1115,7 +1119,6 @@ Grouped by lane in the order set by `filters.lane_order` in config.json: ai → 
 - `3.5` [vardaspace — Cybersecurity Internship - Summer 2027](https://job-boards.greenhouse.io/vardaspace/jobs/8005821003?gh_jid=8005821003) — El Segundo, California, United States
 - `3.5` [AT&T — Cybersecurity Intern](https://go.vansh.nyc/1MC) — Middletown, NJ, Dallas, TX, Charlotte, NC
 - `3.5` [copart — Vulnerability Management Engineering Intern ](https://copart.wd12.myworkdayjobs.com/en-US/copart/job/Dallas-TX---Headquarters/Vulnerability-Management-Engineering-Intern-_JR109639) — Dallas, TX - Headquarters
-- `3.5` [invesco — Early Career Intern – Offensive Security](https://invesco.wd1.myworkdayjobs.com/en-US/IVZearlycareers/job/Houston-Texas/Early-Career-Intern---Offensive-Security_R-16145) — Houston, Texas
 - `3.5` [Nabors — IT Cybersecurity Intern](https://go.vansh.nyc/1WL) — Houston, TX
 - `3.5` [Oceaneering — Cybersecurity SOC Intern](https://go.vansh.nyc/GZ) — Houston, TX
 - `3.5` [Oceaneering — IT Security Architecture Intern](https://go.vansh.nyc/H2) — Houston, TX
@@ -1138,8 +1141,6 @@ Grouped by lane in the order set by `filters.lane_order` in config.json: ai → 
 - `3.5` [American Equity Investment Life Insurance Company — IT Intern - SAP Security](https://go.vansh.nyc/1tr) — Des Moines, IA
 - `3.5` [Americo: We’re in this for life! — Cybersecurity Intern](https://go.vansh.nyc/1TC) — Kansas City, MO
 - `3.5` [AutoNation — Security Architecture, Engineering and Operations Intern](https://go.vansh.nyc/1Nm) — United States
-- `3.5` [barnes — 2027 BT RISE Internship - Information Security ](https://jobs.ashbyhq.com/barnes/c77ef2c2-6aeb-4350-9fd4-842931c14177) 🇺🇸 — Indianapolis
-- `3.5` [Barnes & Thornburg — Information Security Intern](https://go.vansh.nyc/N8) — Indianapolis, IN
 - `3.5` [Blue Cross and Blue Shield of Kansas — Cyber Security Intern](https://go.vansh.nyc/1Ne) — Topeka, KS
 - `3.5` [Blue Cross and Blue Shield of Kansas — Cyber Security/IAM Intern](https://go.vansh.nyc/1Nd) — Topeka, KS
 - `3.5` [Bracco — Product Security Engineering Intern](https://go.vansh.nyc/VO) — Eden Prairie, MN
@@ -1182,6 +1183,7 @@ Grouped by lane in the order set by `filters.lane_order` in config.json: ai → 
 - `3.5` [JEA — Information Security Intern](https://go.vansh.nyc/23F) — United States
 - `3.5` [Johns Hopkins Applied Physics Laboratory — Security Analyst Intern](https://go.vansh.nyc/1W5) — Laurel, MD
 - `3.5` [Johnson Financial Group — Information Technology / Security Rotational Intern](https://go.vansh.nyc/1Qz) — Racine, WI
+- `3.5` [Koniag Cyber — Cybersecurity Intern](https://go.vansh.nyc/28b) — Minneapolis, MN
 - `3.5` [Kontoor Brands — Information Security Intern](https://go.vansh.nyc/280) — Greensboro, NC
 - `3.5` [KPMG — Cyber Security Intern, Risk Services](https://go.vansh.nyc/1TV) — Montreal, Canada
 - `3.5` [KPMG — Cybersecurity Incident Response Intern](https://go.vansh.nyc/1TZ) — Montreal, Canada, Quebec City, Canada
@@ -1190,6 +1192,7 @@ Grouped by lane in the order set by `filters.lane_order` in config.json: ai → 
 - `3.5` [langanengineeringandenvironmentalservicesllc — Intern/Co-op - Cyber Security (Spring & Summer 2027)](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4451342009) — Parsippany, NJ
 - `3.5` [legendcareers — Security Operations Center (SOC) Intern](https://job-boards.greenhouse.io/legendcareers/jobs/4762587005) — Somerset, New Jersey, United States
 - `3.5` [Leidos — Cybersecurity Intern](https://go.vansh.nyc/1AO) 🇺🇸 — Fort Belvoir, VA
+- `3.5` [lennar — Intern - Security Engineer](https://lennar.wd1.myworkdayjobs.com/en-US/early_careers/job/Irving-TX-Job-Posting-Location/Intern---Security-Engineer_R26_0000004446) — Irving, TX (Job Posting Location)
 - `3.5` [LLNL — Critical Infrastructure Analysis Intern, Cyber and Critical Infrastructure Summer Institute](https://go.vansh.nyc/am) — Livermore, CA
 - `3.5` [LLNL — Cybersecurity Intern, Cyber and Critical Infrastructure Summer Institute](https://go.vansh.nyc/al) — Livermore, CA
 - `3.5` [Lockheed Martin — Classified Cyber Security Intern](https://go.vansh.nyc/1Xx) — Orlando, FL
@@ -1203,7 +1206,6 @@ Grouped by lane in the order set by `filters.lane_order` in config.json: ai → 
 - `3.5` [Midrex Technologies — IT Cyber Security Intern](https://go.vansh.nyc/1zU) — Charlotte, NC
 - `3.5` [minitab — Cybersecurity Intern (Summer 2027)](https://job-boards.greenhouse.io/minitab/jobs/8200356003) — State College, Pennsylvania, United States
 - `3.5` [MITRE — Embedded Security Intern, Electronics Prototype](https://go.vansh.nyc/1GA) — Bedford, MA
-- `3.5` [modmed — Security Operations Intern-1](https://modmed.wd501.myworkdayjobs.com/en-US/ModMed12/job/Boca-Raton-FL/Security-Operations-Intern-1_R5359) — Boca Raton, FL
 - `3.5` [National Laboratory of the Rockies — AI/ML for Cybersecurity Intern](https://go.vansh.nyc/CB) — Golden, CO
 - `3.5` [Navy Federal — Associate Information Security Analyst Intern](https://go.vansh.nyc/1us) — Vienna, VA
 - `3.5` [Navy Federal — Associate Intern, Security Automation](https://go.vansh.nyc/N7) — Vienna, VA
@@ -1244,8 +1246,8 @@ Grouped by lane in the order set by `filters.lane_order` in config.json: ai → 
 - `3.5` [Welltower — Cyber Security Intern](https://go.vansh.nyc/1uw) — Frisco, TX
 - `3.5` [White Cap Supply Holdings — Information Security Intern, Corporate](https://go.vansh.nyc/1Ew) — United States
 - `3.5` [Zotec Partners — Information Security Intern](https://go.vansh.nyc/1W2) — Carmel, IN
-- `3.3` [Cyber: Datadog — Software Engineering Intern](https://careers.datadoghq.com/detail/8114161/?gh_jid=8114161) — Madrid, Spain
 - `3.3` [Cyber: Datadog — Software Engineering Intern](https://careers.datadoghq.com/detail/8114186/?gh_jid=8114186) — Paris, France
+- `3.3` [Cyber: Datadog — Software Engineering Intern](https://careers.datadoghq.com/detail/8114161/?gh_jid=8114161) — Madrid, Spain
 - `3.0` [TikTok — Software Engineer Intern, Trust and Safety-Engineering](https://go.vansh.nyc/6b) — San Jose, CA
 - `3.0` [TikTok — Software Engineer Intern, Trust and Safety-Engineering](https://go.vansh.nyc/6c) — Seattle, WA
 - `2.7` [Highmark Health — Cyber Risk Management Analyst Undergraduate Intern](https://go.vansh.nyc/UF) — Camp Hill, PA
@@ -1307,9 +1309,7 @@ Grouped by lane in the order set by `filters.lane_order` in config.json: ai → 
 - `3.5` [Akuna Capital — Software Engineer Intern (Summer 2027, Python / C++ / Full Stack / C# .NET)](https://akunacapital.com/careers/job/8018847/) — Chicago, IL
 - `3.5` [Aquatic Capital — Quantitative Researcher Intern (Summer 2027)](https://job-boards.greenhouse.io/aquaticcapitalmanagement/jobs/8489186002) — Chicago, IL
 - `3.5` [Arrowstreet Capital — Quantitative Developer Intern](https://arrowstreetcapital.wd5.myworkdayjobs.com/Campus_Careers/job/Boston/Quantitative-Developer-Intern--Summer-2027_R1506) — Boston, MA
-- `3.5` [Arrowstreet Capital — Quantitative Researcher Intern, Summer 2027](https://arrowstreetcapital.wd5.myworkdayjobs.com/en-US/Campus_Careers/job/Boston/Quantitative-Researcher-Intern--Summer-2027_R1505) — Boston
-- `3.5` [Capula — Trading and Research Intern](https://go.vansh.nyc/1S9) — New York, NY
-- `3.5` [capula-investment-management-ltd — 2027 Trading and Research Summer Internship](https://apply.workable.com/j/A15A62A8BE) — London, England, United Kingdom
+- `3.5` [Arrowstreet Capital — Quantitative Researcher Intern](https://arrowstreetcapital.wd5.myworkdayjobs.com/Campus_Careers/job/Boston/Quantitative-Researcher-Intern--Summer-2027_R1505) — Boston, MA
 - `3.5` [Flow Traders — Quantitative Trading Intern (Summer 2027)](https://job-boards.greenhouse.io/flowtraders/jobs/8047166) — New York, NY
 - `3.5` [Intercontinental Exchange — Quantitative Engineer Intern](https://ice.jibeapply.com/jobs/14053?icims=1) — Atlanta, GA
 - `3.5` [Intercontinental Exchange — Quantitative Financial Analytics Intern](https://ice.jibeapply.com/jobs/14055?icims=1) — Atlanta, GA
@@ -1402,11 +1402,13 @@ Grouped by lane in the order set by `filters.lane_order` in config.json: ai → 
 - `3.5` [Tower Research Capital — Quantitative Trader Intern (Summer 2027)](https://job-boards.greenhouse.io/towerresearchcapital/jobs/8024128) ⚡elite — New York, NY / Chicago, IL
 - `3.5` [schonfeld — 2027 Quantitative Research Intern](https://job-boards.greenhouse.io/schonfeld/jobs/8498386) — Greenwich, Connecticut, United States
 - `3.5` [AQR Capital Management — Machine Learning Research Associate Intern](https://careers.aqr.com/jobs?gh_jid=8224708&gh_jid=8224708) — Greenwich, CT
+- `3.5` [engelhart — Quantitative Research Internship](https://job-boards.greenhouse.io/engelhart/jobs/8267059) — Houston, Texas
 - `3.5` [Goldman Sachs — Associate Intern - The Core Quantitative Strats](https://higher.gs.com/roles/171546?type=students) — Dallas, TX
 - `3.5` [Goldman Sachs — Quantitative Strategist Intern - Americas](https://higher.gs.com/roles/171532?type=students) — Dallas, TX
 - `3.5` [Goldman Sachs — Quantitative Strategist Intern - Americas - The Core Quantitative Strats](https://higher.gs.com/roles/171534?type=students) — Dallas, TX
 - `3.5` [Goldman Sachs — Quantitative Strats Analyst Intern - Americas - Investment Banking](https://higher.gs.com/roles/171548?type=students) — Dallas, TX
 - `3.5` [Piper Sandler — Equities Trading Technology Intern](https://go.vansh.nyc/1G3) — Greenwich, CT
+- `3.5` [quberesearchandtechnologies — 2027 - Internship, Quantitative Research](https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8998828002) — Houston
 - `3.5` [scm — Quantitative Research Analyst Internship](https://job-boards.greenhouse.io/scm/jobs/721895) — Radnor, PA
 - `3.5` [scmaea — Quantitative Research Analyst Internship](https://job-boards.greenhouse.io/scmaea/jobs/998317) — Radnor, PA
 - `3.5` [Stevens Capital Management — Quantitative Research Analyst Internship](https://go.vansh.nyc/4V) — Radnor, PA
@@ -1419,6 +1421,8 @@ Grouped by lane in the order set by `filters.lane_order` in config.json: ai → 
 - `3.5` [virtu — 2027 Internship - Quantitative Trading](https://job-boards.greenhouse.io/virtu/jobs/5208637002) — Singapore
 - `3.5` [Voloridge Investment Management — Quantitative Developer Intern (2027)](https://job-boards.greenhouse.io/voloridgeinvestmentmanagement/jobs/4224862009) — Jupiter, FL
 - `3.5` [voloridgeinvestmentmanagement — Quantitative Research Intern 2027](https://job-boards.greenhouse.io/voloridgeinvestmentmanagement/jobs/4226247009) — Jupiter, FL
+- `3.5` [alice-bob — Experimental Quantum Physics Intern M/F](https://jobs.lever.co/alice-bob/b6135aa8-d30a-403a-831f-2844b1b502e1) — Aubervilliers
+- `3.5` [alice-bob — Quantum Compilation Intern M/F](https://jobs.lever.co/alice-bob/849e313f-10df-4f77-9246-26ad78177495) — Paris
 - `3.5` [blocktech — Quantitative Researcher | Internship | Summer '27](https://jobs.ashbyhq.com/blocktech/bf4262c6-4bfc-4359-a983-1c01e95f7a3f) — Singapore
 - `3.5` [bybit — Test Development Engineer Intern - Trading Engine](https://job-boards.eu.greenhouse.io/bybit/jobs/5078871101) — Hong Kong SAR; Kuala Lumpur, Malaysia
 - `3.5` [dvtrading — 2027 Quantitative Research Intern (DV QES)](https://job-boards.greenhouse.io/dvtrading/jobs/4733877005) — Hong Kong
@@ -1481,7 +1485,7 @@ Grouped by lane in the order set by `filters.lane_order` in config.json: ai → 
 - `3.3` [Quant: Jump Trading — Campus C++ Software Engineer (Intern)](https://www.jumptrading.com/hr/job?gh_jid=8027860) ⚡elite — Hong Kong; Shanghai
 - `3.3` [Quant: Jump Trading — Campus Systems Engineer (Intern)](https://www.jumptrading.com/hr/job?gh_jid=8027952) ⚡elite — Singapore
 - `3.0` [Aquatic Capital — Software Engineer Intern (Summer 2027)](https://job-boards.greenhouse.io/aquaticcapitalmanagement/jobs/8489233002) — Chicago, IL
-- `3.0` [Arrowstreet Capital — Software Engineer Intern, Summer 2027](https://arrowstreetcapital.wd5.myworkdayjobs.com/en-US/Campus_Careers/job/Boston/Software-Engineer-Intern--Summer-2027_R1561) — Boston
+- `3.0` [Arrowstreet Capital — Software Engineer Intern](https://go.vansh.nyc/1dK) — Boston, MA
 - `3.0` [Chicago Trading Company — Software Engineer Intern](https://go.vansh.nyc/5b) — Chicago, IL
 - `3.0` [ctccampusboard — Software Engineering Internship - Summer 2027](https://job-boards.greenhouse.io/ctccampusboard/jobs/4708230005) — Chicago, Illinois, United States
 - `3.0` [Intercontinental Exchange — Software Development Engineer in Test Intern](https://go.vansh.nyc/135) — Atlanta, GA
@@ -1504,8 +1508,8 @@ Grouped by lane in the order set by `filters.lane_order` in config.json: ai → 
 - `3.0` [schonfeld — 2027 Software Engineering Intern](https://job-boards.greenhouse.io/schonfeld/jobs/8498389) — Greenwich, Connecticut, United States
 - `3.0` [Intercontinental Exchange — Software Engineer Intern, Java](https://go.vansh.nyc/1n7) — Jacksonville, FL
 - `3.0` [Intercontinental Exchange — Software Engineering Intern, Java](https://go.vansh.nyc/131) — Jacksonville, FL
-- `3.0` [schonfeld — 2027 Software Engineering Intern](https://job-boards.greenhouse.io/schonfeld/jobs/8346891) — Hong Kong, Hong Kong
 - `3.0` [schonfeld — 2027 Software Engineering Intern](https://job-boards.greenhouse.io/schonfeld/jobs/8356747) — Singapore, Central, Singapore
+- `3.0` [schonfeld — 2027 Software Engineering Intern](https://job-boards.greenhouse.io/schonfeld/jobs/8346891) — Hong Kong, Hong Kong
 - `3.0` [virtu — 2027 Internship – Software Engineer ](https://job-boards.greenhouse.io/virtu/jobs/5513756002) — Singapore
 - `3.0` [Tower Research Capital — Software Developer Intern](https://go.vansh.nyc/IJ) ⚡elite — Montreal, Canada
 
@@ -1648,10 +1652,10 @@ Grouped by lane in the order set by `filters.lane_order` in config.json: ai → 
 - `3.5` [Intuit — Software Engineer Intern - Full Stack](https://jobs.intuit.com/job/mountain-view/summer-2027-software-engineering-intern-full-stack/27595/99856180864) — Charlotte, NC, NYC, Mountain View, CA, Atlanta, GA, San Diego, CA
 - `3.5` [Invenergy — Data Engineer Intern, Operations Engineering](https://go.vansh.nyc/1Zy) — Chicago, IL
 - `3.5` [LAXIR — Junior Full-Stack Engineer Intern](https://go.vansh.nyc/Qx) — Remote, United States
+- `3.5` [lennar — Intern - Data Engineering](https://lennar.wd1.myworkdayjobs.com/en-US/early_careers/job/Miami-FL-Job-Posting-Location/Intern---Data-Engineering_R26_0000004248) — Miami, FL (Job Posting Location)
 - `3.5` [Lifeway — Software Engineer Intern - Full Stack - Back-End](https://hq-lifeway.icims.com/jobs/27217/job?mobile=true&needsRedirect=false) — Remote in USA
 - `3.5` [Lifeway — Summer Internship - Software Engineer Full Stack - Back-End](https://hq-lifeway.icims.com/jobs/27217/summer-internship-%7c-software-engineer-full-stack-%7c-back-end/job) — Remote - USA
 - `3.5` [Lockheed Martin — Data Engineer Intern](https://go.vansh.nyc/22J) — Remote, United States
-- `3.5` [Lutron — Data Engineering Intern](https://go.vansh.nyc/1Dk) — Philadelphia, PA
 - `3.5` [Match Group — Android Engineer Intern](https://go.vansh.nyc/1ko) — Los Angeles, CA
 - `3.5` [Match Group — iOS Engineer Intern](https://go.vansh.nyc/1kp) — Los Angeles, CA, Palo Alto, CA
 - `3.5` [matchgroup — Android Engineer Intern](https://jobs.lever.co/matchgroup/f0e29495-4dd2-4bc5-9ceb-31d36f0b5a9d) — Los Angeles, California
@@ -1665,7 +1669,9 @@ Grouped by lane in the order set by `filters.lane_order` in config.json: ai → 
 - `3.5` [Netic — Software Engineer Intern, Agent Platform / Full Stack (2026-2027)](https://jobs.ashbyhq.com/netic/b0ea7aab-8eea-4d31-96f9-278364180ae7) — San Francisco, CA
 - `3.5` [nexus-cognitive — Data Engineering Intern](https://jobs.ashbyhq.com/nexus-cognitive/22c64819-67fc-48d0-b206-5b41d370f6a5) — Atlanta HQ
 - `3.5` [NexusOne — Data Engineering Intern](https://go.vansh.nyc/1z2) — Atlanta, GA
+- `3.5` [nowadays — Winter Product Engineer Intern](https://jobs.ashbyhq.com/nowadays/598950fa-5bda-404b-909e-6d00db383e6a) — San Francisco
 - `3.5` [Octaura — Data Engineer Intern](https://go.vansh.nyc/1A6) — New York, NY
+- `3.5` [Pace — Forward Deployed Engineer Intern](https://go.vansh.nyc/1eK) — New York, NY
 - `3.5` [Paragon — Forward Deployed Engineer Intern 🇺🇸](https://www.workatastartup.com/jobs/93642) — San Francisco, CA
 - `3.5` [parallel — Software Engineering Intern (Embedded, Backend, Fullstack)](https://boards.greenhouse.io/parallel/jobs/5275690007?gh_jid=5275690007) — Los Angeles, CA
 - `3.5` [PayPal — Mobile Engineer Intern](https://go.vansh.nyc/1hx) — Austin, TX, San Jose, CA, Chicago, IL, Omaha, NE, Scottsdale, AZ
@@ -1718,13 +1724,13 @@ Grouped by lane in the order set by `filters.lane_order` in config.json: ai → 
 - `3.5` [Capital One — Full Stack Software Engineer Intern, Integrated Storefront](https://go.vansh.nyc/202) — Toronto, Canada
 - `3.5` [Capital One — Full Stack Software Engineer Intern, Pickle](https://go.vansh.nyc/203) — Toronto, Canada
 - `3.5` [Capital One — Full Stack Software Engineer Intern, Tachyon One](https://go.vansh.nyc/205) — Toronto, Canada
-- `3.5` [capitalone — Intern, Full Stack Software Engineer - Team Integrated Storefront - Summer 2027](https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/Toronto-ON/Intern--Full-Stack-Software-Engineer---Team-Integrated-Storefront---Summer-2027_R1007266) — Toronto, ON
 - `3.5` [Carnegie Mellon University — Full-Stack Software Development Intern](https://cmu.wd115.myworkdayjobs.com/en-US/cmu/job/Pittsburgh-PA/Full-Stack-Software-Development-Intern_2025287-1) — Pittsburgh, PA
 - `3.5` [Cisco — Data Engineer I Intern](https://go.vansh.nyc/1Mm) — Research Triangle Park, NC
 - `3.5` [Clarios — Forward Deployed Engineering Intern](https://go.vansh.nyc/1ck) — Milwaukee, WI
 - `3.5` [clera — Product Engineer Intern, Mobile](https://jobs.ashbyhq.com/Clera/75aac028-a5c2-4947-bf89-65da8818b96f) — United States
 - `3.5` [cmu — Full-Stack Software Development Intern](https://cmu.wd115.myworkdayjobs.com/en-US/SEI/job/Pittsburgh-PA/Full-Stack-Software-Development-Intern_2025287-2) — Pittsburgh, PA
 - `3.5` [Constellation Brands — Full Stack Engineer Intern](https://go.vansh.nyc/1bs) — Rochester, NY
+- `3.5` [Faith Technologies — Data Engineering Intern](https://go.vansh.nyc/288) — Menasha, WI
 - `3.5` [Firework — Data Engineer Intern](https://go.vansh.nyc/11I) — San Mateo, CA
 - `3.5` [fireworkhq — Data Engineer Intern](https://jobs.lever.co/fireworkhq/36722fbd-2705-4beb-83aa-1884068eaa09) — San Mateo, California
 - `3.5` [Garmin — Software Engineering Intern - Web/Mobile](https://careers-garmin.icims.com/jobs/22650/job) — Yarmouth, ME
@@ -1769,6 +1775,7 @@ Grouped by lane in the order set by `filters.lane_order` in config.json: ai → 
 - `3.5` [patientpointinviteonly — Data Engineer Intern](https://job-boards.greenhouse.io/patientpointinviteonly/jobs/4755910005) — Cincinnati, Ohio, United States
 - `3.5` [Picton Mahoney Asset Management — Data Engineer Intern](https://go.vansh.nyc/dc) — Toronto, ON, Canada
 - `3.5` [Piper Sandler — Data Engineering Intern](https://go.vansh.nyc/1D8) — Minneapolis, MN
+- `3.5` [plexus — Intern - Product Engineer (Summer 2027)](https://plexus.wd504.myworkdayjobs.com/en-US/plexus_careers/job/Nampa-ID/Intern---Product-Engineer--Summer-2027-_R041356) — Nampa, ID
 - `3.5` [quberesearchandtechnologies — 2027 – Internship, Data Engineering](https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8749947002) — Hong Kong, Singapore
 - `3.5` [rehlko — Product Engineering Intern 2027](https://rehlko.wd12.myworkdayjobs.com/en-US/Reh/job/KohlerWI/Product-Engineering-Intern-2027_R05241) — Kohler,WI
 - `3.5` [richpanel-1 — Full Stack Developer Intern](https://apply.workable.com/j/A77CD637AC) — Bengaluru, Karnataka, India
@@ -1783,12 +1790,14 @@ Grouped by lane in the order set by `filters.lane_order` in config.json: ai → 
 - `3.5` [Southern Farm Bureau Life Insurance — Data Engineer Intern](https://go.vansh.nyc/1Fu) — Jackson, MS
 - `3.5` [State Street — Full Stack Development Intern - Full-time Internship - Jan - June 2027](https://statestreet.wd1.myworkdayjobs.com/en-US/global/job/Quincy-Massachusetts/Full-Stack-Development-Intern--Full-time-Internship--Jan---June-2027-_R-801232) — Quincy, MA
 - `3.5` [studentprogram — ArcGIS Product Engineering Internship](https://job-boards.greenhouse.io/studentprogram/jobs/5217878007) — Redlands, CA
+- `3.5` [symbotic — Intern- Data Engineer](https://symbotic.wd504.myworkdayjobs.com/en-US/Symbotic/job/USA-Wilmington--MA---HQ/Data-Engineer_R7967) — USA Wilmington,  MA - HQ
 - `3.5` [tactilemedical — Product Engineer Intern](https://job-boards.greenhouse.io/tactilemedical/jobs/4520765009) — New Brighton, Minnesota
 - `3.5` [Takeda — Process Data Engineer Intern](https://go.vansh.nyc/1UP) — Lexington, MA
-- `3.5` [techo-bloc — Data Engineering Intern](https://jobs.smartrecruiters.com/techo-bloc/744000168557576) — Saint-Hubert, QUEBEC, ca
+- `3.5` [techo-bloc — Data Engineering Intern](https://jobs.smartrecruiters.com/techo-bloc/744000168741929) — Saint-Hubert, QUEBEC, ca
 - `3.5` [The Aerospace Corporation — Data Engineer Intern](https://go.vansh.nyc/1Vz) — Chantilly, VA
 - `3.5` [Tinder — Android Engineer Intern](https://jobs.lever.co/matchgroup/f0e29495-4dd2-4bc5-9ceb-31d36f0b5a9d/apply) — LA
 - `3.5` [trustbank — Technology Intern (Mobile Engineering)](https://job-boards.greenhouse.io/trustbank/jobs/8236744003) — Singapore
+- `3.5` [United Educators — Data Engineer Intern](https://go.vansh.nyc/287) — Bethesda, MD
 - `3.5` [verkada — Mobile Software Engineering Intern 2027](https://job-boards.greenhouse.io/verkada/jobs/5219131007) 📄 resume ready — San Mateo, CA United States
 - `3.5` [Williams International — Full Stack Developer Intern](https://go.vansh.nyc/1Vs) — Pontiac, MI
 - `3.3` [Google — Software Engineer Intern](https://www.google.com/about/careers/applications/jobs/results/91436104816698054) — Palo Alto, CA, Cambridge, MA, Madison, WI, Seattle, WA, Washington, DC, SF, Austin, TX, LA, San Jose, CA, Irvine, CA, South SF, Redwood City, CA, Raleigh, NC, San Bruno, CA, Redmond, WA, Durham, NC, Santa Cruz, CA, Chicago, IL, Goleta, CA, Pittsburgh, PA, Kirkland, WA, Reston, VA, NYC, Bellevue, WA, Sunnyvale, CA, Mountain View, CA, Portland, OR, Boulder, CO, Atlanta, GA, San Diego, CA
@@ -1951,8 +1960,8 @@ Grouped by lane in the order set by `filters.lane_order` in config.json: ai → 
 - `3.0` [CesiumAstro — Summer 2027 - Systems Engineering Internship](https://jobs.lever.co/CesiumAstro/ecb287e0-376b-49fd-baef-fe08c0c0234c) 🇺🇸 — El Segundo, CA
 - `3.0` [Charta Health — Software Engineer Intern, FDE / Platform](https://go.vansh.nyc/1ex) — San Francisco, CA, New York, NY
 - `3.0` [chartahealth — Software Engineer (FDE / Platform) - Intern](https://jobs.ashbyhq.com/chartahealth/0c76d54d-0ca8-4ab6-b360-c2dbae7b17cf) — San Francisco
-- `3.0` [Chatham Financial — 2027 Software Engineering Intern](https://chathamfinancial.wd501.myworkdayjobs.com/en-US/chathamfinancial/job/Denver/XMLNAME-2027-Software-Engineering-Intern_R-100349) — Denver, CO
 - `3.0` [Chatham Financial — Software Engineer Intern](https://chathamfinancial.wd501.myworkdayjobs.com/ChathamFinancial/job/Denver/XMLNAME-2027-Software-Engineering-Intern_R-100349) — Denver, CO
+- `3.0` [chathamfinancial — 2027 Software Engineering Intern](https://chathamfinancial.wd501.myworkdayjobs.com/en-US/ChathamFinancial/job/Denver/XMLNAME-2027-Software-Engineering-Intern_R-100349) — Denver
 - `3.0` [chicagotradingcampus — Software Engineering Internship - Summer 2027](https://job-boards.greenhouse.io/chicagotradingcampus/jobs/4716932005) — Chicago, Illinois, United States
 - `3.0` [Circleback — Software Engineering Intern (Summer 2027) 🛂](https://www.ycombinator.com/companies/circleback/jobs/QMpriul-software-engineering-intern-summer-2027) — San Francisco, CA
 - `3.0` [Cisco — Software Engineer Embedded Systems I Intern](https://go.vansh.nyc/1sE) — San Jose, CA, Austin, TX, Research Triangle Park, NC
@@ -2078,7 +2087,7 @@ Grouped by lane in the order set by `filters.lane_order` in config.json: ai → 
 - `3.0` [Lanteris Space — Flight Software Engineering Intern](https://go.vansh.nyc/1Wb) — Palo Alto, CA
 - `3.0` [Lanteris Space — V&V Infrastructure Intern](https://go.vansh.nyc/24G) 🇺🇸 — San Jose, CA
 - `3.0` [Legence — Software Development Intern - Summer 2027](https://jobs.dayforcehcm.com/en-US/legence/studentportal/jobs/35127) — Long Beach, CA
-- `3.0` [Lennar — Intern - Software Engineering](https://lennar.wd1.myworkdayjobs.com/en-US/early_careers/job/Miami-FL-Job-Posting-Location/Intern---Software-Engineering_R26_0000004291) — Miami, FL
+- `3.0` [lennar — Intern - Software Engineering](https://lennar.wd1.myworkdayjobs.com/en-US/early_careers/job/Miami-FL-Job-Posting-Location/Intern---Software-Engineering_R26_0000004291) — Miami, FL (Job Posting Location)
 - `3.0` [lilasciences — Co-Op, Automated Systems Engineer](https://job-boards.greenhouse.io/lilasciences/jobs/4462594009) — Cambridge, MA USA
 - `3.0` [LiveRamp — Software Engineer Intern, Pixel Serving](https://liveramp.wd5.myworkdayjobs.com/LiveRampCareers/job/New-York/Intern--Software-Engineer---Pixel-Serving_JR012201) — New York, NY
 - `3.0` [Lockheed Martin — Software Engineer Intern](https://go.vansh.nyc/Xr) 🇺🇸 — Sunnyvale, CA
@@ -2371,6 +2380,7 @@ Grouped by lane in the order set by `filters.lane_order` in config.json: ai → 
 - `3.0` [Amazon (AWS / Robotics / all) — Data Center Infrastructure Engineer Intern, Summer 2027 - East](https://www.amazon.jobs/en/jobs/10605141/data-center-infrastructure-engineer-intern-summer-2027-east) — Herndon, Virginia, USA
 - `3.0` [Amazon (AWS / Robotics / all) — Data Center Infrastructure Engineer Intern, Summer 2027 - West Coast](https://www.amazon.jobs/en/jobs/10605132/data-center-infrastructure-engineer-intern-summer-2027-west-coast) — Umatilla, Oregon, USA
 - `3.0` [Amazon (AWS / Robotics / all) — Infrastructure Partner Management Intern, AWS Infrastructure Services](https://www.amazon.jobs/en/jobs/10587269/infrastructure-partner-management-intern-aws-infrastructure-services) — SGP
+- `3.0` [Amazon (AWS / Robotics / all) — Software Dev Engineer Intern - Devices Team Shenzhen, Failure Analysis Team](https://www.amazon.jobs/en/jobs/10636370/software-dev-engineer-intern-devices-team-shenzhen-failure-analysis-team) — Shenzhen, CHN
 - `3.0` [Amazon (AWS / Robotics / all) — Software Dev Engineer Internship, Amazon Linux](https://www.amazon.jobs/en/jobs/10631868/software-dev-engineer-internship-amazon-linux) — Dresden, Saxony, DEU
 - `3.0` [Amazon (AWS / Robotics / all) — Software Dev Engineer Internship, Database,  DBS Redshift](https://www.amazon.jobs/en/jobs/10631867/software-dev-engineer-internship-database-dbs-redshift) — Berlin, Berlin, DEU
 - `3.0` [Amazon (AWS / Robotics / all) — Software Development Engineer Intern - 2027, Beijing](https://www.amazon.jobs/en/jobs/10612415/software-development-engineer-intern-2027-beijing) — Beijing, CHN
@@ -2467,18 +2477,17 @@ Grouped by lane in the order set by `filters.lane_order` in config.json: ai → 
 - `3.0` [Capital One — Backend Software Engineer Intern, Customer Acquisitions App Experience](https://go.vansh.nyc/201) — Toronto, Canada
 - `3.0` [Capital Technology Group — Software Developer Intern](https://boards.greenhouse.io/capitaltg/jobs/5281563007) — Silver Spring, MD
 - `3.0` [Capital Technology Group — Software Development Intern](https://go.vansh.nyc/1Ht) — Silver Spring, MD
-- `3.0` [capitalone — Intern, Backend Software Engineer - Team Customer Acquisitions App Experience - Summer 2027](https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/Toronto-ON/Intern--Backend-Software-Engineer---Team-Customer-Acquisitions-App-Experience---Summer-2027_R1007201) — Toronto, ON
 - `3.0` [capitaltg — Summer Internship - Software Development](https://boards.greenhouse.io/capitaltg/jobs/5281563007?gh_jid=5281563007) — Hybrid (Silver Spring, MD)
+- `3.0` [Capstone Research Corporation — Software Engineer Intern](https://go.vansh.nyc/283) — Colorado Springs, CO
 - `3.0` [CAS — Infrastructure Engineer Intern, Technology](https://go.vansh.nyc/1Ej) — Columbus, OH
 - `3.0` [CAS — Technology Intern, Software Engineering](https://go.vansh.nyc/1E9) — Columbus, OH
 - `3.0` [castelioncorporation — Embedded Software Engineering Intern - Spring/Summer 2027](https://job-boards.greenhouse.io/castelioncorporation/jobs/4386047009) 🇺🇸 — Torrance, CA
 - `3.0` [Cboe Global Markets — DevOps Intern](https://go.vansh.nyc/1xz) — Overland Park, KS
 - `3.0` [Cboe Global Markets — Software Engineer Intern, C++](https://go.vansh.nyc/88) — Kansas City, MO
 - `3.0` [CesiumAstro — Summer 2027 - Systems Engineering Internship](https://jobs.lever.co/CesiumAstro/a3b0f097-9d62-4a67-9800-de5dfe416da2) 🇺🇸 — Westminster, CO
-- `3.0` [cfsenergy — Intern - Systems Engineer - Summer 2027](https://jobs.lever.co/cfsenergy/32e62a79-eff5-4a58-83fd-51a60eb57707) — Devens, MA
 - `3.0` [Charles Schwab — 2027 Model Risk Software Engineering Intern - Southlake Only](https://career-schwab.icims.com/jobs/126262/2027-model-risk-software-engineering-intern-%28southlake-only%29/job) — Southlake, TX
-- `3.0` [Chatham Financial — 2027 Software Engineering Intern](https://chathamfinancial.wd501.myworkdayjobs.com/en-US/chathamfinancial/job/Kennett-Square/XMLNAME-2027-Software-Engineering-Intern_R-100348) — Kennett Square, PA
 - `3.0` [Chatham Financial — Software Engineer Intern](https://chathamfinancial.wd501.myworkdayjobs.com/ChathamFinancial/job/Kennett-Square/XMLNAME-2027-Software-Engineering-Intern_R-100348) — Kennett Square, PA
+- `3.0` [chathamfinancial — 2027 Software Engineering Intern](https://chathamfinancial.wd501.myworkdayjobs.com/en-US/ChathamFinancial/job/Kennett-Square/XMLNAME-2027-Software-Engineering-Intern_R-100348) — Kennett Square
 - `3.0` [Cisco — Site Reliability Engineer I - Intern - United States](https://cisco.wd5.myworkdayjobs.com/en-US/cisco_careers/job/RTP-North-Carolina-US/Site-Reliability-Engineer-I--Intern----United-States_2029867) — North Carolina, USA
 - `3.0` [Cisco — Site Reliability Engineer I Intern](https://go.vansh.nyc/27g) — Research Triangle Park, NC
 - `3.0` [Clearwater Analytics — Software Development Intern](https://clearwateranalytics.wd1.myworkdayjobs.com/en-US/clearwater_analytics_careers/job/Office---Boise/Software-Development-Intern_R12098) — Boise, ID
@@ -2620,6 +2629,7 @@ Grouped by lane in the order set by `filters.lane_order` in config.json: ai → 
 - `3.0` [KBR Wyle Services — Image Processing Software Engineer Intern](https://go.vansh.nyc/1zx) — Sioux Falls, SD
 - `3.0` [Keenfinity — Software Engineering Intern](https://jobs.smartrecruiters.com/Keenfinity/744000152241469) — Lincoln, NE, us
 - `3.0` [Kepler Communications Inc. — Embedded Software Engineering Intern](https://go.vansh.nyc/27O) — Toronto, Canada
+- `3.0` [Kepler Communications Inc. — Flight Software Engineer Intern](https://go.vansh.nyc/28a) — Toronto, Canada
 - `3.0` [Keysight Technologies — DevOps Intern](https://go.vansh.nyc/K1) — Colorado Springs, CO
 - `3.0` [Keysight Technologies — R&D Software Engineer - Intern](https://careers-keysight.icims.com/jobs/56415/job) — Colorado Springs, CO
 - `3.0` [Keysight Technologies — R&D Software Engineering - Intern](https://careers-keysight.icims.com/jobs/63801/job) — Santa Rosa, CA
@@ -2677,21 +2687,19 @@ Grouped by lane in the order set by `filters.lane_order` in config.json: ai → 
 - `3.0` [Mirego — Software Developer Intern](https://jobs.lever.co/mirego/a23beae1-116c-4cd0-8282-2986ca069ebf/apply) — Montreal, QC, Canada, Québec City, QC, Canada
 - `3.0` [Modernizing Medicine — Software Engineer Intern](https://modmed.wd501.myworkdayjobs.com/ModMed12/job/Boca-Raton-FL/Software-Engineering-Intern_R5148) — Boca Raton, FL
 - `3.0` [Modernizing Medicine — Software Engineering Intern](https://go.vansh.nyc/13e) — Boca Raton, FL
-- `3.0` [modmed — Software Engineering Intern](https://modmed.wd501.myworkdayjobs.com/en-US/ModMed12/job/Boca-Raton-FL/Software-Engineering-Intern_R5148) — Boca Raton, FL
+- `3.0` [ModMed — Software Engineering Intern](https://modmed.wd501.myworkdayjobs.com/en-US/modmed12/job/Boca-Raton-FL/Software-Engineering-Intern_R5148) — Boca Raton, FL
 - `3.0` [monolithicpower — Software Engineer Intern](https://monolithicpower.wd12.myworkdayjobs.com/en-US/MPS_Careers/job/Barcelona-Spain/Software-Engineer-Intern_R-1786) — Barcelona, Spain
 - `3.0` [Motional — Engineer Intern, Infrastructure, Data Foundry](https://go.vansh.nyc/26E) — Pittsburgh, PA
 - `3.0` [Motorola — Software Engineering Intern](https://go.vansh.nyc/1J2) — Salt Lake City, UT
 - `3.0` [Motorola Solutions — 2027 Software Engineering Summer Internship](https://motorolasolutions.wd5.myworkdayjobs.com/en-US/careers/job/Plantation-FL/XMLNAME-2027-Software-Engineering-Summer-Internship_R68125) — Plantation, FL
 - `3.0` [Motorola Solutions — Front End Software Engineer Intern](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Glasgow-UK-ZUK118/Intern-Front-End-Software-Engineer_R70544) — Glasgow, UK
-- `3.0` [Motorola Solutions — Software Developer Intern](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Utah-Remote-Work/Software-Development-Intern---Summer-2027-Internship_R70446) — Utah
 - `3.0` [NCR Voyix — Software Engineer Intern](https://ncr.wd1.myworkdayjobs.com/ext_non_us/job/BATH-GBR/Software-Engineer-Intern-_R0159242) — Bath, UK
 - `3.0` [Neogen — Embedded Systems Engineer Intern](https://go.vansh.nyc/1Gp) — Oakdale, MN
 - `3.0` [Netflix — Software Engineer Intern - Summer 2027](https://explore.jobs.netflix.net/careers/job/790318904468) — Los Gatos, CA
 - `3.0` [NetJets — Software Engineer Intern](https://netjets.jobs.hr.cloud.sap/us/job/Columbus-Software-Engineering-Intern-(NJUS)-OH-43219/1426878200/?ats=successfactors) — Columbus, OH
 - `3.0` [Netsmart — Software Engineer Intern](https://ntst.wd1.myworkdayjobs.com/careers/job/Overland-Park-KS/Software-Engineer-Intern--Summer-2027-Internship-_R015667) — Overland Park, KS
 - `3.0` [Netsmart — Software Engineer Intern - Summer 2027 Internship](https://ntst.wd1.myworkdayjobs.com/en-US/careers/job/Overland-Park-KS/Software-Engineer-Intern--Summer-2027-Internship-_R015667) — Overland Park, KS
-- `3.0` [New Western Acquisitions — Software Development Intern](https://go.vansh.nyc/26M) — Irving, TX
-- `3.0` [newwesterncorporate — Software Development Intern](https://jobs.lever.co/newwesterncorporate/541870bd-a966-4a49-84cb-b9302f2358b0) — Irving, TX
+- `3.0` [New Western — Software Development Intern](https://jobs.lever.co/newwesterncorporate/541870bd-a966-4a49-84cb-b9302f2358b0) — Irving, TX
 - `3.0` [nex — Summer 2027 | Software Engineer Intern (Developer Experience)](https://job-boards.greenhouse.io/nex/jobs/5420203008) — Hong Kong
 - `3.0` [nex — Summer 2027 | Software Engineer Intern (Platform)](https://job-boards.greenhouse.io/nex/jobs/5422027008) — Hong Kong
 - `3.0` [nex — Summer 2027 | Software Engineer Intern - Game Development (Creative & Party)](https://job-boards.greenhouse.io/nex/jobs/5420003008) — Hong Kong
@@ -2722,7 +2730,8 @@ Grouped by lane in the order set by `filters.lane_order` in config.json: ai → 
 - `3.0` [Peraton — Software Development Intern](https://go.vansh.nyc/1nx) — Topeka, KS
 - `3.0` [Peraton — Summer 2027 Software Development Intern- Topeka - KS](https://careers-peraton.icims.com/jobs/172061/summer-2027-software-development-intern--topeka%2c-ks/job) — Topeka, KS
 - `3.0` [Peraton — Summer 2027 Software Engineer Intern](https://careers-peraton.icims.com/jobs/169665/summer-2027-software-engineer-intern/job) — Herndon, VA +1
-- `3.0` [Plexus — Intern - Software Engineer - Summer 2027](https://plexus.wd504.myworkdayjobs.com/en-US/plexus_careers/job/Neenah-WI/Intern---Software-Engineer--Fall-2026-_R035782) — Neenah, WI
+- `3.0` [plexus — Intern - Embedded Software Engineering](https://plexus.wd504.myworkdayjobs.com/en-US/plexus_careers/job/Livingston-United-Kingdom/Intern---Embedded-Software-Engineering_R042838-1) — Livingston, United Kingdom
+- `3.0` [plexus — Intern - Software Engineer (Summer 2027)](https://plexus.wd504.myworkdayjobs.com/en-US/plexus_careers/job/Neenah-WI/Intern---Software-Engineer--Fall-2026-_R035782) — Neenah, WI
 - `3.0` [podium81 — Software Engineering Intern](https://job-boards.greenhouse.io/podium81/jobs/8396524) — Lehi, Utah
 - `3.0` [PQShield — Software Engineer Intern](https://pqshield.com/careers/apply/5049820101?gh_jid=5049820101) — Oxford, UK
 - `3.0` [Proofpoint — Software Engineer Intern](https://proofpoint.wd5.myworkdayjobs.com/en-US/proofpointcareers/job/Draper-UT/Software-Engineer-Intern_R15093) — Draper, UT +2
@@ -2766,10 +2775,10 @@ Grouped by lane in the order set by `filters.lane_order` in config.json: ai → 
 - `3.0` [rivianvw.tech — Software Engineering Intern - Vehicle Controls (May - December 2027)](https://jobs.ashbyhq.com/rivianvw.tech/a4e49f0a-7e3c-40b1-95a1-28fd907526d0) — Vancouver, British Columbia
 - `3.0` [rivianvw.tech — Software Engineering Intern – Connected Vehicle Platform (April - September 2027)](https://jobs.ashbyhq.com/rivianvw.tech/83dd563e-2fc2-433d-9c17-addfd23b57b3) 🇺🇸 — Berlin
 - `3.0` [rivianvw.tech — Software Engineering Intern – Infotainment HMI Systems (April - September 2027)](https://jobs.ashbyhq.com/rivianvw.tech/1f92ceaf-9471-4089-b52a-1e0abba4054c) 🇺🇸 — Berlin
-- `3.0` [rocketlab — Ground Systems Engineering Intern Summer 2027](https://job-boards.greenhouse.io/rocketlab/jobs/8042092003) — Middle River, MD
 - `3.0` [rocketlab — Ground Systems Engineering Intern Summer 2027](https://job-boards.greenhouse.io/rocketlab/jobs/8007202003) — Stennis Space Center, MS
-- `3.0` [rocketlab — Systems Engineering Intern Summer 2027](https://job-boards.greenhouse.io/rocketlab/jobs/7990272003) — Chantilly, VA
+- `3.0` [rocketlab — Ground Systems Engineering Intern Summer 2027](https://job-boards.greenhouse.io/rocketlab/jobs/8042092003) — Middle River, MD
 - `3.0` [rocketlab — Systems Engineering Intern Summer 2027](https://job-boards.greenhouse.io/rocketlab/jobs/7990270003) — Tucson, AZ
+- `3.0` [rocketlab — Systems Engineering Intern Summer 2027](https://job-boards.greenhouse.io/rocketlab/jobs/7990272003) — Chantilly, VA
 - `3.0` [Rockwell Automation — Co-op - Embedded Software Engineer](https://rockwellautomation.wd1.myworkdayjobs.com/en-US/external-rockwell-automation-early-careers/job/Milwaukee-Wisconsin-United-States/Spring-2027-Co-op--Embedded-Software-Engineer--January-2027---August-2027-_R26-3473) — Milwaukee, WI +1
 - `3.0` [Rockwell Automation — Co-op - Embedded Software Engineer - Jun - Dec 2027](https://rockwellautomation.wd1.myworkdayjobs.com/en-US/external_rockwell_automation/job/United-States-of-America-Mayfield-Heights/Spring-2027-Co-op--Embedded-Software-Engineer--January-2027---August-2027-_R26-3473-1) — USA
 - `3.0` [Rockwell Automation — Intern - Software Engineer](https://rockwellautomation.wd1.myworkdayjobs.com/en-US/external_rockwell_automation/job/Milwaukee-Wisconsin-United-States/Intern--Software-Engineer_R26-5303-2) — Milwaukee, WI
@@ -2823,6 +2832,7 @@ Grouped by lane in the order set by `filters.lane_order` in config.json: ai → 
 - `3.0` [SOTI — Software Developer Intern, SOTI MobiControl Apple HQ](https://go.vansh.nyc/8O) — Mississauga, ON
 - `3.0` [SOTI — Software Developer Intern, XSight](https://go.vansh.nyc/ZV) — Mississauga, Canada
 - `3.0` [spacex — Summer 2027 Software Engineering Internship/Co-op](https://boards.greenhouse.io/spacex/jobs/8621757002?gh_jid=8621757002) 🇺🇸 📄 resume ready — Flexible - Any SpaceX Site
+- `3.0` [spscommerce — Software Engineer Intern](https://spscommerce.wd108.myworkdayjobs.com/en-US/SPS/job/US-MN-Minneapolis-Office/Software-Engineer-Intern_R-001689-1) — US MN Minneapolis Office
 - `3.0` [SQLI1 — DevOps & Cloud Engineering Internship](https://jobs.smartrecruiters.com/SQLI1/744000160901719) — Diepenbeek, Vlaanderen, be
 - `3.0` [Squarepoint Capital — Software Developer Intern](https://go.vansh.nyc/1Tw) — Montreal, Canada
 - `3.0` [Staples — MarTech Software Engineer Intern](https://go.vansh.nyc/20s) — Framingham, MA
@@ -2846,7 +2856,7 @@ Grouped by lane in the order set by `filters.lane_order` in config.json: ai → 
 - `3.0` [SWBC — Software Engineering Intern](https://swbc.wd1.myworkdayjobs.com/en-US/swbccareers/job/San-Antonio-TX/Software-Engineering-Intern_R0015482-2) — San Antonio, TX
 - `3.0` [Swivel — DevOps Intern](https://swbc.wd1.myworkdayjobs.com/en-US/swivel/job/San-Antonio-TX/DevOps-Intern_R0015484) — San Antonio, TX
 - `3.0` [Swivel — Software Engineering Intern](https://swbc.wd1.myworkdayjobs.com/en-US/swivel/job/San-Antonio-TX/Software-Engineering-Intern_R0015482) — San Antonio, TX
-- `3.0` [Symbotic — Intern- Software Engineer](https://symbotic.wd504.myworkdayjobs.com/en-US/symbotic/job/USA-Wilmington--MA---HQ/Software-Engineer_R7963) — Wilmington, MA
+- `3.0` [symbotic — Intern- Software Engineer](https://symbotic.wd504.myworkdayjobs.com/en-US/Symbotic/job/USA-Wilmington--MA---HQ/Software-Engineer_R7963) — USA Wilmington,  MA - HQ
 - `3.0` [Synopsys — Software Engineering Intern - Year in Industry](https://synopsys.avature.net/careers/JobDetail/19805) — Horsham, UK
 - `3.0` [T.D. Williamson — Software Engineer Intern](https://tdwilliamson.wd1.myworkdayjobs.com/en-US/TDWCareers/job/USA-OK-Tulsa/Engineering-Intern---Summer-2027_REQ-04014) — Tulsa, OK
 - `3.0` [taktile — Software Engineer Intern](https://jobs.ashbyhq.com/taktile/bce11078-1da2-4826-a70e-7eccfd702dd1) — Iasi Office
@@ -2909,6 +2919,7 @@ Grouped by lane in the order set by `filters.lane_order` in config.json: ai → 
 - `3.0` [W.R. Berkley — Software Developer Intern, .NET](https://go.vansh.nyc/1k4) — Urbandale, IA
 - `3.0` [W.R. Berkley — Software Developer Intern, Java](https://go.vansh.nyc/21I) — Urbandale, IA
 - `3.0` [waggoner-financial — Software Engineer Internship](https://apply.workable.com/j/FA0B644142) — Lansing, Michigan, United States
+- `3.0` [walmart — Summer 2027 Corporate Intern: Platform Stability & Defect Prevention – Last Mile Delivery](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/USA-Together-Building-AR-Bentonville-Home-Office/Summer-2027-Corporate-Intern--Platform-Stability---Defect-Prevention---Last-Mile-Delivery_R-2705761) — (USA) Together Building AR Bentonville Home Office
 - `3.0` [Watchfire Signs — Software Engineering Intern](https://go.vansh.nyc/1FJ) — Danville, IL
 - `3.0` [Wayground — Software Engineer, Intern](https://jobs.lever.co/Wayground/bceb284f-56bd-48a1-9c46-dec05d28dc18) — Bangalore
 - `3.0` [Wellmark — Software Engineer Intern](https://jobs.smartrecruiters.com/WellmarkInc/744000149684819) — Des Moines, IA
@@ -2918,6 +2929,8 @@ Grouped by lane in the order set by `filters.lane_order` in config.json: ai → 
 - `3.0` [WoodmenLife — 2027 Summer Software Engineer Intern](https://jobs.dayforcehcm.com/en-US/woodmenlife/candidateportal/jobs/3007) — Omaha, NE
 - `3.0` [workshop — Software Engineer Intern (Summer 2027)](https://job-boards.greenhouse.io/workshop/jobs/5237900007) — Omaha, Nebraska, United States
 - `3.0` [woven-by-toyota — Software Engineer, Applied Robot Learning (Internship)](https://jobs.lever.co/woven-by-toyota/5ecb5df1-95b2-41c6-9743-d7dc3b82bad8) 🇺🇸 — Tokyo
+- `3.0` [woven-by-toyota — Software Engineer, Arene Tooling (FY27 Internship)](https://jobs.lever.co/woven-by-toyota/0cd59209-bd8e-4632-a2a4-815d51592b1b) 🇺🇸 — Tokyo
+- `3.0` [woven-by-toyota — Software Engineer, Backend & Frontend & Facility (Internship)](https://jobs.lever.co/woven-by-toyota/13635aa3-4b1a-4f1e-bed4-4669034dd82b) 🇺🇸 — Tokyo
 - `3.0` [woven-by-toyota — Software Engineer, Robot Platform Software (Internship)](https://jobs.lever.co/woven-by-toyota/262e9ed7-ea7f-4b28-abdc-8e9f3a5c4daa) 🇺🇸 — Tokyo
 - `3.0` [WTW — Software Developer Intern](https://eedu.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1003/job/202605435) — Reigate, UK
 - `3.0` [xtillion — 2027 Internship Program: Associate Software Engineer](https://job-boards.greenhouse.io/xtillion/jobs/5436823008) — San Juan, Puerto Rico
@@ -2945,7 +2958,6 @@ Grouped by lane in the order set by `filters.lane_order` in config.json: ai → 
 - `2.0` [AmerisourceBergen — IT Software Development Intern](https://myhrabc.wd5.myworkdayjobs.com/en-US/global/job/Conshohocken-PA/IT-Software-Development-Intern_R2614039) — Conshohocken, PA
 - `2.0` [Astera Labs — Platform Solutions Product Management Intern](https://go.vansh.nyc/Fu) — Cary, NC
 - `2.0` [asteraearlycareer2027 — Platform Solutions Product Management Intern ](https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4731590005) — Cary, NC
-- `2.0` [Cencora — IT Software Development Intern](https://myhrabc.wd5.myworkdayjobs.com/Global/job/Conshohocken-PA/IT-Software-Development-Intern_R2614039) — Conshohocken, PA
 - `2.0` [Cintas — OT Software Engineer Intern, IT](https://go.vansh.nyc/1zH) — United States
 - `2.0` [Costco — Software Engineer Intern, IT Retail Media](https://go.vansh.nyc/1bB) — Issaquah, WA
 - `2.0` [F&G — IT Software Engineer Intern](https://go.vansh.nyc/1sU) — Des Moines, IA

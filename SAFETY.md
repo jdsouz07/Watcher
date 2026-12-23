@@ -1,7 +1,8 @@
 # AI safety opportunities (auto-generated)
 
-_32 open item(s). Rebuilt every sweep: 2026-12-23 08:45 UTC. Includes fellowships, residencies and programs, not just internships. Program pages are listed with the date their application text last changed._
+_32 open item(s). Rebuilt every sweep: 2026-12-23 16:29 UTC. Includes fellowships, residencies and programs, not just internships. Program pages are listed with the date their application text last changed._
 
+- 2026-12-23 · [program page changed] [Apart Research sprints — check for new applications](https://apartresearch.com/sprints) · key:00d715e7d561
 - 2026-12-19 · [program page changed] [AI Safety Camp — check for new applications](https://www.aisafety.camp/) · key:cbe25d2b5200
 - 2026-12-18 · [program page changed] [Program: MATS (AI alignment research) — check for new applications](https://www.matsprogram.org/) · key:df5ed99f9ccb
 - 2026-12-18 · [role] [Anthropic — Associate Applied AI, Rotational Program](https://job-boards.greenhouse.io/anthropic/jobs/5446014008) — San Francisco, CA · key:5abeb8b71414
@@ -29,7 +30,6 @@ _32 open item(s). Rebuilt every sweep: 2026-12-23 08:45 UTC. Includes fellowship
 - 2026-11-19 · [role] [ByteDance — Applied Research Intern - AI Safety Security - Global Tech Research Program](https://jobs.bytedance.com/en/position/7645070235035044101/detail) — San Jose, CA · key:566f845e5cb9
 - 2026-11-19 · [program page changed] [BlueDot courses — check for new applications](https://bluedot.org/courses) · key:d35a09f892ae
 - 2026-11-19 · [program page changed] [Astra Fellowship (Constellation) — check for new applications](https://www.constellation.org/programs/astra) · key:1690856618c2
-- 2026-11-19 · [program page changed] [Apart Research sprints — check for new applications](https://apartresearch.com/sprints) · key:ebde91673ebb
 - 2026-11-19 · [role] [Anthropic — Anthropic Fellows Program, AI Safety & Security](https://job-boards.greenhouse.io/anthropic/jobs/5183044008) — London, UK; Ontario, CAN; Remote-Friendly, United States; San Francisco, CA · key:b5fc3e97bb60
 - 2026-11-19 · [role] [Anthropic — Anthropic Fellows Program, ML Systems & Reinforcement Learning](https://job-boards.greenhouse.io/anthropic/jobs/5183051008) — London, UK; Ontario, CAN; Remote-Friendly, United States; San Francisco, CA · key:05c482cd728d
 - 2026-11-19 · [role] [Anthropic — Anthropic Fellows Program, The Anthropic Institute (Economics & Policy)](https://job-boards.greenhouse.io/anthropic/jobs/5183053008) — London, UK; Ontario, CAN; Remote-Friendly, United States; San Francisco, CA · key:49442b764f47
