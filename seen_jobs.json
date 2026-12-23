@@ -26802,7 +26802,7 @@
   },
   "https://symbotic.wd504.myworkdayjobs.com/en-us/symbotic/job/usa-wilmington--ma---hq/software-engineer_r7963": {
     "title": "Intern- Software Engineer",
-    "url": "https://symbotic.wd504.myworkdayjobs.com/en-US/Symbotic/job/USA-Wilmington--MA---HQ/Software-Engineer_R7963",
+    "url": "https://symbotic.wd504.myworkdayjobs.com/en-US/symbotic/job/USA-Wilmington--MA---HQ/Software-Engineer_R7963",
     "sig": "symbotic|intern software engineer"
   },
   "https://symbotic.wd504.myworkdayjobs.com/en-us/symbotic/job/usa-wilmington--ma---hq/data-engineer_r7967": {
@@ -32345,7 +32345,7 @@
         "ats": "greenhouse",
         "token": "optiverus",
         "ok": "2026-12-23",
-        "n": 131,
+        "n": 130,
         "nz": "2026-12-23"
       },
       "Optiver (Campus)": {
@@ -32392,11 +32392,9 @@
       "Arrowstreet Capital": {
         "since": "2026-10-01",
         "ats": "workday",
-        "ok": "2026-12-22",
-        "n": 5,
-        "nz": "2026-12-22",
-        "err": "429 Client Error: Too Many Requests for url: https://arrowstreetcapital.wd5.myworkdayjobs.com/wday/cxs/arrowstreetcapital/Campus_Careers/job",
-        "ef": "2026-12-22"
+        "ok": "2026-12-23",
+        "n": 4,
+        "nz": "2026-12-23"
       },
       "NVIDIA": {
         "since": "2026-10-01",
@@ -32437,7 +32435,7 @@
         "ats": "ashby",
         "token": "openai",
         "ok": "2026-12-23",
-        "n": 891,
+        "n": 892,
         "nz": "2026-12-23"
       },
       "Anthropic": {
@@ -32445,7 +32443,7 @@
         "ats": "greenhouse",
         "token": "anthropic",
         "ok": "2026-12-23",
-        "n": 736,
+        "n": 737,
         "nz": "2026-12-23"
       },
       "Databricks": {
@@ -32453,7 +32451,7 @@
         "ats": "greenhouse",
         "token": "databricks",
         "ok": "2026-12-23",
-        "n": 729,
+        "n": 730,
         "nz": "2026-12-23"
       },
       "Page: Microsoft Careers": {
@@ -32468,7 +32466,7 @@
         "ats": "greenhouse",
         "token": "andurilindustries",
         "ok": "2026-12-23",
-        "n": 2649,
+        "n": 2651,
         "nz": "2026-12-23"
       },
       "Palantir": {
@@ -32540,14 +32538,14 @@
         "ats": "greenhouse",
         "token": "imc",
         "ok": "2026-12-23",
-        "n": 143,
+        "n": 141,
         "nz": "2026-12-23"
       },
       "AUTO-DISCOVER (all boards found in trackers)": {
         "since": "2026-10-01",
         "ats": "autodiscover",
         "ok": "2026-12-23",
-        "n": 70348,
+        "n": 70727,
         "nz": "2026-12-23"
       },
       "USAJOBS (NASA / DOE labs / NSA / federal research)": {
@@ -32574,14 +32572,14 @@
         "since": "2026-10-01",
         "ats": "github_json",
         "ok": "2026-12-23",
-        "n": 2532,
+        "n": 2533,
         "nz": "2026-12-23"
       },
       "Tracker: SimplifyJobs Summer2027 (Simplify + Pitt CSC)": {
         "since": "2026-10-01",
         "ats": "github_json",
         "ok": "2026-12-23",
-        "n": 2281,
+        "n": 2266,
         "nz": "2026-12-23"
       },
       "Tracker: NUFT Quant (auto-discovers open boards)": {
@@ -32733,7 +32731,7 @@
         "ats": "greenhouse",
         "token": "janestreet",
         "ok": "2026-12-23",
-        "n": 214,
+        "n": 215,
         "nz": "2026-12-23"
       },
       "Quant: Jump Trading": {
@@ -32804,7 +32802,7 @@
         "ats": "greenhouse",
         "token": "quberesearchandtechnologies",
         "ok": "2026-12-23",
-        "n": 206,
+        "n": 205,
         "nz": "2026-12-23"
       },
       "Quant: Schonfeld": {
@@ -33098,7 +33096,7 @@
         "ats": "ashby",
         "token": "ramp",
         "ok": "2026-12-23",
-        "n": 181,
+        "n": 180,
         "nz": "2026-12-23"
       },
       "Quant/Tech: Modal Labs": {
@@ -33146,7 +33144,7 @@
         "ats": "ashby",
         "token": "cohere",
         "ok": "2026-12-23",
-        "n": 138,
+        "n": 137,
         "nz": "2026-12-23"
       },
       "Startup: Sierra": {
@@ -34639,7 +34637,7 @@
         "ats": "greenhouse",
         "token": "cloudflare",
         "ok": "2026-12-23",
-        "n": 554,
+        "n": 551,
         "nz": "2026-12-23"
       },
       "Cyber: Datadog": {
@@ -34647,7 +34645,7 @@
         "ats": "greenhouse",
         "token": "datadog",
         "ok": "2026-12-23",
-        "n": 392,
+        "n": 391,
         "nz": "2026-12-23"
       },
       "Startup: Figma": {
@@ -34671,7 +34669,7 @@
         "ats": "greenhouse",
         "token": "stripe",
         "ok": "2026-12-23",
-        "n": 726,
+        "n": 727,
         "nz": "2026-12-23"
       },
       "Startup: Mercury": {
@@ -34719,7 +34717,7 @@
         "ats": "ashby",
         "token": "elevenlabs",
         "ok": "2026-12-23",
-        "n": 75,
+        "n": 74,
         "nz": "2026-12-23"
       },
       "Startup: Harvey": {
@@ -34727,7 +34725,7 @@
         "ats": "ashby",
         "token": "harvey",
         "ok": "2026-12-23",
-        "n": 317,
+        "n": 324,
         "nz": "2026-12-23"
       },
       "Startup: Glean": {
@@ -34864,7 +34862,7 @@
         "ats": "greenhouse",
         "token": "flyzipline",
         "ok": "2026-12-23",
-        "n": 253,
+        "n": 252,
         "nz": "2026-12-23"
       },
       "Startup: Physical Intelligence": {
@@ -38927,7 +38925,7 @@
   },
   "https://modmed.wd501.myworkdayjobs.com/en-us/modmed12/job/boca-raton-fl/software-engineering-intern_r5148": {
     "title": "Software Engineering Intern",
-    "url": "https://modmed.wd501.myworkdayjobs.com/en-US/modmed12/job/Boca-Raton-FL/Software-Engineering-Intern_R5148",
+    "url": "https://modmed.wd501.myworkdayjobs.com/en-US/ModMed12/job/Boca-Raton-FL/Software-Engineering-Intern_R5148",
     "sig": "modmed|software engineering intern"
   },
   "https://jobs.lever.co/genbio/7d0b5764-48ce-4d06-93d2-431742d35604": {
@@ -49557,9 +49555,9 @@
     "sig": "qualcomm|qdsp hardware physical design intern"
   },
   "https://go.vansh.nyc/ca": {
-    "title": "Software Engineer Intern",
-    "url": "https://go.vansh.nyc/ca",
-    "sig": "citco|software engineer intern"
+    "title": "Machine Learning Engineer Intern, E-Commerce Recommendation/Search Alliance",
+    "url": "https://go.vansh.nyc/CA",
+    "sig": "tiktok|machine learning engineer intern e commerce recommendation search alliance"
   },
   "https://go.vansh.nyc/cb": {
     "title": "AI/ML for Cybersecurity Intern",
@@ -67669,9 +67667,9 @@
     "sig": "cai|gis software developer intern"
   },
   "https://go.vansh.nyc/1dk": {
-    "title": "Software Engineer Intern",
-    "url": "https://go.vansh.nyc/1dK",
-    "sig": "arrowstreetcapital|software engineer intern"
+    "title": "Data Engineering Intern",
+    "url": "https://go.vansh.nyc/1Dk",
+    "sig": "lutron|data engineering intern"
   },
   "https://go.vansh.nyc/1e9": {
     "title": "Technology Intern, Software Engineering",
@@ -82202,5 +82200,30 @@
     "title": "Data Engineer Intern",
     "url": "https://riotinto.wd3.myworkdayjobs.com/riotinto_careers/job/Labrador-City/Intern-Data_R73056",
     "sig": "riotinto|data engineer intern"
+  },
+  "https://utaustin.wd1.myworkdayjobs.com/en-us/utstudent/job/austin-tx/analytics-intern--texas-institute-for-electronics_r_00050136": {
+    "title": "Analytics Intern, Texas Institute for Electronics",
+    "url": "https://utaustin.wd1.myworkdayjobs.com/en-US/utstudent/job/AUSTIN-TX/Analytics-Intern--Texas-Institute-for-Electronics_R_00050136",
+    "sig": "utaustin|analytics intern texas institute for electronics"
+  },
+  "https://acehardware.wd1.myworkdayjobs.com/en-us/external/job/il---oak-brook/retail-training-curriculum-development-internship---summer-2027--full-time--paid-12-weeks-_req-35336": {
+    "title": "Retail Training Curriculum Development Internship - Summer 2027, Full Time (Paid/12 Weeks)",
+    "url": "https://acehardware.wd1.myworkdayjobs.com/en-US/External/job/IL---Oak-Brook/Retail-Training-Curriculum-Development-Internship---Summer-2027--Full-Time--Paid-12-Weeks-_REQ-35336",
+    "sig": "acehardware|retail training curriculum development intern full time paid 12 weeks"
+  },
+  "https://jobs.lever.co/woven-by-toyota/043a9454-7fb3-47a2-8a46-c272d8948016": {
+    "title": "Research Scientist (World Models), Vision AI Platform (Internship)",
+    "url": "https://jobs.lever.co/woven-by-toyota/043a9454-7fb3-47a2-8a46-c272d8948016",
+    "sig": "wovenbytoyota|research scientist world models vision ai platform intern"
+  },
+  "https://go.vansh.nyc/280": {
+    "title": "Information Security Intern",
+    "url": "https://go.vansh.nyc/280",
+    "sig": "kontoorbrands|information security intern"
+  },
+  "https://snc.wd1.myworkdayjobs.com/snc_external_career_site/job/lone-tree-co/ai-intern--summer-2027-_r0031254": {
+    "title": "AI Intern",
+    "url": "https://snc.wd1.myworkdayjobs.com/snc_external_career_site/job/Lone-Tree-CO/AI-Intern--Summer-2027-_R0031254",
+    "sig": "sierranevada|ai intern"
   }
 }
