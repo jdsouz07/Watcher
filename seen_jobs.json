@@ -1616,7 +1616,7 @@
   "https://job-boards.greenhouse.io/scm/jobs/721888": {
     "title": "Developer Internship",
     "url": "https://job-boards.greenhouse.io/scm/jobs/721888",
-    "sig": "scm|developer intern"
+    "sig": "stevenscapitalmanagement|developer intern"
   },
   "https://job-boards.greenhouse.io/scm/jobs/721895": {
     "title": "Quantitative Research Analyst Internship",
@@ -2102,22 +2102,22 @@
   "https://www.tower-research.com/open-positions/?gh_jid=8138524": {
     "title": "Quantitative Developer Intern",
     "url": "https://www.tower-research.com/open-positions/?gh_jid=8138524",
-    "sig": "towerresearchcapital|quantitative developer intern"
+    "sig": "quanttowerresearch|quantitative developer intern"
   },
   "https://www.tower-research.com/open-positions/?gh_jid=7011493": {
     "title": "Quantitative Developer Intern",
     "url": "https://www.tower-research.com/open-positions/?gh_jid=7011493",
-    "sig": "towerresearchcapital|quantitative developer intern"
+    "sig": "quanttowerresearch|quantitative developer intern"
   },
   "https://www.tower-research.com/open-positions/?gh_jid=8044334": {
     "title": "Quantitative Developer Intern - Summer 2027",
     "url": "https://www.tower-research.com/open-positions/?gh_jid=8044334",
-    "sig": "towerresearchcapital|quantitative developer intern"
+    "sig": "quanttowerresearch|quantitative developer intern"
   },
   "https://www.tower-research.com/open-positions/?gh_jid=8024128": {
     "title": "Quantitative Trader/Researcher Intern - Summer 2027",
     "url": "https://www.tower-research.com/open-positions/?gh_jid=8024128",
-    "sig": "towerresearchcapital|quantitative trader researcher intern"
+    "sig": "quanttowerresearch|quantitative trader researcher intern"
   },
   "https://www.tower-research.com/open-positions/?gh_jid=8037860": {
     "title": "Quantitative Trader/Researcher Summer Internship 2027 ",
@@ -5239,7 +5239,8 @@
   },
   "https://job-boards.greenhouse.io/towerresearchcapital/jobs/8044334": {
     "title": "Quantitative Developer Intern (Summer 2027)",
-    "url": "https://job-boards.greenhouse.io/towerresearchcapital/jobs/8044334"
+    "url": "https://job-boards.greenhouse.io/towerresearchcapital/jobs/8044334",
+    "sig": "towerresearchcapital|quantitative developer intern"
   },
   "https://careers.twosigma.com/careers/jobdetail/new-york-new-york-united-states-quantitative-researcher-internship-2027-summer/13945": {
     "title": "Quantitative Researcher Intern",
@@ -7071,22 +7072,22 @@
   "https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8749947002": {
     "title": "2027 – Internship, Data Engineering",
     "url": "https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8749947002",
-    "sig": "quberesearchandtechnologies|intern data engineering"
+    "sig": "quantqubert|intern data engineering"
   },
   "https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8777855002": {
     "title": "2027 – Internship or Graduate, FPGA Engineering ",
     "url": "https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8777855002",
-    "sig": "quberesearchandtechnologies|intern or graduate fpga engineering"
+    "sig": "quantqubert|intern or graduate fpga engineering"
   },
   "https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8773447002": {
     "title": "2027 – Internship, Infrastructure Engineer ",
     "url": "https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8773447002",
-    "sig": "quberesearchandtechnologies|intern infrastructure engineer"
+    "sig": "quantqubert|intern infrastructure engineer"
   },
   "https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8749918002": {
     "title": "2027 – Internship, Infrastructure Engineering  ",
     "url": "https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8749918002",
-    "sig": "quberesearchandtechnologies|intern infrastructure engineering"
+    "sig": "quantqubert|intern infrastructure engineering"
   },
   "https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8742098002": {
     "title": "2027 – Internship or Graduate, FPGA Engineering",
@@ -7096,32 +7097,32 @@
   "https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8617401002": {
     "title": "2027 – Internship or Graduate, Software Engineer and Quantitative Developer",
     "url": "https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8617401002",
-    "sig": "quberesearchandtechnologies|intern or graduate software engineer and quantitative developer"
+    "sig": "quantqubert|intern or graduate software engineer and quantitative developer"
   },
   "https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8785833002": {
-    "title": "2027 - Internship, Quantitative Research and Trading",
+    "title": "Quantitative Research and Trading Intern",
     "url": "https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8785833002",
-    "sig": "quberesearchandtechnologies|intern quantitative research and trading"
+    "sig": "quberesearch|quantitative research and trading intern"
   },
   "https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8581570002": {
     "title": "2027 – Internship or Graduate, Quantitative Research and Trading ",
     "url": "https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8581570002",
-    "sig": "quberesearchandtechnologies|intern or graduate quantitative research and trading"
+    "sig": "quantqubert|intern or graduate quantitative research and trading"
   },
   "https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8749942002": {
     "title": "2027 - Internship, Security Engineer ",
     "url": "https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8749942002",
-    "sig": "quberesearchandtechnologies|intern security engineer"
+    "sig": "quantqubert|intern security engineer"
   },
   "https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8777760002": {
     "title": "2027 Internship – Security Engineer ",
     "url": "https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8777760002",
-    "sig": "quberesearchandtechnologies|intern security engineer"
+    "sig": "quantqubert|intern security engineer"
   },
   "https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8773084002": {
-    "title": "2027 - Internship, Software Engineering and Quantitative Development",
+    "title": "Software Engineering Intern - Quantitative Development",
     "url": "https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8773084002",
-    "sig": "quberesearchandtechnologies|intern software engineering and quantitative development"
+    "sig": "quberesearch|software engineering intern quantitative development"
   },
   "https://www.squarepoint-capital.com/open-opportunities?id=243853&gh_jid=243853": {
     "title": "Intern Quant Researcher",
@@ -9240,7 +9241,7 @@
   "https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8623972002": {
     "title": "2027 - Internship, Data Engineering",
     "url": "https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8623972002",
-    "sig": "quberesearchandtechnologies|intern data engineering"
+    "sig": "quantqubert|intern data engineering"
   },
   "pw::https://www.swissquant.com/careers/::#e3b0c44298fc1c14": {
     "title": "Page changed - check Quant SPA: swissQuant Group (may mean applications opened)",
@@ -24613,7 +24614,7 @@
   "https://www.tower-research.com/open-positions/?gh_jid=8212179": {
     "title": "Stagiaire en développement de logiciels (été 2027) / Software Developer Intern (Summer 2027)",
     "url": "https://www.tower-research.com/open-positions/?gh_jid=8212179",
-    "sig": "towerresearchcapital|stagiaire en d veloppement de logiciels t software developer intern"
+    "sig": "quanttowerresearch|stagiaire en d veloppement de logiciels t software developer intern"
   },
   "https://www.amazon.jobs/en/jobs/10552937/software-development-engineer-internship-summer-2027-usa": {
     "title": "Software Development Engineer Internship - Summer -2027 (USA)",
@@ -30164,9 +30165,9 @@
     "sig": "brunswick|data science intern"
   },
   "https://job-boards.greenhouse.io/voyagertechnologiesinc/jobs/4423330009": {
-    "title": "2027 Software Engineering Intern ",
+    "title": "Software Engineer Intern",
     "url": "https://job-boards.greenhouse.io/voyagertechnologiesinc/jobs/4423330009",
-    "sig": "voyagertechnologiesinc|software engineering intern"
+    "sig": "voyager|software engineer intern"
   },
   "https://job-boards.greenhouse.io/voyagertechnologiesinc/jobs/4423335009": {
     "title": "2027 Systems Engineering Intern ",
@@ -30241,9 +30242,9 @@
     "sig": "keenfinity|software engineering intern"
   },
   "https://job-boards.greenhouse.io/formlabsinternships/jobs/8223362": {
-    "title": "Print Pipeline Software Intern (Summer 2027)",
+    "title": "Print Pipeline Software Intern - Summer 2027",
     "url": "https://job-boards.greenhouse.io/formlabsinternships/jobs/8223362",
-    "sig": "formlabsinternships|print pipeline software intern"
+    "sig": "formlabs|print pipeline software intern"
   },
   "https://myhrabc.wd5.myworkdayjobs.com/en-us/global/job/conshohocken-pa/ai-intern_r2613670": {
     "title": "AI Intern",
@@ -32430,7 +32431,7 @@
         "since": "2026-10-01",
         "ats": "amazon",
         "ok": "2026-12-24",
-        "n": 516,
+        "n": 515,
         "nz": "2026-12-24"
       },
       "OpenAI": {
@@ -32438,7 +32439,7 @@
         "ats": "ashby",
         "token": "openai",
         "ok": "2026-12-24",
-        "n": 885,
+        "n": 884,
         "nz": "2026-12-24"
       },
       "Anthropic": {
@@ -32454,7 +32455,7 @@
         "ats": "greenhouse",
         "token": "databricks",
         "ok": "2026-12-24",
-        "n": 724,
+        "n": 721,
         "nz": "2026-12-24"
       },
       "Page: Microsoft Careers": {
@@ -32533,7 +32534,7 @@
         "ats": "greenhouse",
         "token": "flowtraders",
         "ok": "2026-12-24",
-        "n": 43,
+        "n": 42,
         "nz": "2026-12-24"
       },
       "IMC Trading": {
@@ -32541,14 +32542,14 @@
         "ats": "greenhouse",
         "token": "imc",
         "ok": "2026-12-24",
-        "n": 140,
+        "n": 141,
         "nz": "2026-12-24"
       },
       "AUTO-DISCOVER (all boards found in trackers)": {
         "since": "2026-10-01",
         "ats": "autodiscover",
         "ok": "2026-12-24",
-        "n": 68966,
+        "n": 62743,
         "nz": "2026-12-24"
       },
       "USAJOBS (NASA / DOE labs / NSA / federal research)": {
@@ -32575,21 +32576,21 @@
         "since": "2026-10-01",
         "ats": "github_json",
         "ok": "2026-12-24",
-        "n": 2550,
+        "n": 2554,
         "nz": "2026-12-24"
       },
       "Tracker: SimplifyJobs Summer2027 (Simplify + Pitt CSC)": {
         "since": "2026-10-01",
         "ats": "github_json",
         "ok": "2026-12-24",
-        "n": 2260,
+        "n": 2274,
         "nz": "2026-12-24"
       },
       "Tracker: NUFT Quant (auto-discovers open boards)": {
         "since": "2026-10-01",
         "ats": "nuft",
         "ok": "2026-12-24",
-        "n": 111,
+        "n": 5,
         "nz": "2026-12-24"
       },
       "Startup: YC events": {
@@ -32611,7 +32612,9 @@
         "token": "davinciderivatives",
         "ok": "2026-12-24",
         "n": 22,
-        "nz": "2026-12-24"
+        "nz": "2026-12-24",
+        "err": "429 Client Error: Too Many Requests for url: https://boards-api.greenhouse.io/v1/boards/davinciderivatives/jobs?content=true",
+        "ef": "2026-12-24"
       },
       "Bessemer Fellows (relaunch detector)": {
         "since": "2026-10-01",
@@ -32647,7 +32650,9 @@
         "token": "3redpartners",
         "ok": "2026-12-24",
         "n": 5,
-        "nz": "2026-12-24"
+        "nz": "2026-12-24",
+        "err": "429 Client Error: Too Many Requests for url: https://boards-api.greenhouse.io/v1/boards/3redpartners/jobs?content=true",
+        "ef": "2026-12-24"
       },
       "Quant: AQR": {
         "since": "2026-10-01",
@@ -32655,7 +32660,9 @@
         "token": "aqr",
         "ok": "2026-12-24",
         "n": 43,
-        "nz": "2026-12-24"
+        "nz": "2026-12-24",
+        "err": "429 Client Error: Too Many Requests for url: https://boards-api.greenhouse.io/v1/boards/aqr/jobs?content=true",
+        "ef": "2026-12-24"
       },
       "Quant: Belvedere Trading": {
         "since": "2026-10-01",
@@ -32663,7 +32670,9 @@
         "token": "belvederetrading",
         "ok": "2026-12-24",
         "n": 9,
-        "nz": "2026-12-24"
+        "nz": "2026-12-24",
+        "err": "HTTPSConnectionPool(host='api.lever.co', port=443): Read timed out. (read timeout=15)",
+        "ef": "2026-12-24"
       },
       "Quant: Chicago Trading (CTC)": {
         "since": "2026-10-01",
@@ -32758,7 +32767,7 @@
         "ats": "greenhouse",
         "token": "mangroup",
         "ok": "2026-12-24",
-        "n": 54,
+        "n": 55,
         "nz": "2026-12-24"
       },
       "Quant: Marshall Wace": {
@@ -32805,7 +32814,7 @@
         "ats": "greenhouse",
         "token": "quberesearchandtechnologies",
         "ok": "2026-12-24",
-        "n": 205,
+        "n": 204,
         "nz": "2026-12-24"
       },
       "Quant: Schonfeld": {
@@ -33123,7 +33132,7 @@
         "ats": "greenhouse",
         "token": "scaleai",
         "ok": "2026-12-24",
-        "n": 146,
+        "n": 145,
         "nz": "2026-12-24"
       },
       "Quant/Tech: Anyscale": {
@@ -33139,7 +33148,7 @@
         "ats": "greenhouse",
         "token": "brex",
         "ok": "2026-12-24",
-        "n": 278,
+        "n": 282,
         "nz": "2026-12-24"
       },
       "Quant/Tech: Cohere": {
@@ -33250,7 +33259,9 @@
         "token": "headlandstechnologiesllc",
         "ok": "2026-12-24",
         "n": 8,
-        "nz": "2026-12-24"
+        "nz": "2026-12-24",
+        "err": "429 Client Error: Too Many Requests for url: https://boards-api.greenhouse.io/v1/boards/headlandstechnologiesllc/jobs?content=true",
+        "ef": "2026-12-24"
       },
       "Quant: Maven Securities": {
         "since": "2026-10-01",
@@ -33258,7 +33269,9 @@
         "token": "mavensecuritiesholdingltd",
         "ok": "2026-12-24",
         "n": 35,
-        "nz": "2026-12-24"
+        "nz": "2026-12-24",
+        "err": "429 Client Error: Too Many Requests for url: https://boards-api.greenhouse.io/v1/boards/mavensecuritiesholdingltd/jobs?content=true",
+        "ef": "2026-12-24"
       },
       "Quant: Eagle Seven": {
         "since": "2026-10-01",
@@ -33274,7 +33287,9 @@
         "token": "xantium",
         "ok": "2026-12-24",
         "n": 9,
-        "nz": "2026-12-24"
+        "nz": "2026-12-24",
+        "err": "429 Client Error: Too Many Requests for url: https://boards-api.greenhouse.io/v1/boards/xantium/jobs?content=true",
+        "ef": "2026-12-24"
       },
       "Quant: Seven Research": {
         "since": "2026-10-01",
@@ -33282,7 +33297,9 @@
         "token": "sevenresearch",
         "ok": "2026-12-24",
         "n": 14,
-        "nz": "2026-12-24"
+        "nz": "2026-12-24",
+        "err": "429 Client Error: Too Many Requests for url: https://boards-api.greenhouse.io/v1/boards/sevenresearch/jobs?content=true",
+        "ef": "2026-12-24"
       },
       "Quant: Bracebridge Capital": {
         "since": "2026-10-01",
@@ -33290,7 +33307,9 @@
         "token": "bracebridgecapital",
         "ok": "2026-12-24",
         "n": 1,
-        "nz": "2026-12-24"
+        "nz": "2026-12-24",
+        "err": "429 Client Error: Too Many Requests for url: https://boards-api.greenhouse.io/v1/boards/bracebridgecapital/jobs?content=true",
+        "ef": "2026-12-24"
       },
       "Quant: Numerai": {
         "since": "2026-10-01",
@@ -33312,7 +33331,9 @@
         "token": "tanius",
         "ok": "2026-12-24",
         "n": 8,
-        "nz": "2026-12-24"
+        "nz": "2026-12-24",
+        "err": "429 Client Error: Too Many Requests for url: https://boards-api.greenhouse.io/v1/boards/tanius/jobs?content=true",
+        "ef": "2026-12-24"
       },
       "Quant: tastytrade (IG US)": {
         "since": "2026-10-01",
@@ -33320,7 +33341,9 @@
         "token": "tastytrade",
         "ok": "2026-12-24",
         "n": 17,
-        "nz": "2026-12-24"
+        "nz": "2026-12-24",
+        "err": "429 Client Error: Too Many Requests for url: https://boards-api.greenhouse.io/v1/boards/tastytrade/jobs?content=true",
+        "ef": "2026-12-24"
       },
       "Quant: Gelber Group (Handshake board)": {
         "since": "2026-10-01",
@@ -33328,7 +33351,9 @@
         "token": "gelberhandshake",
         "ok": "2026-12-24",
         "n": 0,
-        "nz": "2026-12-07"
+        "nz": "2026-12-07",
+        "err": "429 Client Error: Too Many Requests for url: https://boards-api.greenhouse.io/v1/boards/gelberhandshake/jobs?content=true",
+        "ef": "2026-12-24"
       },
       "Quant: Quadrature Capital": {
         "since": "2026-10-01",
@@ -33336,7 +33361,9 @@
         "token": "quadraturecapital",
         "ok": "2026-12-24",
         "n": 2,
-        "nz": "2026-12-24"
+        "nz": "2026-12-24",
+        "err": "429 Client Error: Too Many Requests for url: https://boards-api.greenhouse.io/v1/boards/quadraturecapital/jobs?content=true",
+        "ef": "2026-12-24"
       },
       "Quant: Capula Investment Management": {
         "since": "2026-10-01",
@@ -33353,7 +33380,7 @@
         "ok": "2026-10-24",
         "n": 7,
         "nz": "2026-10-24",
-        "err": "404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/bluecrestcapitalmanagement/jobs?content=true",
+        "err": "429 Client Error: Too Many Requests for url: https://boards-api.greenhouse.io/v1/boards/bluecrestcapitalmanagement/jobs?content=true",
         "ef": "2026-10-24"
       },
       "Quant: Capital Fund Management (CFM)": {
@@ -33362,14 +33389,18 @@
         "token": "cfm",
         "ok": "2026-12-24",
         "n": 9,
-        "nz": "2026-12-24"
+        "nz": "2026-12-24",
+        "err": "429 Client Error: Too Many Requests for url: https://boards-api.greenhouse.io/v1/boards/cfm/jobs?content=true",
+        "ef": "2026-12-24"
       },
       "Quant: OxFORD Asset Management": {
         "since": "2026-10-01",
         "ats": "greenhouse",
         "token": "oxam",
         "ok": "2026-12-24",
-        "n": 0
+        "n": 0,
+        "err": "429 Client Error: Too Many Requests for url: https://boards-api.greenhouse.io/v1/boards/oxam/jobs?content=true",
+        "ef": "2026-12-24"
       },
       "Quant: Smarkets": {
         "since": "2026-10-01",
@@ -33393,7 +33424,9 @@
         "token": "gsrmarkets",
         "ok": "2026-12-24",
         "n": 8,
-        "nz": "2026-12-24"
+        "nz": "2026-12-24",
+        "err": "429 Client Error: Too Many Requests for url: https://boards-api.greenhouse.io/v1/boards/gsrmarkets/jobs?content=true",
+        "ef": "2026-12-24"
       },
       "Quant: Maverick Derivatives": {
         "since": "2026-10-01",
@@ -33401,7 +33434,9 @@
         "token": "maverickderivatives",
         "ok": "2026-12-24",
         "n": 3,
-        "nz": "2026-12-24"
+        "nz": "2026-12-24",
+        "err": "429 Client Error: Too Many Requests for url: https://boards-api.greenhouse.io/v1/boards/maverickderivatives/jobs?content=true",
+        "ef": "2026-12-24"
       },
       "Quant: Tibra Capital": {
         "since": "2026-10-01",
@@ -33424,7 +33459,9 @@
         "token": "falconx",
         "ok": "2026-12-24",
         "n": 17,
-        "nz": "2026-12-24"
+        "nz": "2026-12-24",
+        "err": "429 Client Error: Too Many Requests for url: https://boards-api.greenhouse.io/v1/boards/falconx/jobs?content=true",
+        "ef": "2026-12-24"
       },
       "Quant: Anchorage Digital": {
         "since": "2026-10-01",
@@ -33440,7 +33477,9 @@
         "token": "aurosglobal",
         "ok": "2026-12-24",
         "n": 3,
-        "nz": "2026-12-24"
+        "nz": "2026-12-24",
+        "err": "429 Client Error: Too Many Requests for url: https://boards-api.greenhouse.io/v1/boards/aurosglobal/jobs?content=true",
+        "ef": "2026-12-24"
       },
       "Quant: Talos": {
         "since": "2026-10-01",
@@ -33456,7 +33495,9 @@
         "token": "gemini",
         "ok": "2026-12-24",
         "n": 5,
-        "nz": "2026-12-24"
+        "nz": "2026-12-24",
+        "err": "429 Client Error: Too Many Requests for url: https://boards-api.greenhouse.io/v1/boards/gemini/jobs?content=true",
+        "ef": "2026-12-24"
       },
       "Quant: Polymarket": {
         "since": "2026-10-01",
@@ -33480,7 +33521,9 @@
         "token": "grayscaleinvestments",
         "ok": "2026-12-24",
         "n": 4,
-        "nz": "2026-12-24"
+        "nz": "2026-12-24",
+        "err": "429 Client Error: Too Many Requests for url: https://boards-api.greenhouse.io/v1/boards/grayscaleinvestments/jobs?content=true",
+        "ef": "2026-12-24"
       },
       "Quant: Uniswap Labs": {
         "since": "2026-10-01",
@@ -33496,7 +33539,9 @@
         "token": "engineersgate",
         "ok": "2026-12-24",
         "n": 7,
-        "nz": "2026-12-24"
+        "nz": "2026-12-24",
+        "err": "429 Client Error: Too Many Requests for url: https://boards-api.greenhouse.io/v1/boards/engineersgate/jobs?content=true",
+        "ef": "2026-12-24"
       },
       "Quant: Capstone Investment Advisors": {
         "since": "2026-10-01",
@@ -33504,7 +33549,9 @@
         "token": "capstoneinvestmentadvisors",
         "ok": "2026-12-24",
         "n": 7,
-        "nz": "2026-12-24"
+        "nz": "2026-12-24",
+        "err": "429 Client Error: Too Many Requests for url: https://boards-api.greenhouse.io/v1/boards/capstoneinvestmentadvisors/jobs?content=true",
+        "ef": "2026-12-24"
       },
       "Quant: Graham Capital Management": {
         "since": "2026-10-01",
@@ -33512,7 +33559,9 @@
         "token": "grahamcapitalmanagement",
         "ok": "2026-12-24",
         "n": 13,
-        "nz": "2026-12-24"
+        "nz": "2026-12-24",
+        "err": "429 Client Error: Too Many Requests for url: https://boards-api.greenhouse.io/v1/boards/grahamcapitalmanagement/jobs?content=true",
+        "ef": "2026-12-24"
       },
       "Quant: Quantbot Technologies": {
         "since": "2026-10-01",
@@ -33520,7 +33569,9 @@
         "token": "quantbot-technologies",
         "ok": "2026-12-24",
         "n": 1,
-        "nz": "2026-12-24"
+        "nz": "2026-12-24",
+        "err": "429 Client Error: Too Many Requests for url: https://boards-api.greenhouse.io/v1/boards/quantbot-technologies/jobs?content=true",
+        "ef": "2026-12-24"
       },
       "Quant: TGS Management": {
         "since": "2026-10-01",
@@ -33543,7 +33594,9 @@
         "token": "engelhart",
         "ok": "2026-12-24",
         "n": 5,
-        "nz": "2026-12-24"
+        "nz": "2026-12-24",
+        "err": "429 Client Error: Too Many Requests for url: https://boards-api.greenhouse.io/v1/boards/engelhart/jobs?content=true",
+        "ef": "2026-12-24"
       },
       "Quant: Gridmatic": {
         "since": "2026-10-01",
@@ -33551,7 +33604,9 @@
         "token": "gridmaticinc",
         "ok": "2026-12-24",
         "n": 10,
-        "nz": "2026-12-24"
+        "nz": "2026-12-24",
+        "err": "429 Client Error: Too Many Requests for url: https://boards-api.greenhouse.io/v1/boards/gridmaticinc/jobs?content=true",
+        "ef": "2026-12-24"
       },
       "Quant: Spearmint Energy": {
         "since": "2026-10-01",
@@ -33559,7 +33614,9 @@
         "token": "spearmintenergy",
         "ok": "2026-12-24",
         "n": 0,
-        "nz": "2026-10-26"
+        "nz": "2026-10-26",
+        "err": "429 Client Error: Too Many Requests for url: https://boards-api.greenhouse.io/v1/boards/spearmintenergy/jobs?content=true",
+        "ef": "2026-12-24"
       },
       "Quant: Tyba Energy": {
         "since": "2026-10-01",
@@ -33583,7 +33640,9 @@
         "token": "modoenergy",
         "ok": "2026-12-24",
         "n": 7,
-        "nz": "2026-12-24"
+        "nz": "2026-12-24",
+        "err": "429 Client Error: Too Many Requests for url: https://boards-api.greenhouse.io/v1/boards/modoenergy/jobs?content=true",
+        "ef": "2026-12-24"
       },
       "Quant: Yes Energy": {
         "since": "2026-10-01",
@@ -33591,7 +33650,9 @@
         "token": "yesenergy",
         "ok": "2026-12-24",
         "n": 10,
-        "nz": "2026-12-24"
+        "nz": "2026-12-24",
+        "err": "429 Client Error: Too Many Requests for url: https://boards-api.greenhouse.io/v1/boards/yesenergy/jobs?content=true",
+        "ef": "2026-12-24"
       },
       "Quant: Amperon": {
         "since": "2026-10-01",
@@ -33599,7 +33660,9 @@
         "token": "amperon",
         "ok": "2026-12-24",
         "n": 1,
-        "nz": "2026-12-24"
+        "nz": "2026-12-24",
+        "err": "429 Client Error: Too Many Requests for url: https://boards-api.greenhouse.io/v1/boards/amperon/jobs?content=true",
+        "ef": "2026-12-24"
       },
       "Quant: Kpler": {
         "since": "2026-10-01",
@@ -33623,14 +33686,18 @@
         "token": "trillium",
         "ok": "2026-12-24",
         "n": 9,
-        "nz": "2026-12-24"
+        "nz": "2026-12-24",
+        "err": "429 Client Error: Too Many Requests for url: https://boards-api.greenhouse.io/v1/boards/trillium/jobs?content=true",
+        "ef": "2026-12-24"
       },
       "Quant: Laurion Capital Management": {
         "since": "2026-10-01",
         "ats": "greenhouse",
         "token": "laurioncapitalmanagement",
         "ok": "2026-12-24",
-        "n": 0
+        "n": 0,
+        "err": "429 Client Error: Too Many Requests for url: https://boards-api.greenhouse.io/v1/boards/laurioncapitalmanagement/jobs?content=true",
+        "ef": "2026-12-24"
       },
       "Quant: Clear Street": {
         "since": "2026-10-01",
@@ -33638,7 +33705,9 @@
         "token": "clearstreet",
         "ok": "2026-12-24",
         "n": 28,
-        "nz": "2026-12-24"
+        "nz": "2026-12-24",
+        "err": "429 Client Error: Too Many Requests for url: https://boards-api.greenhouse.io/v1/boards/clearstreet/jobs?content=true",
+        "ef": "2026-12-24"
       },
       "Quant: Chimera Securities": {
         "since": "2026-10-01",
@@ -33654,7 +33723,9 @@
         "token": "gardacp",
         "ok": "2026-12-24",
         "n": 6,
-        "nz": "2026-12-24"
+        "nz": "2026-12-24",
+        "err": "429 Client Error: Too Many Requests for url: https://boards-api.greenhouse.io/v1/boards/gardacp/jobs?content=true",
+        "ef": "2026-12-24"
       },
       "Quant: Symmetry Investments": {
         "since": "2026-10-01",
@@ -33669,7 +33740,9 @@
         "token": "crabel",
         "ok": "2026-12-24",
         "n": 1,
-        "nz": "2026-12-24"
+        "nz": "2026-12-24",
+        "err": "429 Client Error: Too Many Requests for url: https://boards-api.greenhouse.io/v1/boards/crabel/jobs?content=true",
+        "ef": "2026-12-24"
       },
       "Quant: Databento": {
         "since": "2026-10-01",
@@ -33677,7 +33750,9 @@
         "token": "databento",
         "ok": "2026-12-24",
         "n": 22,
-        "nz": "2026-12-24"
+        "nz": "2026-12-24",
+        "err": "429 Client Error: Too Many Requests for url: https://boards-api.greenhouse.io/v1/boards/databento/jobs?content=true",
+        "ef": "2026-12-24"
       },
       "Quant: IEX Group": {
         "since": "2026-10-01",
@@ -33685,7 +33760,9 @@
         "token": "iex",
         "ok": "2026-12-24",
         "n": 8,
-        "nz": "2026-12-24"
+        "nz": "2026-12-24",
+        "err": "429 Client Error: Too Many Requests for url: https://boards-api.greenhouse.io/v1/boards/iex/jobs?content=true",
+        "ef": "2026-12-24"
       },
       "Quant: MEMX": {
         "since": "2026-10-01",
@@ -33693,7 +33770,9 @@
         "token": "memx",
         "ok": "2026-12-24",
         "n": 5,
-        "nz": "2026-12-24"
+        "nz": "2026-12-24",
+        "err": "429 Client Error: Too Many Requests for url: https://boards-api.greenhouse.io/v1/boards/memx/jobs?content=true",
+        "ef": "2026-12-24"
       },
       "Quant: DriveWealth": {
         "since": "2026-10-01",
@@ -33702,7 +33781,7 @@
         "ok": "2026-12-10",
         "n": 29,
         "nz": "2026-12-10",
-        "err": "404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/drivewealth/jobs?content=true",
+        "err": "429 Client Error: Too Many Requests for url: https://boards-api.greenhouse.io/v1/boards/drivewealth/jobs?content=true",
         "ef": "2026-12-10"
       },
       "Quant: Alpaca": {
@@ -33711,7 +33790,9 @@
         "token": "alpaca",
         "ok": "2026-12-24",
         "n": 73,
-        "nz": "2026-12-24"
+        "nz": "2026-12-24",
+        "err": "429 Client Error: Too Many Requests for url: https://boards-api.greenhouse.io/v1/boards/alpaca/jobs?content=true",
+        "ef": "2026-12-24"
       },
       "Quant: Trumid": {
         "since": "2026-10-01",
@@ -33719,7 +33800,9 @@
         "token": "trumid",
         "ok": "2026-12-24",
         "n": 0,
-        "nz": "2026-11-12"
+        "nz": "2026-11-12",
+        "err": "429 Client Error: Too Many Requests for url: https://boards-api.greenhouse.io/v1/boards/trumid/jobs?content=true",
+        "ef": "2026-12-24"
       },
       "Quant: BMLL Technologies": {
         "since": "2026-10-01",
@@ -33735,7 +33818,9 @@
         "token": "picoquantitativetrading",
         "ok": "2026-12-24",
         "n": 36,
-        "nz": "2026-12-24"
+        "nz": "2026-12-24",
+        "err": "429 Client Error: Too Many Requests for url: https://boards-api.greenhouse.io/v1/boards/picoquantitativetrading/jobs?content=true",
+        "ef": "2026-12-24"
       },
       "Quant: OneChronos": {
         "since": "2026-10-01",
@@ -33818,7 +33903,9 @@
         "ats": "pagewatch",
         "ok": "2026-12-24",
         "n": 1,
-        "nz": "2026-12-24"
+        "nz": "2026-12-24",
+        "err": "403 Client Error: Forbidden for url: https://www.archelon-group.com/",
+        "ef": "2026-12-24"
       },
       "Quant SPA: Bluefin Capital Management": {
         "since": "2026-10-01",
@@ -33881,7 +33968,9 @@
         "ats": "pagewatch",
         "ok": "2026-12-24",
         "n": 1,
-        "nz": "2026-12-24"
+        "nz": "2026-12-24",
+        "err": "403 Client Error: Forbidden for url: https://www.fulcrumasset.com/",
+        "ef": "2026-12-24"
       },
       "Quant SPA: Flowdesk": {
         "since": "2026-10-01",
@@ -33907,18 +33996,18 @@
       "Quant SPA: swissQuant Group": {
         "since": "2026-10-01",
         "ats": "pagewatch",
-        "ok": "2026-12-23",
+        "ok": "2026-12-24",
         "n": 1,
-        "nz": "2026-12-23",
-        "err": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
-        "ef": "2026-12-24"
+        "nz": "2026-12-24"
       },
       "Quant SPA: All Options": {
         "since": "2026-10-01",
         "ats": "pagewatch",
         "ok": "2026-12-24",
         "n": 1,
-        "nz": "2026-12-24"
+        "nz": "2026-12-24",
+        "err": "HTTPSConnectionPool(host='www.alloptions-international.com', port=443): Max retries exceeded with url: /careers/ (Caused by NewConnectionErr",
+        "ef": "2026-12-24"
       },
       "Quant SPA: WEBB Traders": {
         "since": "2026-10-01",
@@ -33930,11 +34019,9 @@
       "Quant SPA: Deep Blue Capital": {
         "since": "2026-10-01",
         "ats": "pagewatch",
-        "ok": "2026-12-23",
+        "ok": "2026-12-24",
         "n": 1,
-        "nz": "2026-12-23",
-        "err": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
-        "ef": "2026-12-24"
+        "nz": "2026-12-24"
       },
       "Quant SPA: Nyenburgh": {
         "since": "2026-10-01",
@@ -34051,11 +34138,9 @@
       "Quant SPA: Qube Research & Technologies": {
         "since": "2026-10-01",
         "ats": "pagewatch",
-        "ok": "2026-12-23",
+        "ok": "2026-12-24",
         "n": 1,
-        "nz": "2026-12-23",
-        "err": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
-        "ef": "2026-12-24"
+        "nz": "2026-12-24"
       },
       "Quant SPA: DC Energy": {
         "since": "2026-10-01",
@@ -34172,7 +34257,9 @@
         "ats": "pagewatch",
         "ok": "2026-12-24",
         "n": 1,
-        "nz": "2026-12-24"
+        "nz": "2026-12-24",
+        "err": "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))",
+        "ef": "2026-12-24"
       },
       "Quant SPA: HC Tech (HC Technologies)": {
         "since": "2026-10-01",
@@ -34522,7 +34609,9 @@
         "ats": "pagewatch",
         "ok": "2026-12-24",
         "n": 1,
-        "nz": "2026-12-24"
+        "nz": "2026-12-24",
+        "err": "403 Client Error: Forbidden for url: https://weareadaptive.com/careers/",
+        "ef": "2026-12-24"
       },
       "Quant SPA: Beacon Platform": {
         "since": "2026-10-01",
@@ -34602,11 +34691,9 @@
       "Quant SPA: TS Imagine": {
         "since": "2026-10-01",
         "ats": "pagewatch",
-        "ok": "2026-12-23",
+        "ok": "2026-12-24",
         "n": 1,
-        "nz": "2026-12-23",
-        "err": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
-        "ef": "2026-12-24"
+        "nz": "2026-12-24"
       },
       "Quant SPA: FlexTrade Systems": {
         "since": "2026-10-01",
@@ -34633,7 +34720,9 @@
         "ats": "pagewatch",
         "ok": "2026-12-24",
         "n": 1,
-        "nz": "2026-12-24"
+        "nz": "2026-12-24",
+        "err": "403 Client Error: Forbidden for url: https://www.genevatrading.com/careers-open-positions/",
+        "ef": "2026-12-24"
       },
       "Cyber: Cloudflare": {
         "since": "2026-10-01",
@@ -34648,7 +34737,7 @@
         "ats": "greenhouse",
         "token": "datadog",
         "ok": "2026-12-24",
-        "n": 379,
+        "n": 378,
         "nz": "2026-12-24"
       },
       "Startup: Figma": {
@@ -34672,7 +34761,7 @@
         "ats": "greenhouse",
         "token": "stripe",
         "ok": "2026-12-24",
-        "n": 725,
+        "n": 724,
         "nz": "2026-12-24"
       },
       "Startup: Mercury": {
@@ -34720,7 +34809,7 @@
         "ats": "ashby",
         "token": "elevenlabs",
         "ok": "2026-12-24",
-        "n": 70,
+        "n": 69,
         "nz": "2026-12-24"
       },
       "Startup: Harvey": {
@@ -35012,7 +35101,9 @@
         "ats": "pagewatch",
         "ok": "2026-12-24",
         "n": 1,
-        "nz": "2026-12-24"
+        "nz": "2026-12-24",
+        "err": "403 Client Error: Forbidden for url: https://princint.ai/",
+        "ef": "2026-12-24"
       },
       "Safety: LASR Labs": {
         "since": "2026-11-19",
@@ -35772,9 +35863,9 @@
     "sig": "primient|iproof bioeconomy development intern"
   },
   "https://job-boards.eu.greenhouse.io/cambridgeconsultantslimited/jobs/4988184101": {
-    "title": "Cloud Software Engineering Internship (2027 start)",
+    "title": "Cloud Software Engineer Intern",
     "url": "https://job-boards.eu.greenhouse.io/cambridgeconsultantslimited/jobs/4988184101",
-    "sig": "cambridgeconsultantslimited|cloud software engineering intern start"
+    "sig": "cambridgeconsultants|cloud software engineer intern"
   },
   "https://job-boards.eu.greenhouse.io/cambridgeconsultantslimited/jobs/4989420101": {
     "title": "Electronics Systems Engineering Internship - Summer Placement (2027 start) ",
@@ -38928,7 +39019,7 @@
   },
   "https://modmed.wd501.myworkdayjobs.com/en-us/modmed12/job/boca-raton-fl/software-engineering-intern_r5148": {
     "title": "Software Engineering Intern",
-    "url": "https://modmed.wd501.myworkdayjobs.com/en-US/ModMed12/job/Boca-Raton-FL/Software-Engineering-Intern_R5148",
+    "url": "https://modmed.wd501.myworkdayjobs.com/en-US/modmed12/job/Boca-Raton-FL/Software-Engineering-Intern_R5148",
     "sig": "modmed|software engineering intern"
   },
   "https://jobs.lever.co/genbio/7d0b5764-48ce-4d06-93d2-431742d35604": {
@@ -43237,7 +43328,7 @@
   "https://www.tower-research.com/open-positions/?gh_jid=7077280": {
     "title": "Stagiaire en machine learning / Machine Learning Intern",
     "url": "https://www.tower-research.com/open-positions/?gh_jid=7077280",
-    "sig": "towerresearchcapital|stagiaire en machine learning machine learning intern"
+    "sig": "quanttowerresearch|stagiaire en machine learning machine learning intern"
   },
   "https://studentopportunities-lutron.icims.com/jobs/5363/summer-2027---embedded-software-engineering-intern---lehigh-valley%2c-pa/job": {
     "title": "Summer 2027 - Embedded Software Engineering Intern - Lehigh Valley - PA",
@@ -43685,9 +43776,9 @@
     "sig": "guardianlife|guardian mba intern corporate development"
   },
   "https://job-boards.greenhouse.io/aidashinc/jobs/4436057009": {
-    "title": "Software Engineering Intern, Backend",
+    "title": "Software Engineering Intern - Backend",
     "url": "https://job-boards.greenhouse.io/aidashinc/jobs/4436057009",
-    "sig": "aidashinc|software engineering intern backend"
+    "sig": "aidash|software engineering intern backend"
   },
   "https://hilbgroup.wd5.myworkdayjobs.com/en-us/hg-careers/job/hunt-valley-md/benefits-analytics-intern_jr100866": {
     "title": "Benefits Analytics Intern",
@@ -50048,9 +50139,9 @@
     "sig": "lawrencelivermorenationallaboratory|power systems undergraduate intern cyber and critical infrastructure"
   },
   "https://go.vansh.nyc/gk": {
-    "title": "Software Engineering Intern, Backend",
-    "url": "https://go.vansh.nyc/gk",
-    "sig": "aidash|software engineering intern backend"
+    "title": "Software Engineer Intern",
+    "url": "https://go.vansh.nyc/Gk",
+    "sig": "danaher|software engineer intern"
   },
   "https://go.vansh.nyc/gm": {
     "title": "ASIC Engineer Intern",
@@ -55393,7 +55484,7 @@
   "https://job-boards.greenhouse.io/internrecruiting/jobs/8310712": {
     "title": "Cloud Engineer Co-op",
     "url": "https://job-boards.greenhouse.io/internrecruiting/jobs/8310712",
-    "sig": "internrecruiting|cloud engineer coop"
+    "sig": "vestmark|cloud engineer coop"
   },
   "https://faithtechnologies.wd1.myworkdayjobs.com/en-us/fti/job/wi---menasha/project-controls-intern_r12380-1": {
     "title": "Project Controls Intern",
@@ -55786,9 +55877,9 @@
     "sig": "c3ascend|software engineer intern"
   },
   "https://job-boards.greenhouse.io/stratolaunch/jobs/5467824008": {
-    "title": "Manufacturing (Systems) Engineering Intern Summer 2027",
+    "title": "Manufacturing Systems & Data Intern - Systems",
     "url": "https://job-boards.greenhouse.io/stratolaunch/jobs/5467824008",
-    "sig": "stratolaunch|manufacturing systems engineering intern"
+    "sig": "stratolaunch|manufacturing systems data intern systems"
   },
   "https://job-boards.greenhouse.io/stratolaunch/jobs/5466978008": {
     "title": "Security Intern- Summer 2027",
@@ -57097,9 +57188,9 @@
     "sig": "l3harris|software engineering intern"
   },
   "https://go.vansh.nyc/17s": {
-    "title": "Machine Learning MLOps Intern, Global SRE",
-    "url": "https://go.vansh.nyc/17S",
-    "sig": "tiktok|machine learning mlops intern global sre"
+    "title": "Quantitative Research Analyst Intern",
+    "url": "https://go.vansh.nyc/17s",
+    "sig": "scm|quantitative research analyst intern"
   },
   "https://go.vansh.nyc/17w": {
     "title": "Forward Deployed Engineer Intern",
@@ -57807,14 +57898,14 @@
     "sig": "bertelsmannjobs|intern learning development"
   },
   "https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8926633002": {
-    "title": "2027 - Internship, Business Data Analytics ",
+    "title": "Business Data Analytics Intern",
     "url": "https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8926633002",
-    "sig": "quberesearchandtechnologies|intern business data analytics"
+    "sig": "quberesearch|business data analytics intern"
   },
   "https://job-boards.eu.greenhouse.io/cambridgeconsultantslimited/jobs/4995820101": {
-    "title": "AI Engineering Internship (2027 start)",
+    "title": "AI Engineer Intern",
     "url": "https://job-boards.eu.greenhouse.io/cambridgeconsultantslimited/jobs/4995820101",
-    "sig": "cambridgeconsultantslimited|ai engineering intern start"
+    "sig": "cambridgeconsultants|ai engineer intern"
   },
   "https://job-boards.greenhouse.io/paretocaptiveservicesllc/jobs/4725326006": {
     "title": "Analytics Summer Intern",
@@ -61655,7 +61746,7 @@
   "https://job-boards.greenhouse.io/galaxydigitalservices/jobs/6250002004": {
     "title": "2027 Digital Infrastructure Intern - NYC",
     "url": "https://job-boards.greenhouse.io/galaxydigitalservices/jobs/6250002004",
-    "sig": "galaxydigitalservices|digital infrastructure intern nyc"
+    "sig": "quanttechgalaxy|digital infrastructure intern nyc"
   },
   "https://thermofisher.wd5.myworkdayjobs.com/en-us/thermofishercareers/job/eindhoven-netherlands/intern---autonomous-lab-concept-development-for-an-electron-microscope_r-01374130": {
     "title": "Intern - Autonomous Lab Concept Development for an Electron Microscope",
@@ -61934,7 +62025,7 @@
   "https://job-boards.greenhouse.io/galaxydigitalservices/jobs/6250004004": {
     "title": "2027 Research Intern - NYC",
     "url": "https://job-boards.greenhouse.io/galaxydigitalservices/jobs/6250004004",
-    "sig": "galaxydigitalservices|research intern nyc"
+    "sig": "quanttechgalaxy|research intern nyc"
   },
   "https://spgi.wd5.myworkdayjobs.com/en-us/spgi_careers/job/toronto-can/summer-intern--financial-risk-analytics-product_332618-2": {
     "title": "Summer intern, Financial Risk Analytics Product",
@@ -64189,7 +64280,7 @@
   "https://job-boards.greenhouse.io/gsacapital/jobs/8570661002": {
     "title": "Quantitative Researcher - Intern",
     "url": "https://job-boards.greenhouse.io/gsacapital/jobs/8570661002",
-    "sig": "gsacapital|quantitative researcher intern"
+    "sig": "quantgsacapital|quantitative researcher intern"
   },
   "https://jobs.ashbyhq.com/sonio/94fca962-f9d3-4200-96eb-69c991801267": {
     "title": "Data Science Internship",
@@ -64762,19 +64853,19 @@
     "sig": "tri|robotics intern human aware interactions and learning"
   },
   "https://job-boards.greenhouse.io/addepar1/jobs/8927543002": {
-    "title": "AI Engineering Intern - Summer 2027",
+    "title": "AI Engineer Intern",
     "url": "https://job-boards.greenhouse.io/addepar1/jobs/8927543002",
-    "sig": "addepar1|ai engineering intern"
+    "sig": "addepar|ai engineer intern"
   },
   "https://job-boards.greenhouse.io/addepar1/jobs/8910327002": {
-    "title": "Data Engineering Intern - Summer 2027",
+    "title": "Data Engineer Intern",
     "url": "https://job-boards.greenhouse.io/addepar1/jobs/8910327002",
-    "sig": "addepar1|data engineering intern"
+    "sig": "addepar|data engineer intern"
   },
   "https://job-boards.greenhouse.io/addepar1/jobs/8927531002": {
     "title": "Software Engineering Intern - Summer 2027",
     "url": "https://job-boards.greenhouse.io/addepar1/jobs/8927531002",
-    "sig": "addepar1|software engineering intern"
+    "sig": "addepar|software engineering intern"
   },
   "https://apply.workable.com/j/9d7e69054e": {
     "title": "AI Product Intern",
@@ -66000,9 +66091,9 @@
     "sig": "samsungsemiconductor|llm inference acceleration architecture intern moe attention ffn disaggregation"
   },
   "https://go.vansh.nyc/1w0": {
-    "title": "Associate Detection Engineering Intern",
-    "url": "https://go.vansh.nyc/1w0",
-    "sig": "servicenow|associate detection engineering intern"
+    "title": "AI Engineering Intern",
+    "url": "https://go.vansh.nyc/1W0",
+    "sig": "forwardnetworks|ai engineering intern"
   },
   "https://go.vansh.nyc/1w1": {
     "title": "Research Associate Intern, Systems Architecture Lab",
@@ -68248,9 +68339,9 @@
     "sig": "bracco|product security engineering intern"
   },
   "https://go.vansh.nyc/1wf": {
-    "title": "Software Engineer Intern",
-    "url": "https://go.vansh.nyc/1WF",
-    "sig": "leidos|software engineer intern"
+    "title": "AI Intern",
+    "url": "https://go.vansh.nyc/1Wf",
+    "sig": "icapitalnetwork|ai intern"
   },
   "https://go.vansh.nyc/1a2": {
     "title": "Data Analytics Intern, IntelliScript",
@@ -69034,9 +69125,9 @@
     "sig": "anduril|business systems engineer intern"
   },
   "https://job-boards.greenhouse.io/galaxydigitalservices/jobs/6265138004": {
-    "title": "2027 Site Reliability Engineer Intern-Afton, Texas",
+    "title": "2027 Site Reliability Engineer Intern-Afton - Texas",
     "url": "https://job-boards.greenhouse.io/galaxydigitalservices/jobs/6265138004",
-    "sig": "galaxydigitalservices|site reliability engineer intern afton texas"
+    "sig": "galaxy|site reliability engineer intern afton texas"
   },
   "https://jobs.smartrecruiters.com/solidigm/744000162339619": {
     "title": "Engineering Research Intern (Architecture, Firmware, Software)",
@@ -70703,9 +70794,9 @@
     "sig": "kla|software applications engineering intern"
   },
   "https://go.vansh.nyc/1gg": {
-    "title": "Information Security Intern",
-    "url": "https://go.vansh.nyc/1Gg",
-    "sig": "firstpremierbank|information security intern"
+    "title": "Quantitative Research and Trading Intern",
+    "url": "https://go.vansh.nyc/1gg",
+    "sig": "sesco|quantitative research and trading intern"
   },
   "https://go.vansh.nyc/1gi": {
     "title": "Data Science Intern",
@@ -71190,7 +71281,7 @@
   "https://boards.greenhouse.io/capitaltg/jobs/5281563007?gh_jid=5281563007": {
     "title": "Summer Internship - Software Development",
     "url": "https://boards.greenhouse.io/capitaltg/jobs/5281563007?gh_jid=5281563007",
-    "sig": "capitaltg|intern software development"
+    "sig": "capital|intern software development"
   },
   "https://apply.workable.com/j/6c902886a5": {
     "title": "Product Engineering Internship",
@@ -71413,9 +71504,9 @@
     "sig": "studentprogram|software development engineer intern st louis mo"
   },
   "https://job-boards.greenhouse.io/studentprogram/jobs/5217883007": {
-    "title": "Software Development Internship",
+    "title": "Software Development Engineer Intern",
     "url": "https://job-boards.greenhouse.io/studentprogram/jobs/5217883007",
-    "sig": "studentprogram|software development intern"
+    "sig": "esri|software development engineer intern"
   },
   "https://job-boards.greenhouse.io/studentprogram/jobs/5286365007": {
     "title": "UX Researcher Internship",
@@ -71538,9 +71629,9 @@
     "sig": "tri|automated driving advanced development intern machine learning research explainable ai"
   },
   "https://job-boards.greenhouse.io/bandwidth/jobs/8414452": {
-    "title": "Software Engineer Intern (Billing) - Summer 2027",
+    "title": "Software Engineer Intern",
     "url": "https://job-boards.greenhouse.io/bandwidth/jobs/8414452",
-    "sig": "bandwidth|software engineer intern billing"
+    "sig": "bandwidth|software engineer intern"
   },
   "https://jobs.ashbyhq.com/apex-technology-inc/2268adcb-a0f6-4e12-a206-8f99e048486d": {
     "title": "Software Engineer, Test Automation Internship (Summer 2027)",
@@ -71568,7 +71659,7 @@
     "sig": "dominodatalab|forward deployed engineer intern campus recruiting"
   },
   "https://job-boards.greenhouse.io/dominodatalab/jobs/7992560": {
-    "title": "Software Engineer, Intern - Campus Recruiting 2027",
+    "title": "Software Engineer - Intern - Campus Recruiting 2027",
     "url": "https://job-boards.greenhouse.io/dominodatalab/jobs/7992560",
     "sig": "dominodatalab|software engineer intern campus recruiting"
   },
@@ -71818,7 +71909,7 @@
     "sig": "ifs1|intern data engineering"
   },
   "https://job-boards.greenhouse.io/bandwidth/jobs/8414444": {
-    "title": "Software Engineer Intern (Voice) - Summer 2027",
+    "title": "Software Engineer Intern - Voice - Summer 2027",
     "url": "https://job-boards.greenhouse.io/bandwidth/jobs/8414444",
     "sig": "bandwidth|software engineer intern voice"
   },
@@ -72430,14 +72521,14 @@
     "sig": "iconiqhandshake|ai engineering intern"
   },
   "https://job-boards.greenhouse.io/iconiqhandshake/jobs/8391973": {
-    "title": "2027 Data & Analytics Intern",
+    "title": "Data & Analytics Intern",
     "url": "https://job-boards.greenhouse.io/iconiqhandshake/jobs/8391973",
-    "sig": "iconiqhandshake|data analytics intern"
+    "sig": "iconiqcapital|data analytics intern"
   },
   "https://job-boards.greenhouse.io/iconiqhandshake/jobs/8391972": {
-    "title": "2027 Data Science Intern",
+    "title": "Data Science Intern - Science",
     "url": "https://job-boards.greenhouse.io/iconiqhandshake/jobs/8391972",
-    "sig": "iconiqhandshake|data science intern"
+    "sig": "iconiqcapital|data science intern science"
   },
   "https://go.vansh.nyc/1km": {
     "title": "AI Engineer Intern",
@@ -73158,22 +73249,22 @@
     "sig": "bandwidth|software engineer intern accounts"
   },
   "https://job-boards.greenhouse.io/bandwidth/jobs/8414430": {
-    "title": "Software Engineer Intern (Emergency Services) - Summer 2027",
+    "title": "Software Engineer Intern - Emergency Services - Summer 2027",
     "url": "https://job-boards.greenhouse.io/bandwidth/jobs/8414430",
     "sig": "bandwidth|software engineer intern emergency services"
   },
   "https://job-boards.greenhouse.io/bandwidth/jobs/8414440": {
-    "title": "Software Engineer Intern (Numbers) - Summer 2027",
+    "title": "Software Engineer Intern - Numbers - Summer 2027",
     "url": "https://job-boards.greenhouse.io/bandwidth/jobs/8414440",
     "sig": "bandwidth|software engineer intern numbers"
   },
   "https://job-boards.greenhouse.io/bandwidth/jobs/8414426": {
-    "title": "Software Engineer Intern (Programmable Voice) - Summer 2027",
+    "title": "Software Engineer Intern - Programmable Voice - Summer 2027",
     "url": "https://job-boards.greenhouse.io/bandwidth/jobs/8414426",
     "sig": "bandwidth|software engineer intern programmable voice"
   },
   "https://job-boards.greenhouse.io/bandwidth/jobs/8414436": {
-    "title": "Software Engineer Intern (Trust) - Summer 2027",
+    "title": "Software Engineer Intern - Trust - Summer 2027",
     "url": "https://job-boards.greenhouse.io/bandwidth/jobs/8414436",
     "sig": "bandwidth|software engineer intern trust"
   },
@@ -73225,7 +73316,7 @@
   "https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8964939002": {
     "title": "2027 – Placement Year Internship, Networks Site Reliability Engineer",
     "url": "https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8964939002",
-    "sig": "quberesearchandtechnologies|placement year intern networks site reliability engineer"
+    "sig": "quantqubert|placement year intern networks site reliability engineer"
   },
   "https://itw.wd5.myworkdayjobs.com/en-us/external/job/fairmont---56031/software-or-computer-engineer-intern---summer-2027_jr11356": {
     "title": "Software or Computer Engineer Intern - Summer 2027",
@@ -73248,14 +73339,14 @@
     "sig": "dymonasiacapitalsingaporepteltd|equity research management intern"
   },
   "https://job-boards.anz.greenhouse.io/dymonasiacapitalsingaporepteltd/jobs/4010071201": {
-    "title": "Quantitative Engineering & Data Internship — Systematic Futures",
+    "title": "Quantitative Engineering & Data Internship - Systematic Futures",
     "url": "https://job-boards.anz.greenhouse.io/dymonasiacapitalsingaporepteltd/jobs/4010071201",
-    "sig": "dymonasiacapitalsingaporepteltd|quantitative engineering data intern systematic futures"
+    "sig": "dymonasiacapital|quantitative engineering data intern systematic futures"
   },
   "https://job-boards.anz.greenhouse.io/dymonasiacapitalsingaporepteltd/jobs/4010070201": {
-    "title": "Quantitative Research Internship — Systematic Futures",
+    "title": "Quantitative Research Intern - Systematic Futures",
     "url": "https://job-boards.anz.greenhouse.io/dymonasiacapitalsingaporepteltd/jobs/4010070201",
-    "sig": "dymonasiacapitalsingaporepteltd|quantitative research intern systematic futures"
+    "sig": "dymonasiacapital|quantitative research intern systematic futures"
   },
   "https://job-boards.anz.greenhouse.io/dymonasiacapitalsingaporepteltd/jobs/4009744201": {
     "title": "Research & Strategy Intern",
@@ -73397,9 +73488,9 @@
     "sig": "blacksmith|software engineering intern"
   },
   "https://job-boards.greenhouse.io/southernpovertylawcenter/jobs/8965539002": {
-    "title": "Intern, Development - Systems & Data Integrity (Summer 2027)",
+    "title": "Development Intern - Systems & Data Integrity",
     "url": "https://job-boards.greenhouse.io/southernpovertylawcenter/jobs/8965539002",
-    "sig": "southernpovertylawcenter|intern development systems data integrity"
+    "sig": "splc|development intern systems data integrity"
   },
   "https://job-boards.greenhouse.io/southernpovertylawcenter/jobs/8945974002": {
     "title": "Intern, Policy Research - Eradicating Poverty (Summer 2027)",
@@ -73687,7 +73778,7 @@
     "sig": "tenstorrentuniversity|it systems administrator coop"
   },
   "https://job-boards.greenhouse.io/bandwidth/jobs/8432223": {
-    "title": "Data Platform Engineer Intern - Summer 2027",
+    "title": "Data Platform Engineer Intern",
     "url": "https://job-boards.greenhouse.io/bandwidth/jobs/8432223",
     "sig": "bandwidth|data platform engineer intern"
   },
@@ -73717,12 +73808,12 @@
     "sig": "shield|intern hardware test software engineering #"
   },
   "https://job-boards.greenhouse.io/moloco/jobs/8220103003": {
-    "title": "Machine Learning Engineer Intern (2027 Summer U.S.)   ",
+    "title": "Machine Learning Engineer Intern",
     "url": "https://job-boards.greenhouse.io/moloco/jobs/8220103003",
-    "sig": "moloco|machine learning engineer intern u s"
+    "sig": "moloco|machine learning engineer intern"
   },
   "https://job-boards.greenhouse.io/moloco/jobs/8220100003": {
-    "title": "Software Engineer Intern (2027 Summer U.S.)   ",
+    "title": "Software Engineer Intern - 2027 Summer U.S.",
     "url": "https://job-boards.greenhouse.io/moloco/jobs/8220100003",
     "sig": "moloco|software engineer intern u s"
   },
@@ -75869,7 +75960,7 @@
   "https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8855363002": {
     "title": "2027 – Internship, Data Scientist",
     "url": "https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8855363002",
-    "sig": "quberesearchandtechnologies|intern data scientist"
+    "sig": "quantqubert|intern data scientist"
   },
   "https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8975474002": {
     "title": "2027 – Internship, Quantitative Research (NLP/Deep Learning)",
@@ -75877,9 +75968,9 @@
     "sig": "quberesearchandtechnologies|intern quantitative research nlp deep learning"
   },
   "https://job-boards.greenhouse.io/icapitalnetwork/jobs/8958773002": {
-    "title": "Data Governance, Engineering and Analytics - Summer 2027 Intern",
+    "title": "Data Governance Intern - Engineering and Analytics",
     "url": "https://job-boards.greenhouse.io/icapitalnetwork/jobs/8958773002",
-    "sig": "icapitalnetwork|data governance engineering and analytics intern"
+    "sig": "icapitalnetwork|data governance intern engineering and analytics"
   },
   "https://job-boards.greenhouse.io/icapitalnetwork/jobs/8958678002": {
     "title": "Platform Infrastructure - Summer 2027 Intern",
@@ -76277,9 +76368,9 @@
     "sig": "keyrock|defi quant trader intern digital assets market making brussels"
   },
   "https://job-boards.greenhouse.io/krollbondratingagency/jobs/8974231002": {
-    "title": "2027 Summer Intern - Quantitative Modeling (NY)",
+    "title": "Quantitative Modeling Intern",
     "url": "https://job-boards.greenhouse.io/krollbondratingagency/jobs/8974231002",
-    "sig": "krollbondratingagency|intern quantitative modeling ny"
+    "sig": "krollbondratingagency|quantitative modeling intern"
   },
   "https://job-boards.eu.greenhouse.io/bybit/jobs/5072032101": {
     "title": "Test Development Engineer Intern - Fiat",
@@ -76922,7 +77013,7 @@
     "sig": "forwardnetworks|ai engineering intern"
   },
   "https://job-boards.greenhouse.io/forwardnetworks/jobs/8228746003": {
-    "title": "Software Engineer Intern, Java – Apps Team",
+    "title": "Software Engineer Intern - Java - Apps Team",
     "url": "https://job-boards.greenhouse.io/forwardnetworks/jobs/8228746003",
     "sig": "forwardnetworks|software engineer intern java apps team"
   },
@@ -79649,7 +79740,7 @@
   "https://job-boards.greenhouse.io/terrapowerllc/jobs/4557005009": {
     "title": "AI Developer Intern",
     "url": "https://job-boards.greenhouse.io/terrapowerllc/jobs/4557005009",
-    "sig": "terrapowerllc|ai developer intern"
+    "sig": "terrapower|ai developer intern"
   },
   "https://job-boards.greenhouse.io/smartsheetjobads/jobs/8497149": {
     "title": "Software Engineering Internship - Create - Onboarding & Learning Team",
@@ -80763,7 +80854,7 @@
   "https://job-boards.greenhouse.io/ambiqmicroinc/jobs/4469944009": {
     "title": "MCU Software Security Summer Intern",
     "url": "https://job-boards.greenhouse.io/ambiqmicroinc/jobs/4469944009",
-    "sig": "ambiqmicroinc|mcu software security intern"
+    "sig": "ambiq|mcu software security intern"
   },
   "https://apply.workable.com/j/354b8e0ed9": {
     "title": "Technology Track - 2027 Monarch Quantum Summer Internship Program",
@@ -80816,9 +80907,9 @@
     "sig": "eaton|software engineering intern research and development engineering"
   },
   "https://go.vansh.nyc/25b": {
-    "title": "MCU Software Security Intern",
-    "url": "https://go.vansh.nyc/25b",
-    "sig": "ambiq|mcu software security intern"
+    "title": "Junior Software Development Engineer Intern, Junior Developer Program",
+    "url": "https://go.vansh.nyc/25B",
+    "sig": "amazon|junior software development engineer intern junior developer program"
   },
   "https://go.vansh.nyc/25c": {
     "title": "Software Engineering Intern",
@@ -82130,9 +82221,9 @@
     "sig": "tapestryenergy|intern software engineering backend"
   },
   "https://job-boards.greenhouse.io/cylndrstudios/jobs/8510153": {
-    "title": "CYLNDR Studios Internship - Jr. Developer",
+    "title": "Junior Developer Intern",
     "url": "https://job-boards.greenhouse.io/cylndrstudios/jobs/8510153",
-    "sig": "cylndrstudios|cylndr studios intern developer"
+    "sig": "cylndrstudios|junior developer intern"
   },
   "https://selfhelp.wd108.myworkdayjobs.com/en-us/self_help_careers/job/ca-oakland-1970-broadway/crl-policy-research-intern_r-100592": {
     "title": "CRL Policy Research Intern",
@@ -82252,7 +82343,7 @@
   "https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8998828002": {
     "title": "2027 - Internship, Quantitative Research",
     "url": "https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8998828002",
-    "sig": "quberesearchandtechnologies|intern quantitative research"
+    "sig": "quantqubert|intern quantitative research"
   },
   "https://job-boards.greenhouse.io/engelhart/jobs/8511545": {
     "title": "NA Power & Gas Research Internship",
@@ -82260,7 +82351,7 @@
     "sig": "engelhart|na power gas research intern"
   },
   "https://job-boards.greenhouse.io/engelhart/jobs/8267059": {
-    "title": "Quantitative Research Internship",
+    "title": "Quantitative Research Intern",
     "url": "https://job-boards.greenhouse.io/engelhart/jobs/8267059",
     "sig": "engelhart|quantitative research intern"
   },
@@ -82644,5 +82735,85 @@
     "title": "AI Engineer Intern",
     "url": "https://go.vansh.nyc/28M",
     "sig": "faith|ai engineer intern"
+  },
+  "https://jobs.smartrecruiters.com/boschgroup/744000168893289": {
+    "title": "Digital Projects & Analytics Intern",
+    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168893289",
+    "sig": "boschgroup|digital projects analytics intern"
+  },
+  "https://jobs.ashbyhq.com/snowflake/896c7fd4-7eb4-4d61-95f5-4b9d07502f52": {
+    "title": "Software Engineer Intern - Warsaw Security",
+    "url": "https://jobs.ashbyhq.com/snowflake/896c7fd4-7eb4-4d61-95f5-4b9d07502f52",
+    "sig": "snowflake|software engineer intern warsaw security"
+  },
+  "https://apply.workable.com/j/d87892fb3b": {
+    "title": "Applied Scientist Intern, CV & Sensor Fusion (Summer 27)",
+    "url": "https://apply.workable.com/j/D87892FB3B",
+    "sig": "evolv|applied scientist intern cv sensor fusion"
+  },
+  "https://go.vansh.nyc/1u3": {
+    "title": "Data Governance, Engineering and Analytics Intern",
+    "url": "https://go.vansh.nyc/1U3",
+    "sig": "icapitalnetwork|data governance engineering and analytics intern"
+  },
+  "https://go.vansh.nyc/1ua": {
+    "title": "Platform Infrastructure Intern",
+    "url": "https://go.vansh.nyc/1Ua",
+    "sig": "icapitalnetwork|platform infrastructure intern"
+  },
+  "https://go.vansh.nyc/21t": {
+    "title": "Machine Learning Platform Engineer Intern",
+    "url": "https://go.vansh.nyc/21t",
+    "sig": "wovenbytoyota|machine learning platform engineer intern"
+  },
+  "https://go.vansh.nyc/28n": {
+    "title": "Software Engineer Intern",
+    "url": "https://go.vansh.nyc/28N",
+    "sig": "zionsbancorporation|software engineer intern"
+  },
+  "https://gh.wd1.myworkdayjobs.com/gh/job/palo-alto-ca/performance-analytics-intern_r-101707-2": {
+    "title": "Performance Analytics Intern",
+    "url": "https://gh.wd1.myworkdayjobs.com/gh/job/Palo-Alto-CA/Performance-Analytics-Intern_R-101707-2",
+    "sig": "guardanthealth|performance analytics intern"
+  },
+  "https://gh.wd1.myworkdayjobs.com/gh/job/palo-alto-ca/software-ai-intern_r-101696-1": {
+    "title": "Software AI Intern",
+    "url": "https://gh.wd1.myworkdayjobs.com/gh/job/Palo-Alto-CA/Software-AI-Intern_R-101696-1",
+    "sig": "guardanthealth|software ai intern"
+  },
+  "https://gh.wd1.myworkdayjobs.com/gh/job/palo-alto-ca/web-applications-intern_r-101704-1": {
+    "title": "Web Applications Intern",
+    "url": "https://gh.wd1.myworkdayjobs.com/gh/job/Palo-Alto-CA/Web-Applications-Intern_R-101704-1",
+    "sig": "guardanthealth|web applications intern"
+  },
+  "https://gh.wd1.myworkdayjobs.com/gh/job/palo-alto-ca/software-engineer-intern--_r-101699-1": {
+    "title": "Software Engineer Intern",
+    "url": "https://gh.wd1.myworkdayjobs.com/gh/job/Palo-Alto-CA/Software-Engineer-Intern--_R-101699-1",
+    "sig": "guardanthealth|software engineer intern"
+  },
+  "https://gh.wd1.myworkdayjobs.com/gh/job/redwood-city-ca/clinical-education-intern_r-101672-1": {
+    "title": "Machine Learning Intern",
+    "url": "https://gh.wd1.myworkdayjobs.com/gh/job/Redwood-City-CA/Clinical-Education-Intern_R-101672-1",
+    "sig": "guardanthealth|machine learning intern"
+  },
+  "https://gh.wd1.myworkdayjobs.com/gh/job/palo-alto-ca/ai-data-science-intern_r-101701-1": {
+    "title": "AI/Data Science Intern",
+    "url": "https://gh.wd1.myworkdayjobs.com/gh/job/Palo-Alto-CA/AI-Data-Science-Intern_R-101701-1",
+    "sig": "guardanthealth|ai data science intern"
+  },
+  "https://recruiting.ultipro.com/sum1007sumcu/jobboard/e30746ba-96e7-4dbb-8472-b4993f78eb75/opportunitydetail?opportunityid=0ba347f1-3fac-4563-9b78-7a0ea9c92cf6": {
+    "title": "Software/Application Engineer Intern",
+    "url": "https://recruiting.ultipro.com/SUM1007SUMCU/JobBoard/e30746ba-96e7-4dbb-8472-b4993f78eb75/OpportunityDetail?opportunityId=0ba347f1-3fac-4563-9b78-7a0ea9c92cf6",
+    "sig": "summitcreditunion|software application engineer intern"
+  },
+  "https://apply.workable.com/evolv-technology/j/d87892fb3b/apply": {
+    "title": "Applied Scientist Intern - CV & Sensor Fusion",
+    "url": "https://apply.workable.com/evolv-technology/j/D87892FB3B/apply",
+    "sig": "evolve|applied scientist intern cv sensor fusion"
+  },
+  "https://spgi.wd5.myworkdayjobs.com/en-us/spgi_careers/job/london-uk/summer-intern---client-analytics-and-insights---totem_333901-1": {
+    "title": "Client Analytics and Insights Intern - Client Analytics and Insights, Totem",
+    "url": "https://spgi.wd5.myworkdayjobs.com/en-US/SPGI_Careers/job/London-UK/Summer-Intern---Client-Analytics-and-Insights---Totem_333901-1",
+    "sig": "spglobal|client analytics and insights intern client analytics and insights totem"
   }
 }
