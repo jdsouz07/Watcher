@@ -1,6 +1,6 @@
 # AI safety opportunities (auto-generated)
 
-_32 open item(s). Rebuilt every sweep: 2026-12-25 10:11 UTC. Includes fellowships, residencies and programs, not just internships. Program pages are listed with the date their application text last changed._
+_30 open item(s). Rebuilt every sweep: 2026-12-25 17:36 UTC. Includes fellowships, residencies and programs, not just internships. Program pages are listed with the date their application text last changed._
 
 - 2026-12-23 · [program page changed] [Pivotal Research Fellowship — check for new applications](https://www.pivotal-research.org/) · key:b27d8f8e9c33
 - 2026-12-23 · [program page changed] [Apart Research sprints — check for new applications](https://apartresearch.com/sprints) · key:00d715e7d561
@@ -13,14 +13,12 @@ _32 open item(s). Rebuilt every sweep: 2026-12-25 10:11 UTC. Includes fellowship
 - 2026-12-16 · [program page changed] [GovAI fellowships — check for new applications](https://www.governance.ai/opportunities) · key:ce0d2ec3f924
 - 2026-12-04 · [role] [tri — Automated Driving Advanced Development Intern, Pre-training and Interpretability](https://jobs.lever.co/tri/435ea809-bafe-4fa8-99ae-f8b9668f3374) — Los Altos, CA · key:6fa78e11b736
 - 2026-12-03 · [role] [PPL — AI Governance & Automation Intern](https://careers.pplweb.com/jobs/15403?icims=1&lang=en-us) — Louisville, KY, Providence, RI, Allentown, PA · key:e740139785d5
-- 2026-11-28 · [role] [Haize Labs — Software Engineer Intern](https://job-boards.greenhouse.io/haizelabs/jobs/4685944008) — NYC · key:f45a488c27f2
 - 2026-11-26 · [role] [Waymo — Summer Intern - Driver Understanding and Evaluation - Large Model Evaluation](https://careers.withwaymo.com/jobs?gh_jid=8415223) — Mountain View, CA · key:7ada5b2280df
 - 2026-11-23 · [program page changed] [LASR Labs — check for new applications](https://www.lasrlabs.org/) · key:89c152486b91
 - 2026-11-21 · [program page changed] [Program: OpenAI residency — check for new applications](https://openai.com/residency/) · key:013939c2e1d7
 - 2026-11-19 · [program page changed] [Program: Anthropic careers — check for new applications](https://www.anthropic.com/careers) · key:c44e1b14f439
 - 2026-11-19 · [program page changed] [PIBBSS Fellowship — check for new applications](https://princint.ai/) · key:608d4c7efaa6
 - 2026-11-19 · [program page changed] [IAPS AI Policy Fellowship — check for new applications](https://www.iaps.ai/fellowship) · key:158032c7022c
-- 2026-11-19 · [role] [Haize Labs — Research Intern](https://job-boards.greenhouse.io/haizelabs/jobs/4070377008) — New York, NY · key:414fe9ea55b5
 - 2026-11-19 · [role] [Goodfire — Research Fellow](https://job-boards.greenhouse.io/goodfire/jobs/4499053008) — San Francisco, CA · key:4d67298d8f75
 - 2026-11-19 · [program page changed] [ERA Fellowship — check for new applications](https://erafellowship.org/) · key:0f1b0836d083
 - 2026-11-19 · [role] [Center for AI Safety — Research Engineer Intern](https://job-boards.greenhouse.io/centerforartificialintelligencesafetyinc/jobs/4308524009) — San Francisco  · key:07d0ad92f608

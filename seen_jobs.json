@@ -3103,7 +3103,7 @@
   },
   "https://plexus.wd504.myworkdayjobs.com/en-us/plexus_careers/job/nampa-id/intern---product-engineer--summer-2027-_r041356": {
     "title": "Intern - Product Engineer (Summer 2027)",
-    "url": "https://plexus.wd504.myworkdayjobs.com/en-US/plexus_careers/job/Nampa-ID/Intern---Product-Engineer--Summer-2027-_R041356",
+    "url": "https://plexus.wd504.myworkdayjobs.com/en-US/Plexus_Careers/job/Nampa-ID/Intern---Product-Engineer--Summer-2027-_R041356",
     "sig": "plexus|intern product engineer"
   },
   "https://plexus.wd504.myworkdayjobs.com/en-us/plexus_careers/job/neenah-wi/intern---product-engineer--summer-2027-_r040055": {
@@ -32480,7 +32480,9 @@
         "token": "palantir",
         "ok": "2026-12-25",
         "n": 315,
-        "nz": "2026-12-25"
+        "nz": "2026-12-25",
+        "err": "HTTPSConnectionPool(host='api.lever.co', port=443): Read timed out. (read timeout=15)",
+        "ef": "2026-12-25"
       },
       "Shield AI": {
         "since": "2026-10-01",
@@ -32550,7 +32552,7 @@
         "since": "2026-10-01",
         "ats": "autodiscover",
         "ok": "2026-12-25",
-        "n": 70092,
+        "n": 69976,
         "nz": "2026-12-25"
       },
       "USAJOBS (NASA / DOE labs / NSA / federal research)": {
@@ -32577,21 +32579,21 @@
         "since": "2026-10-01",
         "ats": "github_json",
         "ok": "2026-12-25",
-        "n": 2571,
+        "n": 2584,
         "nz": "2026-12-25"
       },
       "Tracker: SimplifyJobs Summer2027 (Simplify + Pitt CSC)": {
         "since": "2026-10-01",
         "ats": "github_json",
         "ok": "2026-12-25",
-        "n": 2263,
+        "n": 2317,
         "nz": "2026-12-25"
       },
       "Tracker: NUFT Quant (auto-discovers open boards)": {
         "since": "2026-10-01",
         "ats": "nuft",
         "ok": "2026-12-25",
-        "n": 113,
+        "n": 111,
         "nz": "2026-12-25"
       },
       "Startup: YC events": {
@@ -33529,9 +33531,7 @@
         "ats": "lever",
         "token": "tgsmc",
         "ok": "2026-12-25",
-        "n": 0,
-        "err": "HTTPSConnectionPool(host='api.lever.co', port=443): Read timed out. (read timeout=15)",
-        "ef": "2026-12-25"
+        "n": 0
       },
       "Quant: Voleon Group": {
         "since": "2026-10-01",
@@ -33911,11 +33911,9 @@
       "Quant SPA: swissQuant Group": {
         "since": "2026-10-01",
         "ats": "pagewatch",
-        "ok": "2026-12-24",
+        "ok": "2026-12-25",
         "n": 1,
-        "nz": "2026-12-24",
-        "err": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
-        "ef": "2026-12-24"
+        "nz": "2026-12-25"
       },
       "Quant SPA: All Options": {
         "since": "2026-10-01",
@@ -33934,11 +33932,9 @@
       "Quant SPA: Deep Blue Capital": {
         "since": "2026-10-01",
         "ats": "pagewatch",
-        "ok": "2026-12-24",
+        "ok": "2026-12-25",
         "n": 1,
-        "nz": "2026-12-24",
-        "err": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
-        "ef": "2026-12-24"
+        "nz": "2026-12-25"
       },
       "Quant SPA: Nyenburgh": {
         "since": "2026-10-01",
@@ -34055,11 +34051,9 @@
       "Quant SPA: Qube Research & Technologies": {
         "since": "2026-10-01",
         "ats": "pagewatch",
-        "ok": "2026-12-24",
+        "ok": "2026-12-25",
         "n": 1,
-        "nz": "2026-12-24",
-        "err": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
-        "ef": "2026-12-24"
+        "nz": "2026-12-25"
       },
       "Quant SPA: DC Energy": {
         "since": "2026-10-01",
@@ -34608,11 +34602,9 @@
       "Quant SPA: TS Imagine": {
         "since": "2026-10-01",
         "ats": "pagewatch",
-        "ok": "2026-12-24",
+        "ok": "2026-12-25",
         "n": 1,
-        "nz": "2026-12-24",
-        "err": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
-        "ef": "2026-12-24"
+        "nz": "2026-12-25"
       },
       "Quant SPA: FlexTrade Systems": {
         "since": "2026-10-01",
@@ -34964,7 +34956,7 @@
         "ats": "greenhouse",
         "token": "haizelabs",
         "ok": "2026-12-25",
-        "n": 6,
+        "n": 0,
         "nz": "2026-12-25"
       },
       "Safety: UK AI Security Institute": {
@@ -39894,7 +39886,7 @@
   },
   "https://plexus.wd504.myworkdayjobs.com/en-us/plexus_careers/job/neenah-wi/intern---it-data-science--summer-2027-_r041586": {
     "title": "Intern - IT Data Science (Summer 2027)",
-    "url": "https://plexus.wd504.myworkdayjobs.com/en-US/plexus_careers/job/Neenah-WI/Intern---IT-Data-Science--Summer-2027-_R041586",
+    "url": "https://plexus.wd504.myworkdayjobs.com/en-US/Plexus_Careers/job/Neenah-WI/Intern---IT-Data-Science--Summer-2027-_R041586",
     "sig": "plexus|intern it data science"
   },
   "https://dtna.wd5.myworkdayjobs.com/dtna_affiliate/job/portland-or-us/data-science-intern_dt-20166-1": {
@@ -46311,12 +46303,12 @@
   },
   "https://plexus.wd504.myworkdayjobs.com/en-us/plexus_careers/job/livingston-united-kingdom/intern---hardware_r042837": {
     "title": "Intern - Hardware",
-    "url": "https://plexus.wd504.myworkdayjobs.com/en-US/plexus_careers/job/Livingston-United-Kingdom/Intern---Hardware_R042837",
+    "url": "https://plexus.wd504.myworkdayjobs.com/en-US/Plexus_Careers/job/Livingston-United-Kingdom/Intern---Hardware_R042837",
     "sig": "plexus|intern hardware"
   },
   "https://plexus.wd504.myworkdayjobs.com/en-us/plexus_careers/job/livingston-united-kingdom/intern---embedded-software-engineering_r042838-1": {
     "title": "Intern - Embedded Software Engineering",
-    "url": "https://plexus.wd504.myworkdayjobs.com/en-US/plexus_careers/job/Livingston-United-Kingdom/Intern---Embedded-Software-Engineering_R042838-1",
+    "url": "https://plexus.wd504.myworkdayjobs.com/en-US/Plexus_Careers/job/Livingston-United-Kingdom/Intern---Embedded-Software-Engineering_R042838-1",
     "sig": "plexus|intern embedded software engineering"
   },
   "https://jobs.lever.co/wisdomtree/220e4082-4102-4989-8dac-4d8a2172f04a": {
@@ -57838,8 +57830,8 @@
     "sig": "tecsys|intern developer"
   },
   "https://plexus.wd504.myworkdayjobs.com/en-us/plexus_careers/job/neenah-wi/intern---software-engineer--fall-2026-_r035782": {
-    "title": "Intern - Software Engineer - Summer 2027",
-    "url": "https://plexus.wd504.myworkdayjobs.com/en-US/plexus_careers/job/Neenah-WI/Intern---Software-Engineer--Fall-2026-_R035782",
+    "title": "Intern - Software Engineer (Summer 2027)",
+    "url": "https://plexus.wd504.myworkdayjobs.com/en-US/Plexus_Careers/job/Neenah-WI/Intern---Software-Engineer--Fall-2026-_R035782",
     "sig": "plexus|intern software engineer"
   },
   "https://jobs.lever.co/alice-bob/20b01abb-4357-497f-a854-40e08ce08b10": {
@@ -58983,8 +58975,8 @@
   },
   "https://boseallaboutme.wd503.myworkdayjobs.com/en-us/bose_careers/job/us-ma---framingham/software-dsp-research-engineer-co-op_r29369": {
     "title": "Software/DSP Research Engineer Co-op",
-    "url": "https://boseallaboutme.wd503.myworkdayjobs.com/en-US/Bose_Careers/job/US-MA---Framingham/Software-DSP-Research-Engineer-Co-op_R29369",
-    "sig": "boseallaboutme|software dsp research engineer coop"
+    "url": "https://boseallaboutme.wd503.myworkdayjobs.com/en-US/bose_careers/job/US-MA---Framingham/Software-DSP-Research-Engineer-Co-op_R29369",
+    "sig": "bose|software dsp research engineer coop"
   },
   "https://job-boards.greenhouse.io/schonfeld/jobs/8350719": {
     "title": "2027 Emerging Markets and Delta One Quantitative Researcher/Strat Intern",
@@ -61097,7 +61089,7 @@
   },
   "https://plexus.wd504.myworkdayjobs.com/en-us/plexus_careers/job/guadalajara-mexico/intern---hardware-engineer_r043481": {
     "title": "Intern – Hardware Engineer",
-    "url": "https://plexus.wd504.myworkdayjobs.com/en-US/plexus_careers/job/Guadalajara-Mexico/Intern---Hardware-Engineer_R043481",
+    "url": "https://plexus.wd504.myworkdayjobs.com/en-US/Plexus_Careers/job/Guadalajara-Mexico/Intern---Hardware-Engineer_R043481",
     "sig": "plexus|intern hardware engineer"
   },
   "https://apply.workable.com/j/82ce121f63": {
@@ -67676,9 +67668,9 @@
     "sig": "cai|gis software developer intern"
   },
   "https://go.vansh.nyc/1dk": {
-    "title": "Data Engineering Intern",
-    "url": "https://go.vansh.nyc/1Dk",
-    "sig": "lutron|data engineering intern"
+    "title": "Software Engineer Intern",
+    "url": "https://go.vansh.nyc/1dK",
+    "sig": "arrowstreetcapital|software engineer intern"
   },
   "https://go.vansh.nyc/1e9": {
     "title": "Technology Intern, Software Engineering",
@@ -82875,5 +82867,255 @@
     "title": "Software Engineer Intern",
     "url": "https://go.vansh.nyc/29c",
     "sig": "airbornemaintenanceandengineeringservices|software engineer intern"
+  },
+  "https://soti.wd3.myworkdayjobs.com/en-us/soti-next-gen/job/galway-ireland/software-development---qa-intern-opportunities-26-27_r10547-2": {
+    "title": "Software Development & QA Intern Opportunities 26/27",
+    "url": "https://soti.wd3.myworkdayjobs.com/en-US/SOTI-Next-Gen/job/Galway-Ireland/Software-Development---QA-Intern-Opportunities-26-27_R10547-2",
+    "sig": "soti|software development qa intern opportunities 26 27"
+  },
+  "https://cornerstonenetwork.wd107.myworkdayjobs.com/en-us/cornerstone/job/united-kingdom-office-based/ai-and-automation-intern_vn1116-1": {
+    "title": "AI and Automation Intern",
+    "url": "https://cornerstonenetwork.wd107.myworkdayjobs.com/en-US/cornerstone/job/United-Kingdom-Office-Based/AI-and-Automation-Intern_VN1116-1",
+    "sig": "cornerstonenetwork|ai and automation intern"
+  },
+  "https://go.vansh.nyc/29g": {
+    "title": "Manufacturing Science AI/ML Intern",
+    "url": "https://go.vansh.nyc/29g",
+    "sig": "takeda|manufacturing science ai ml intern"
+  },
+  "https://go.vansh.nyc/29h": {
+    "title": "Development/Programming Intern",
+    "url": "https://go.vansh.nyc/29h",
+    "sig": "southernfirstbank|development programming intern"
+  },
+  "https://go.vansh.nyc/29i": {
+    "title": "Software Development Intern, LCS",
+    "url": "https://go.vansh.nyc/29i",
+    "sig": "siemens|software development intern lcs"
+  },
+  "https://go.vansh.nyc/29j": {
+    "title": "Software Developer Intern, Lifecycle Collaboration Software",
+    "url": "https://go.vansh.nyc/29j",
+    "sig": "siemens|software developer intern lifecycle collaboration software"
+  },
+  "https://go.vansh.nyc/29k": {
+    "title": "Software Engineer Intern, Product Engineering Software",
+    "url": "https://go.vansh.nyc/29k",
+    "sig": "siemens|software engineer intern product engineering software"
+  },
+  "https://go.vansh.nyc/29l": {
+    "title": "Software Development Intern, Simulation and Test Solutions",
+    "url": "https://go.vansh.nyc/29l",
+    "sig": "siemens|software development intern simulation and test solutions"
+  },
+  "https://go.vansh.nyc/29m": {
+    "title": "Infrastructure & Security Software Engineer Intern, Electronic Board Systems",
+    "url": "https://go.vansh.nyc/29m",
+    "sig": "siemens|infrastructure security software engineer intern electronic board systems"
+  },
+  "https://go.vansh.nyc/29o": {
+    "title": "Software Development Intern, EDA",
+    "url": "https://go.vansh.nyc/29o",
+    "sig": "siemens|software development intern eda"
+  },
+  "https://go.vansh.nyc/29p": {
+    "title": "Physical Design & Product Engineering Intern, EDA",
+    "url": "https://go.vansh.nyc/29p",
+    "sig": "siemens|physical design product engineering intern eda"
+  },
+  "https://go.vansh.nyc/29q": {
+    "title": "AI Software Developer Intern, T&I",
+    "url": "https://go.vansh.nyc/29q",
+    "sig": "siemens|ai software developer intern t i"
+  },
+  "https://go.vansh.nyc/29r": {
+    "title": "Software Development Intern, Lifecycle Collaboration Software",
+    "url": "https://go.vansh.nyc/29r",
+    "sig": "siemens|software development intern lifecycle collaboration software"
+  },
+  "https://plexus.wd504.myworkdayjobs.com/plexus_careers/job/neenah-wi/intern---it-data-science--summer-2027-_r041586": {
+    "title": "IT Data Science Intern",
+    "url": "https://plexus.wd504.myworkdayjobs.com/Plexus_Careers/job/Neenah-WI/Intern---IT-Data-Science--Summer-2027-_R041586",
+    "sig": "plexus|it data science intern"
+  },
+  "https://takeda.wd502.myworkdayjobs.com/external/job/usa---ma---hayden---45-55/xmlname-2027-summer-internship-program--quality-systems---data-analytics-intern_r0193710": {
+    "title": "Quality Systems Improvement Intern",
+    "url": "https://takeda.wd502.myworkdayjobs.com/external/job/USA---MA---Hayden---45-55/XMLNAME-2027-Summer-Internship-Program--Quality-Systems---Data-Analytics-Intern_R0193710",
+    "sig": "takeda|quality systems improvement intern"
+  },
+  "https://takeda.wd502.myworkdayjobs.com/external/job/usa---ma---lexington---bio-ops/xmlname-2027-summer-internship-program--quality-systems-intern_r0193999": {
+    "title": "Quality Systems Intern",
+    "url": "https://takeda.wd502.myworkdayjobs.com/external/job/USA---MA---Lexington---BIO-OPS/XMLNAME-2027-Summer-Internship-Program--Quality-Systems-Intern_R0193999",
+    "sig": "takeda|quality systems intern"
+  },
+  "https://myjobs.adp.com/ruan/cx/job-details?reqid=5001217853306": {
+    "title": "Application Development Intern",
+    "url": "https://myjobs.adp.com/ruan/cx/job-details?reqId=5001217853306",
+    "sig": "ruan|application development intern"
+  },
+  "https://myjobs.adp.com/bradycorp/cx/job-details?reqid=5001242071800": {
+    "title": "Software Development Intern",
+    "url": "https://myjobs.adp.com/bradycorp/cx/job-details?reqId=5001242071800",
+    "sig": "brady|software development intern"
+  },
+  "https://recruiting.ultipro.com/tow1004/jobboard/f7640ed7-29f8-4907-9406-d531c2965ffa/opportunitydetail?opportunityid=b762d9ee-64f1-4308-a1fb-f4021fa149dc": {
+    "title": "Customer Information Systems Intern - Multiple Teams",
+    "url": "https://recruiting.ultipro.com/tow1004/JobBoard/f7640ed7-29f8-4907-9406-d531c2965ffa/OpportunityDetail?opportunityId=b762d9ee-64f1-4308-a1fb-f4021fa149dc",
+    "sig": "townebank|customer information systems intern multiple teams"
+  },
+  "https://mclaren.avature.net/careers/jobdetail/59976": {
+    "title": "Data Engineering Industrial Placement Intern",
+    "url": "https://mclaren.avature.net/careers/JobDetail/59976",
+    "sig": "mclaren|data engineering industrial placement intern"
+  },
+  "https://careers.ibm.com/en_us/careers/jobdetail?jobid=128824": {
+    "title": "Data Engineer Intern - Data Services",
+    "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=128824",
+    "sig": "ibm|data engineer intern data services"
+  },
+  "https://careers.ibm.com/en_us/careers/jobdetail?jobid=149354": {
+    "title": "Application Developer Intern - Contact Centre Solutions",
+    "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=149354",
+    "sig": "ibm|application developer intern contact centre solutions"
+  },
+  "https://myjobs.adp.com/hendrickson/cx/job-details?reqid=5001227002106": {
+    "title": "Machine Learning Co-op",
+    "url": "https://myjobs.adp.com/hendrickson/cx/job-details?reqId=5001227002106",
+    "sig": "hendrickson|machine learning coop"
+  },
+  "https://myjobs.adp.com/pennengineering/cx/job-details?reqid=5001237071406": {
+    "title": "AI & Data Intern",
+    "url": "https://myjobs.adp.com/pennengineering/cx/job-details?reqId=5001237071406",
+    "sig": "pennengineering|ai data intern"
+  },
+  "https://careers.ibm.com/en_us/careers/jobdetail?jobid=132776": {
+    "title": "Quantum Data Scientist Intern",
+    "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=132776",
+    "sig": "ibm|quantum data scientist intern"
+  },
+  "https://careers.ibm.com/en_us/careers/jobdetail?jobid=132725": {
+    "title": "AI-Native Hardware-Software Co-design Research Intern",
+    "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=132725",
+    "sig": "ibm|ai native hardware software co design research intern"
+  },
+  "https://careers.ibm.com/en_us/careers/jobdetail?jobid=131910": {
+    "title": "Quantum Error Correction Theory Intern",
+    "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=131910",
+    "sig": "ibm|quantum error correction theory intern"
+  },
+  "https://careers.ibm.com/en_us/careers/jobdetail?jobid=133145": {
+    "title": "Quantum Control Distributed Runtime Intern",
+    "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=133145",
+    "sig": "ibm|quantum control distributed runtime intern"
+  },
+  "https://careers.ibm.com/en_us/careers/jobdetail?jobid=148595": {
+    "title": "Microsoft Agentic AI Engineer Intern",
+    "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=148595",
+    "sig": "ibm|microsoft agentic ai engineer intern"
+  },
+  "https://careers.ibm.com/en_us/careers/jobdetail?jobid=131307": {
+    "title": "AI Foundations Research Intern - Software Engineer",
+    "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=131307",
+    "sig": "ibm|ai foundations research intern software engineer"
+  },
+  "https://careers.ibm.com/en_us/careers/jobdetail?jobid=132433": {
+    "title": "Quantum Algorithms and Quantum Machine Learning Intern",
+    "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=132433",
+    "sig": "ibm|quantum algorithms and quantum machine learning intern"
+  },
+  "https://careers.ibm.com/en_us/careers/jobdetail?jobid=137214": {
+    "title": "AI Software Engineer Intern",
+    "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=137214",
+    "sig": "ibm|ai software engineer intern"
+  },
+  "https://careers.ibm.com/en_us/careers/jobdetail?jobid=128797": {
+    "title": "Application Developer Intern",
+    "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=128797",
+    "sig": "ibm|application developer intern"
+  },
+  "https://careers.ibm.com/en_us/careers/jobdetail?jobid=128815": {
+    "title": "Application Developer Intern - Oracle",
+    "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=128815",
+    "sig": "ibm|application developer intern oracle"
+  },
+  "https://careers.ibm.com/en_us/careers/jobdetail?jobid=146960": {
+    "title": "Intern Applied AI Specialist - Cloud Full Stack Development",
+    "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=146960",
+    "sig": "ibm|intern applied ai specialist cloud full stack development"
+  },
+  "https://careers.ibm.com/en_us/careers/jobdetail?jobid=130876": {
+    "title": "Back End Developer Intern",
+    "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=130876",
+    "sig": "ibm|back end developer intern"
+  },
+  "https://careers.ibm.com/en_us/careers/jobdetail?jobid=128818": {
+    "title": "Data Engineer Intern - AI & Analytics",
+    "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=128818",
+    "sig": "ibm|data engineer intern ai analytics"
+  },
+  "https://careers.ibm.com/en_us/careers/jobdetail?jobid=131827": {
+    "title": "AI Foundations Research Intern - Research Scientist",
+    "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=131827",
+    "sig": "ibm|ai foundations research intern research scientist"
+  },
+  "https://careers.ibm.com/en_us/careers/jobdetail?jobid=149047": {
+    "title": "Customer Experience Developer Intern",
+    "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=149047",
+    "sig": "ibm|customer experience developer intern"
+  },
+  "https://careers.ibm.com/en_us/careers/jobdetail?jobid=149509": {
+    "title": "AI & Automation Data Scientist Intern",
+    "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=149509",
+    "sig": "ibm|ai automation data scientist intern"
+  },
+  "https://careers.ibm.com/en_us/careers/jobdetail?jobid=148558": {
+    "title": "Federal Software Engineer Intern - Software Engineering",
+    "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=148558",
+    "sig": "ibm|federal software engineer intern software engineering"
+  },
+  "https://careers.ibm.com/en_us/careers/jobdetail?jobid=132431": {
+    "title": "Quantum Data Analyst Intern",
+    "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=132431",
+    "sig": "ibm|quantum data analyst intern"
+  },
+  "https://careers.ibm.com/en_us/careers/jobdetail?jobid=148769": {
+    "title": "Application Modernization Developer Intern",
+    "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=148769",
+    "sig": "ibm|application modernization developer intern"
+  },
+  "https://careers.ibm.com/en_us/careers/jobdetail?jobid=128497": {
+    "title": "Software Developer Intern",
+    "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=128497",
+    "sig": "ibm|software developer intern"
+  },
+  "https://careers.ibm.com/en_us/careers/jobdetail?jobid=129628": {
+    "title": "Data Engineer Intern - AI & Analytics",
+    "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=129628",
+    "sig": "ibm|data engineer intern ai analytics"
+  },
+  "https://careers.ibm.com/en_us/careers/jobdetail?jobid=133798": {
+    "title": "Quantum Performance and Demonstrations Intern",
+    "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=133798",
+    "sig": "ibm|quantum performance and demonstrations intern"
+  },
+  "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=93fdfc70-37a2-4cde-ba86-0da4925db4c8&jobid=9200936414429_1&requisitionid=9200936414429_1": {
+    "title": "Software Development Engineer Intern",
+    "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=93fdfc70-37a2-4cde-ba86-0da4925db4c8&jobId=9200936414429_1&requisitionId=9200936414429_1",
+    "sig": "ia|software development engineer intern"
+  },
+  "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=93fdfc70-37a2-4cde-ba86-0da4925db4c8&jobid=9200936413732_1&requisitionid=9200936413732_1": {
+    "title": "Software Data Engineer Intern",
+    "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=93fdfc70-37a2-4cde-ba86-0da4925db4c8&jobId=9200936413732_1&requisitionId=9200936413732_1",
+    "sig": "ia|software data engineer intern"
+  },
+  "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=3aaf76d2-2fb9-45bb-924b-74704d022a82&jobid=9201314683305_2&requisitionid=9201314683305_2": {
+    "title": "Software Development & CRM Engineer Intern",
+    "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=3aaf76d2-2fb9-45bb-924b-74704d022a82&jobId=9201314683305_2&requisitionId=9201314683305_2",
+    "sig": "investmentinstitute|software development crm engineer intern"
+  },
+  "https://siemens.avature.net/en_us/externaljobs/jobdetail/531925": {
+    "title": "Software Developer Intern",
+    "url": "https://siemens.avature.net/en_US/externaljobs/JobDetail/531925",
+    "sig": "siemens|software developer intern"
   }
 }
