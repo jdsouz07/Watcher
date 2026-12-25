@@ -22784,9 +22784,9 @@
     "sig": "lunaroutpost|robotics engineer intern"
   },
   "https://ats.rippling.com/apexanalytix-careers/jobs/40e4727d-e132-4de0-89ba-b4fdbd5860a7": {
-    "title": "Automation Developer Intern",
+    "title": "Robotic Process Automation Developer Intern - Summer 2027",
     "url": "https://ats.rippling.com/apexanalytix-careers/jobs/40e4727d-e132-4de0-89ba-b4fdbd5860a7",
-    "sig": "apexanalytix|automation developer intern"
+    "sig": "apexanalytix|robotic process automation developer intern"
   },
   "https://ats.rippling.com/apexanalytix-careers/jobs/52353bce-cb36-423f-ae0a-f2057ef3b5d9": {
     "title": "Data Engineering Intern - Summer 2027",
@@ -32395,11 +32395,9 @@
       "Arrowstreet Capital": {
         "since": "2026-10-01",
         "ats": "workday",
-        "ok": "2026-12-24",
+        "ok": "2026-12-25",
         "n": 4,
-        "nz": "2026-12-24",
-        "err": "429 Client Error: Too Many Requests for url: https://arrowstreetcapital.wd5.myworkdayjobs.com/wday/cxs/arrowstreetcapital/Campus_Careers/job",
-        "ef": "2026-12-25"
+        "nz": "2026-12-25"
       },
       "NVIDIA": {
         "since": "2026-10-01",
@@ -32480,9 +32478,7 @@
         "token": "palantir",
         "ok": "2026-12-25",
         "n": 315,
-        "nz": "2026-12-25",
-        "err": "HTTPSConnectionPool(host='api.lever.co', port=443): Read timed out. (read timeout=15)",
-        "ef": "2026-12-25"
+        "nz": "2026-12-25"
       },
       "Shield AI": {
         "since": "2026-10-01",
@@ -32552,7 +32548,7 @@
         "since": "2026-10-01",
         "ats": "autodiscover",
         "ok": "2026-12-25",
-        "n": 69976,
+        "n": 70418,
         "nz": "2026-12-25"
       },
       "USAJOBS (NASA / DOE labs / NSA / federal research)": {
@@ -32572,21 +32568,21 @@
         "since": "2026-10-01",
         "ats": "github_md",
         "ok": "2026-12-25",
-        "n": 659,
+        "n": 679,
         "nz": "2026-12-25"
       },
       "Tracker: vanshb03 Summer2027": {
         "since": "2026-10-01",
         "ats": "github_json",
         "ok": "2026-12-25",
-        "n": 2584,
+        "n": 2610,
         "nz": "2026-12-25"
       },
       "Tracker: SimplifyJobs Summer2027 (Simplify + Pitt CSC)": {
         "since": "2026-10-01",
         "ats": "github_json",
         "ok": "2026-12-25",
-        "n": 2317,
+        "n": 2356,
         "nz": "2026-12-25"
       },
       "Tracker: NUFT Quant (auto-discovers open boards)": {
@@ -32999,9 +32995,7 @@
         "ats": "pagewatch",
         "ok": "2026-12-25",
         "n": 1,
-        "nz": "2026-12-25",
-        "err": "429 Client Error: Too Many Requests for url: https://cboe.wd1.myworkdayjobs.com/External",
-        "ef": "2026-12-25"
+        "nz": "2026-12-25"
       },
       "Quant SPA: Radix Trading": {
         "since": "2026-10-01",
@@ -33913,7 +33907,9 @@
         "ats": "pagewatch",
         "ok": "2026-12-25",
         "n": 1,
-        "nz": "2026-12-25"
+        "nz": "2026-12-25",
+        "err": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
+        "ef": "2026-12-25"
       },
       "Quant SPA: All Options": {
         "since": "2026-10-01",
@@ -33934,7 +33930,9 @@
         "ats": "pagewatch",
         "ok": "2026-12-25",
         "n": 1,
-        "nz": "2026-12-25"
+        "nz": "2026-12-25",
+        "err": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
+        "ef": "2026-12-25"
       },
       "Quant SPA: Nyenburgh": {
         "since": "2026-10-01",
@@ -34053,7 +34051,9 @@
         "ats": "pagewatch",
         "ok": "2026-12-25",
         "n": 1,
-        "nz": "2026-12-25"
+        "nz": "2026-12-25",
+        "err": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
+        "ef": "2026-12-25"
       },
       "Quant SPA: DC Energy": {
         "since": "2026-10-01",
@@ -34604,7 +34604,9 @@
         "ats": "pagewatch",
         "ok": "2026-12-25",
         "n": 1,
-        "nz": "2026-12-25"
+        "nz": "2026-12-25",
+        "err": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
+        "ef": "2026-12-25"
       },
       "Quant SPA: FlexTrade Systems": {
         "since": "2026-10-01",
@@ -38926,7 +38928,7 @@
   },
   "https://modmed.wd501.myworkdayjobs.com/en-us/modmed12/job/boca-raton-fl/software-engineering-intern_r5148": {
     "title": "Software Engineering Intern",
-    "url": "https://modmed.wd501.myworkdayjobs.com/en-US/modmed12/job/Boca-Raton-FL/Software-Engineering-Intern_R5148",
+    "url": "https://modmed.wd501.myworkdayjobs.com/en-US/ModMed12/job/Boca-Raton-FL/Software-Engineering-Intern_R5148",
     "sig": "modmed|software engineering intern"
   },
   "https://jobs.lever.co/genbio/7d0b5764-48ce-4d06-93d2-431742d35604": {
@@ -38966,7 +38968,7 @@
   },
   "https://badgermeter.wd5.myworkdayjobs.com/en-us/us_careersite/job/us----ca---escondido-facility/software-engineering-intern_4645": {
     "title": "Software Engineering Intern",
-    "url": "https://badgermeter.wd5.myworkdayjobs.com/en-US/us_careersite/job/US----CA---Escondido-Facility/Software-Engineering-Intern_4645",
+    "url": "https://badgermeter.wd5.myworkdayjobs.com/en-US/US_CareerSite/job/US----CA---Escondido-Facility/Software-Engineering-Intern_4645",
     "sig": "badgermeter|software engineering intern"
   },
   "https://job-boards.eu.greenhouse.io/cambridgeconsultantslimited/jobs/4971704101": {
@@ -58975,8 +58977,8 @@
   },
   "https://boseallaboutme.wd503.myworkdayjobs.com/en-us/bose_careers/job/us-ma---framingham/software-dsp-research-engineer-co-op_r29369": {
     "title": "Software/DSP Research Engineer Co-op",
-    "url": "https://boseallaboutme.wd503.myworkdayjobs.com/en-US/bose_careers/job/US-MA---Framingham/Software-DSP-Research-Engineer-Co-op_R29369",
-    "sig": "bose|software dsp research engineer coop"
+    "url": "https://boseallaboutme.wd503.myworkdayjobs.com/en-US/Bose_Careers/job/US-MA---Framingham/Software-DSP-Research-Engineer-Co-op_R29369",
+    "sig": "boseallaboutme|software dsp research engineer coop"
   },
   "https://job-boards.greenhouse.io/schonfeld/jobs/8350719": {
     "title": "2027 Emerging Markets and Delta One Quantitative Researcher/Strat Intern",
@@ -59974,7 +59976,7 @@
   },
   "https://badgermeter.wd5.myworkdayjobs.com/en-us/us_careersite/job/us---wi---milwaukee-hq/firmware-test-engineer-intern_4675": {
     "title": "Firmware Test Engineer Intern",
-    "url": "https://badgermeter.wd5.myworkdayjobs.com/en-US/us_careersite/job/US---WI---Milwaukee-HQ/Firmware-Test-Engineer-Intern_4675",
+    "url": "https://badgermeter.wd5.myworkdayjobs.com/en-US/US_CareerSite/job/US---WI---Milwaukee-HQ/Firmware-Test-Engineer-Intern_4675",
     "sig": "badgermeter|firmware test engineer intern"
   },
   "https://highmarkhealth.wd1.myworkdayjobs.com/en-us/highmark/job/pa-working-at-home---pennsylvania/summer-2027-predictive-modeling---data-science-graduate-intern_j288333": {
@@ -61875,8 +61877,8 @@
     "sig": "federalreservesystem|statistics intern"
   },
   "https://rockwellautomation.wd1.myworkdayjobs.com/en-us/external_rockwell_automation/job/milwaukee-wisconsin-united-states/intern--firmware-engineering_r26-7922-1": {
-    "title": "Intern, Firmware Engineering",
-    "url": "https://rockwellautomation.wd1.myworkdayjobs.com/en-US/External_Rockwell_Automation/job/Milwaukee-Wisconsin-United-States/Intern--Firmware-Engineering_R26-7922-1",
+    "title": "Intern - Firmware Engineering",
+    "url": "https://rockwellautomation.wd1.myworkdayjobs.com/en-US/external_rockwell_automation/job/Milwaukee-Wisconsin-United-States/Intern--Firmware-Engineering_R26-7922-1",
     "sig": "rockwellautomation|intern firmware engineering"
   },
   "https://rockwellautomation.wd1.myworkdayjobs.com/en-us/external_rockwell_automation/job/mequon-wisconsin-united-states/firmware-engineer-intern_r26-8321": {
@@ -63220,7 +63222,7 @@
     "sig": "lilasciences|coop it ot security analyst"
   },
   "https://job-boards.greenhouse.io/lilasciences/jobs/4472540009": {
-    "title": "Co-op, Software, Applied AI Platform Engineer",
+    "title": "Co-op - Software - Applied AI Platform Engineer",
     "url": "https://job-boards.greenhouse.io/lilasciences/jobs/4472540009",
     "sig": "lilasciences|coop software applied ai platform engineer"
   },
@@ -63410,9 +63412,9 @@
     "sig": "generaldynamicsmissionsystems|full stack software engineer intern"
   },
   "https://go.vansh.nyc/1on": {
-    "title": "Full-Stack Application Development Intern",
-    "url": "https://go.vansh.nyc/1on",
-    "sig": "generaldynamicsmissionsystems|full stack application development intern"
+    "title": "Software Engineering Intern, Agentic Security",
+    "url": "https://go.vansh.nyc/1On",
+    "sig": "proofpoint|software engineering intern agentic security"
   },
   "https://go.vansh.nyc/1ot": {
     "title": "IT AI Intern",
@@ -67668,9 +67670,9 @@
     "sig": "cai|gis software developer intern"
   },
   "https://go.vansh.nyc/1dk": {
-    "title": "Software Engineer Intern",
-    "url": "https://go.vansh.nyc/1dK",
-    "sig": "arrowstreetcapital|software engineer intern"
+    "title": "Data Engineering Intern",
+    "url": "https://go.vansh.nyc/1Dk",
+    "sig": "lutron|data engineering intern"
   },
   "https://go.vansh.nyc/1e9": {
     "title": "Technology Intern, Software Engineering",
@@ -76130,9 +76132,9 @@
     "sig": "lanterisspace|quality engineering intern ai integration data analytics"
   },
   "https://go.vansh.nyc/1un": {
-    "title": "Security Engineer Intern",
-    "url": "https://go.vansh.nyc/1Un",
-    "sig": "oclc|security engineer intern"
+    "title": "Technology Intern, Software Engineering",
+    "url": "https://go.vansh.nyc/1UN",
+    "sig": "allyfinancial|technology intern software engineering"
   },
   "https://go.vansh.nyc/1uc": {
     "title": "Software Engineering Intern, Test Automation",
@@ -77935,7 +77937,7 @@
     "sig": "tmobile|software engineer intern"
   },
   "https://ats.rippling.com/apexanalytix-careers/jobs/e3635442-1882-49d9-b0d3-b8343a7c062a": {
-    "title": "Application Developer Intern",
+    "title": "Application Developer Internship",
     "url": "https://ats.rippling.com/apexanalytix-careers/jobs/e3635442-1882-49d9-b0d3-b8343a7c062a",
     "sig": "apexanalytix|application developer intern"
   },
@@ -83117,5 +83119,230 @@
     "title": "Software Developer Intern",
     "url": "https://siemens.avature.net/en_US/externaljobs/JobDetail/531925",
     "sig": "siemens|software developer intern"
+  },
+  "https://jobs.ashbyhq.com/cypherpunk/79b9582a-87bb-4540-86b9-06d2b4f30df5": {
+    "title": "Software Engineering Intern",
+    "url": "https://jobs.ashbyhq.com/cypherpunk/79b9582a-87bb-4540-86b9-06d2b4f30df5",
+    "sig": "cypherpunk|software engineering intern"
+  },
+  "https://job-boards.greenhouse.io/sertis/jobs/8843973002": {
+    "title": "Data Scientist Intern",
+    "url": "https://job-boards.greenhouse.io/sertis/jobs/8843973002",
+    "sig": "sertis|data scientist intern"
+  },
+  "https://job-boards.greenhouse.io/sertis/jobs/8970273002": {
+    "title": "Software Engineer Intern",
+    "url": "https://job-boards.greenhouse.io/sertis/jobs/8970273002",
+    "sig": "sertis|software engineer intern"
+  },
+  "https://jobs.smartrecruiters.com/netatmo/744000161526839": {
+    "title": "Internship - Android Software Engineer ",
+    "url": "https://jobs.smartrecruiters.com/Netatmo/744000161526839",
+    "sig": "netatmo|intern android software engineer"
+  },
+  "https://jobs.smartrecruiters.com/netatmo/744000155803019": {
+    "title": "Internship – iOS Developer",
+    "url": "https://jobs.smartrecruiters.com/Netatmo/744000155803019",
+    "sig": "netatmo|intern ios developer"
+  },
+  "https://ventrilo.rippling-ats.com/job/690576": {
+    "title": "Software Engineer Intern",
+    "url": "https://ventrilo.rippling-ats.com/job/690576",
+    "sig": "ventriloai|software engineer intern"
+  },
+  "https://lockheedmartin.eightfold.ai/careers/job/996478761923": {
+    "title": "Software Engineering Intern",
+    "url": "https://lockheedmartin.eightfold.ai/careers/job/996478761923",
+    "sig": "lockheedmartin|software engineering intern"
+  },
+  "https://jobs.dayforcehcm.com/en-us/twentysixd/esacareersite/jobs/10780": {
+    "title": "Intern - Software Engineering",
+    "url": "https://jobs.dayforcehcm.com/en-US/twentysixd/esacareersite/jobs/10780",
+    "sig": "twentysixdefense|intern software engineering"
+  },
+  "https://nrel.wd5.myworkdayjobs.com/en-us/nlr/job/golden-co/undergraduate-graduate-intern---quantum-embedding-for-strongly-correlated-materials_r14629": {
+    "title": "Undergraduate/Graduate Intern - Quantum Embedding for Strongly Correlated Materials",
+    "url": "https://nrel.wd5.myworkdayjobs.com/en-US/nlr/job/Golden-CO/Undergraduate-Graduate-Intern---Quantum-Embedding-for-Strongly-Correlated-Materials_R14629",
+    "sig": "nationalrenewableenergylaboratory|undergraduate graduate intern quantum embedding for strongly correlated materials"
+  },
+  "https://ats.rippling.com/apexanalytix-careers/jobs/101ae05c-1f3c-4d80-9f71-216aa078c164": {
+    "title": "Product Management - DevOps Intern - Summer 2027",
+    "url": "https://ats.rippling.com/apexanalytix-careers/jobs/101ae05c-1f3c-4d80-9f71-216aa078c164",
+    "sig": "apexanalytix|product management devops intern"
+  },
+  "https://lockheedmartin.eightfold.ai/careers/job/996477854794": {
+    "title": "Software Engineering Intern - Summer 2027",
+    "url": "https://lockheedmartin.eightfold.ai/careers/job/996477854794",
+    "sig": "lockheedmartin|software engineering intern"
+  },
+  "https://p3it.bamboohr.com/careers/37": {
+    "title": "Cloud Engineer Intern",
+    "url": "https://p3it.bamboohr.com/careers/37",
+    "sig": "plus3itsystems|cloud engineer intern"
+  },
+  "https://jobs.ashbyhq.com/engramme/06517730-61e8-4e73-bd95-2816b391a9d2": {
+    "title": "Full-Stack Software Engineer - Co-op / extended internship",
+    "url": "https://jobs.ashbyhq.com/engramme/06517730-61e8-4e73-bd95-2816b391a9d2",
+    "sig": "engramme|full stack software engineer coop extended intern"
+  },
+  "https://jobs.ashbyhq.com/engramme/9233d3f9-83d2-4967-ad97-176c11e16696": {
+    "title": "Back-End Software Engineer - Co-op / extended internship",
+    "url": "https://jobs.ashbyhq.com/engramme/9233d3f9-83d2-4967-ad97-176c11e16696",
+    "sig": "engramme|back end software engineer coop extended intern"
+  },
+  "https://jobs.ashbyhq.com/skyband%20systems/1e68c6d9-c810-418d-9171-f2a23f013d06": {
+    "title": "Summer 2027 Internship: Software Engineering",
+    "url": "https://jobs.ashbyhq.com/Skyband%20Systems/1e68c6d9-c810-418d-9171-f2a23f013d06",
+    "sig": "skybandsystems|intern software engineering"
+  },
+  "https://ats.rippling.com/apexanalytix-careers/jobs/c2519ae5-9e05-4182-a4ea-7c4cfae6840a": {
+    "title": "IT & Cloud Intern - Summer 2027",
+    "url": "https://ats.rippling.com/apexanalytix-careers/jobs/c2519ae5-9e05-4182-a4ea-7c4cfae6840a",
+    "sig": "apexanalytix|it cloud intern"
+  },
+  "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=d1bbed86-b8f3-4234-bd7b-d96e7853d0dc&jobid=597848": {
+    "title": "Software Engineer Intern - Tulsa",
+    "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=d1bbed86-b8f3-4234-bd7b-d96e7853d0dc&jobId=597848",
+    "sig": "cymstar|software engineer intern tulsa"
+  },
+  "https://go.vansh.nyc/29w": {
+    "title": "AI Center of Excellence Intern",
+    "url": "https://go.vansh.nyc/29w",
+    "sig": "nabors|ai center of excellence intern"
+  },
+  "https://go.vansh.nyc/29x": {
+    "title": "Data & AI Intern",
+    "url": "https://go.vansh.nyc/29x",
+    "sig": "daliofamilyoffice|data ai intern"
+  },
+  "https://go.vansh.nyc/29z": {
+    "title": "Generative Artificial Intelligence & Machine Learning Intern",
+    "url": "https://go.vansh.nyc/29z",
+    "sig": "linde|generative artificial intelligence machine learning intern"
+  },
+  "https://go.vansh.nyc/29f": {
+    "title": "Cloud Developer Intern, Time Tracking",
+    "url": "https://go.vansh.nyc/29F",
+    "sig": "autodesk|cloud developer intern time tracking"
+  },
+  "https://go.vansh.nyc/29n": {
+    "title": "AI Software Engineer Intern, Enterprise Business Services",
+    "url": "https://go.vansh.nyc/29N",
+    "sig": "lockheedmartin|ai software engineer intern enterprise business services"
+  },
+  "https://go.vansh.nyc/29s": {
+    "title": "Analyst Intern, Financial Engineering & Modeling",
+    "url": "https://go.vansh.nyc/29S",
+    "sig": "deloitte|analyst intern financial engineering modeling"
+  },
+  "https://go.vansh.nyc/29u": {
+    "title": "Technology and Transformation Intern, AI and Data, Data Modernization and Migration",
+    "url": "https://go.vansh.nyc/29U",
+    "sig": "deloitte|technology and transformation intern ai and data data modernization and migration"
+  },
+  "https://myjobs.adp.com/stellantisexternalcx/cx/job-details?reqid=5001227195300": {
+    "title": "Planning Student Program Intern - Data Analytics",
+    "url": "https://myjobs.adp.com/stellantisexternalcx/cx/job-details?reqId=5001227195300",
+    "sig": "stellantis|planning student program intern data analytics"
+  },
+  "https://myjobs.adp.com/stellantisexternalcx/cx/job-details?reqid=5001221690206": {
+    "title": "Product Design Office – AI Design Intern - PDO",
+    "url": "https://myjobs.adp.com/stellantisexternalcx/cx/job-details?reqId=5001221690206",
+    "sig": "stellantis|product design office ai design intern pdo"
+  },
+  "https://lamresearch.eightfold.ai/careers/job/1099557272232": {
+    "title": "Computational Software Engineer Intern",
+    "url": "https://lamresearch.eightfold.ai/careers/job/1099557272232",
+    "sig": "lamresearch|computational software engineer intern"
+  },
+  "https://lockheedmartin.eightfold.ai/careers/job/996477642584": {
+    "title": "Cyber Software Engineer Intern - Space",
+    "url": "https://lockheedmartin.eightfold.ai/careers/job/996477642584",
+    "sig": "lockheedmartin|cyber software engineer intern space"
+  },
+  "https://lockheedmartin.eightfold.ai/careers/job/996478412396": {
+    "title": "Computer Vision Summer Intern - Space",
+    "url": "https://lockheedmartin.eightfold.ai/careers/job/996478412396",
+    "sig": "lockheedmartin|computer vision intern space"
+  },
+  "https://lockheedmartin.eightfold.ai/careers/job/996477645556": {
+    "title": "Software Engineer Intern - Technical, Space",
+    "url": "https://lockheedmartin.eightfold.ai/careers/job/996477645556",
+    "sig": "lockheedmartin|software engineer intern technical space"
+  },
+  "https://lockheedmartin.eightfold.ai/careers/job/996478758564": {
+    "title": "Software Engineer Intern - RMS Core",
+    "url": "https://lockheedmartin.eightfold.ai/careers/job/996478758564",
+    "sig": "lockheedmartin|software engineer intern rms core"
+  },
+  "https://ebfr.fa.us2.oraclecloud.com/hcmui/candidateexperience/en/sites/jobs/job/11713": {
+    "title": "C++ Robotics Algorithm Developer Intern",
+    "url": "https://ebfr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobs/job/11713",
+    "sig": "oceaneering|c++ robotics algorithm developer intern"
+  },
+  "https://fa-elhu-saasfaprod1.fa.ocs.oraclecloud.com/hcmui/candidateexperience/en/sites/cx/job/4868": {
+    "title": "Analytics Specialist Intern",
+    "url": "https://fa-elhu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/4868",
+    "sig": "mapei|analytics specialist intern"
+  },
+  "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=cbabd1ae-568b-4f70-933b-3f462f76c1b5&jobid=9201494937563_1&requisitionid=9201494937563_1": {
+    "title": "Full Stack Software Engineer Intern - Summer 2027",
+    "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=cbabd1ae-568b-4f70-933b-3f462f76c1b5&jobId=9201494937563_1&requisitionId=9201494937563_1",
+    "sig": "hiddenlevel|full stack software engineer intern"
+  },
+  "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=4b4de8fd-ec2b-4b8c-b39d-cc22c7092625&jobid=9201071660235_30&requisitionid=9201071660235_30": {
+    "title": "Global Trading Intern",
+    "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=4b4de8fd-ec2b-4b8c-b39d-cc22c7092625&jobId=9201071660235_30&requisitionId=9201071660235_30",
+    "sig": "losangelescapital|global trading intern"
+  },
+  "https://autodesk.eightfold.ai/careers/job/1443153772173": {
+    "title": "Software Developer Intern",
+    "url": "https://autodesk.eightfold.ai/careers/job/1443153772173",
+    "sig": "autodesk|software developer intern"
+  },
+  "https://autodesk.eightfold.ai/careers/job/1443153846546": {
+    "title": "Software Engineer Intern - Time Tracking",
+    "url": "https://autodesk.eightfold.ai/careers/job/1443153846546",
+    "sig": "autodesk|software engineer intern time tracking"
+  },
+  "https://autodesk.eightfold.ai/careers/job/1443154567435": {
+    "title": "Software Developer Intern - Time Tracking",
+    "url": "https://autodesk.eightfold.ai/careers/job/1443154567435",
+    "sig": "autodesk|software developer intern time tracking"
+  },
+  "https://autodesk.eightfold.ai/careers/job/1443154045299": {
+    "title": "Software Engineer Intern - C++/.Net, Time Tracking",
+    "url": "https://autodesk.eightfold.ai/careers/job/1443154045299",
+    "sig": "autodesk|software engineer intern c++ net time tracking"
+  },
+  "https://autodesk.eightfold.ai/careers/job/1443154034919": {
+    "title": "Researcher Intern",
+    "url": "https://autodesk.eightfold.ai/careers/job/1443154034919",
+    "sig": "autodesk|researcher intern"
+  },
+  "https://autodesk.eightfold.ai/careers/job/1443154045294": {
+    "title": "Software Engineer Intern - JavaScript, Time Tracking",
+    "url": "https://autodesk.eightfold.ai/careers/job/1443154045294",
+    "sig": "autodesk|software engineer intern javascript time tracking"
+  },
+  "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=21b5e71b-5e64-4d33-b8de-26ea145e664a&jobid=9200856170953_99&requisitionid=9200856170953_99": {
+    "title": "Product Engineering Intern",
+    "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=21b5e71b-5e64-4d33-b8de-26ea145e664a&jobId=9200856170953_99&requisitionId=9200856170953_99",
+    "sig": "betanxt|product engineering intern"
+  },
+  "https://careers.deloitte.ca/job/montreal,-qc-tech-&-transformation-ai-&-data-data-modernization-&-migration-internship-2027-montreal-qc-h3b-4t9/1458191300/?ats=successfactors": {
+    "title": "Tech & Transformation Intern - AI & Data-Data Modernization & Migration",
+    "url": "https://careers.deloitte.ca/job/Montreal,-QC-Tech-&-Transformation-AI-&-Data-Data-Modernization-&-Migration-Internship-2027-Montreal-QC-H3B-4T9/1458191300/?ats=successfactors",
+    "sig": "deloitte|tech transformation intern ai data data modernization migration"
+  },
+  "https://jobs.dayforcehcm.com/en-us/imgacademy/imgacademycorporatecareers/jobs/10799": {
+    "title": "Research and Insights Intern - Summer 2027",
+    "url": "https://jobs.dayforcehcm.com/en-US/imgacademy/imgacademycorporatecareers/jobs/10799",
+    "sig": "imgacademy|research and insights intern"
+  },
+  "https://jobs.dayforcehcm.com/en-us/fossil/candidateportal/jobs/7301": {
+    "title": "People Analytics Intern",
+    "url": "https://jobs.dayforcehcm.com/en-US/fossil/CANDIDATEPORTAL/jobs/7301",
+    "sig": "fossil|people analytics intern"
   }
 }
