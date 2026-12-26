@@ -26804,7 +26804,7 @@
   },
   "https://symbotic.wd504.myworkdayjobs.com/en-us/symbotic/job/usa-wilmington--ma---hq/software-engineer_r7963": {
     "title": "Intern- Software Engineer",
-    "url": "https://symbotic.wd504.myworkdayjobs.com/en-US/Symbotic/job/USA-Wilmington--MA---HQ/Software-Engineer_R7963",
+    "url": "https://symbotic.wd504.myworkdayjobs.com/en-US/symbotic/job/USA-Wilmington--MA---HQ/Software-Engineer_R7963",
     "sig": "symbotic|intern software engineer"
   },
   "https://symbotic.wd504.myworkdayjobs.com/en-us/symbotic/job/usa-wilmington--ma---hq/data-engineer_r7967": {
@@ -32448,7 +32448,7 @@
         "ats": "greenhouse",
         "token": "anthropic",
         "ok": "2026-12-26",
-        "n": 736,
+        "n": 737,
         "nz": "2026-12-26"
       },
       "Databricks": {
@@ -32550,7 +32550,7 @@
         "since": "2026-10-01",
         "ats": "autodiscover",
         "ok": "2026-12-26",
-        "n": 70639,
+        "n": 69766,
         "nz": "2026-12-26"
       },
       "USAJOBS (NASA / DOE labs / NSA / federal research)": {
@@ -32577,14 +32577,14 @@
         "since": "2026-10-01",
         "ats": "github_json",
         "ok": "2026-12-26",
-        "n": 2616,
+        "n": 2640,
         "nz": "2026-12-26"
       },
       "Tracker: SimplifyJobs Summer2027 (Simplify + Pitt CSC)": {
         "since": "2026-10-01",
         "ats": "github_json",
         "ok": "2026-12-26",
-        "n": 2357,
+        "n": 2494,
         "nz": "2026-12-26"
       },
       "Tracker: NUFT Quant (auto-discovers open boards)": {
@@ -32997,7 +32997,9 @@
         "ats": "pagewatch",
         "ok": "2026-12-26",
         "n": 1,
-        "nz": "2026-12-26"
+        "nz": "2026-12-26",
+        "err": "429 Client Error: Too Many Requests for url: https://cboe.wd1.myworkdayjobs.com/External",
+        "ef": "2026-12-26"
       },
       "Quant SPA: Radix Trading": {
         "since": "2026-10-01",
@@ -33909,16 +33911,16 @@
         "ats": "pagewatch",
         "ok": "2026-12-26",
         "n": 1,
-        "nz": "2026-12-26",
-        "err": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
-        "ef": "2026-12-26"
+        "nz": "2026-12-26"
       },
       "Quant SPA: All Options": {
         "since": "2026-10-01",
         "ats": "pagewatch",
         "ok": "2026-12-26",
         "n": 1,
-        "nz": "2026-12-26"
+        "nz": "2026-12-26",
+        "err": "HTTPSConnectionPool(host='www.alloptions-international.com', port=443): Max retries exceeded with url: /careers/ (Caused by NewConnectionErr",
+        "ef": "2026-12-26"
       },
       "Quant SPA: WEBB Traders": {
         "since": "2026-10-01",
@@ -33932,9 +33934,7 @@
         "ats": "pagewatch",
         "ok": "2026-12-26",
         "n": 1,
-        "nz": "2026-12-26",
-        "err": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
-        "ef": "2026-12-26"
+        "nz": "2026-12-26"
       },
       "Quant SPA: Nyenburgh": {
         "since": "2026-10-01",
@@ -34053,9 +34053,7 @@
         "ats": "pagewatch",
         "ok": "2026-12-26",
         "n": 1,
-        "nz": "2026-12-26",
-        "err": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
-        "ef": "2026-12-26"
+        "nz": "2026-12-26"
       },
       "Quant SPA: DC Energy": {
         "since": "2026-10-01",
@@ -34606,9 +34604,7 @@
         "ats": "pagewatch",
         "ok": "2026-12-26",
         "n": 1,
-        "nz": "2026-12-26",
-        "err": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
-        "ef": "2026-12-26"
+        "nz": "2026-12-26"
       },
       "Quant SPA: FlexTrade Systems": {
         "since": "2026-10-01",
@@ -34775,7 +34771,7 @@
         "ats": "ashby",
         "token": "supabase",
         "ok": "2026-12-26",
-        "n": 78,
+        "n": 77,
         "nz": "2026-12-26"
       },
       "Startup: Clerk": {
@@ -38930,7 +38926,7 @@
   },
   "https://modmed.wd501.myworkdayjobs.com/en-us/modmed12/job/boca-raton-fl/software-engineering-intern_r5148": {
     "title": "Software Engineering Intern",
-    "url": "https://modmed.wd501.myworkdayjobs.com/en-US/ModMed12/job/Boca-Raton-FL/Software-Engineering-Intern_R5148",
+    "url": "https://modmed.wd501.myworkdayjobs.com/en-US/modmed12/job/Boca-Raton-FL/Software-Engineering-Intern_R5148",
     "sig": "modmed|software engineering intern"
   },
   "https://jobs.lever.co/genbio/7d0b5764-48ce-4d06-93d2-431742d35604": {
@@ -56627,8 +56623,8 @@
   },
   "https://cmu.wd115.myworkdayjobs.com/en-us/sei/job/pittsburgh-pa/full-stack-software-development-intern_2025287-2": {
     "title": "Full-Stack Software Development Intern",
-    "url": "https://cmu.wd115.myworkdayjobs.com/en-US/SEI/job/Pittsburgh-PA/Full-Stack-Software-Development-Intern_2025287-2",
-    "sig": "cmu|full stack software development intern"
+    "url": "https://cmu.wd115.myworkdayjobs.com/en-US/sei/job/Pittsburgh-PA/Full-Stack-Software-Development-Intern_2025287-2",
+    "sig": "carnegiemellonuniversity|full stack software development intern"
   },
   "https://hpe.wd5.myworkdayjobs.com/en-us/jobsathpe/job/sunnyvale-california-united-states-of-america/software-engineering-intern_1214146": {
     "title": "Software Engineering Intern",
@@ -57834,8 +57830,8 @@
     "sig": "tecsys|intern developer"
   },
   "https://plexus.wd504.myworkdayjobs.com/en-us/plexus_careers/job/neenah-wi/intern---software-engineer--fall-2026-_r035782": {
-    "title": "Intern - Software Engineer (Summer 2027)",
-    "url": "https://plexus.wd504.myworkdayjobs.com/en-US/Plexus_Careers/job/Neenah-WI/Intern---Software-Engineer--Fall-2026-_R035782",
+    "title": "Intern - Software Engineer - Summer 2027",
+    "url": "https://plexus.wd504.myworkdayjobs.com/en-US/plexus_careers/job/Neenah-WI/Intern---Software-Engineer--Fall-2026-_R035782",
     "sig": "plexus|intern software engineer"
   },
   "https://jobs.lever.co/alice-bob/20b01abb-4357-497f-a854-40e08ce08b10": {
@@ -58979,8 +58975,8 @@
   },
   "https://boseallaboutme.wd503.myworkdayjobs.com/en-us/bose_careers/job/us-ma---framingham/software-dsp-research-engineer-co-op_r29369": {
     "title": "Software/DSP Research Engineer Co-op",
-    "url": "https://boseallaboutme.wd503.myworkdayjobs.com/en-US/Bose_Careers/job/US-MA---Framingham/Software-DSP-Research-Engineer-Co-op_R29369",
-    "sig": "boseallaboutme|software dsp research engineer coop"
+    "url": "https://boseallaboutme.wd503.myworkdayjobs.com/en-US/bose_careers/job/US-MA---Framingham/Software-DSP-Research-Engineer-Co-op_R29369",
+    "sig": "bose|software dsp research engineer coop"
   },
   "https://job-boards.greenhouse.io/schonfeld/jobs/8350719": {
     "title": "2027 Emerging Markets and Delta One Quantitative Researcher/Strat Intern",
@@ -59283,9 +59279,9 @@
     "sig": "bedrockrobotics|software engineer intern fleet platform"
   },
   "https://go.vansh.nyc/1eo": {
-    "title": "Software Engineer Intern",
-    "url": "https://go.vansh.nyc/1eo",
-    "sig": "enfos|software engineer intern"
+    "title": "Simulation Engineer Intern, Neural Rendering",
+    "url": "https://go.vansh.nyc/1eO",
+    "sig": "bedrockrobotics|simulation engineer intern neural rendering"
   },
   "https://go.vansh.nyc/1es": {
     "title": "IAM Cybersecurity Intern",
@@ -75896,7 +75892,7 @@
   "https://fireflyspace.wd115.myworkdayjobs.com/en-us/firefly/job/cedar-park-tx/internship---software-engineering---summer-2027_jr100491": {
     "title": "Internship - Software Engineering - Summer 2027",
     "url": "https://fireflyspace.wd115.myworkdayjobs.com/en-US/firefly/job/Cedar-Park-TX/Internship---Software-Engineering---Summer-2027_JR100491",
-    "sig": "fireflyspace|intern software engineering"
+    "sig": "fireflyaerospace|intern software engineering"
   },
   "https://fireflyspace.wd115.myworkdayjobs.com/en-us/firefly/job/briggs-tx/internship---systems-engineering---summer-2027_jr100494": {
     "title": "Internship - Systems Engineering - Summer 2027",
@@ -76134,9 +76130,9 @@
     "sig": "lanterisspace|quality engineering intern ai integration data analytics"
   },
   "https://go.vansh.nyc/1un": {
-    "title": "Security Engineer Intern",
-    "url": "https://go.vansh.nyc/1Un",
-    "sig": "oclc|security engineer intern"
+    "title": "Technology Intern, Software Engineering",
+    "url": "https://go.vansh.nyc/1UN",
+    "sig": "allyfinancial|technology intern software engineering"
   },
   "https://go.vansh.nyc/1uc": {
     "title": "Software Engineering Intern, Test Automation",
@@ -77549,9 +77545,9 @@
     "sig": "lanterisspace|intern flight software engineering"
   },
   "https://intuitivemachines.wd115.myworkdayjobs.com/en-us/lanterisspace/job/palo-alto-ca/intern--flight-software-integrated-computer-unit--icu-_r24631": {
-    "title": "Intern - Flight Software Integrated Computer Unit - ICU",
+    "title": "Intern, Flight Software Integrated Computer Unit (ICU)",
     "url": "https://intuitivemachines.wd115.myworkdayjobs.com/en-US/lanterisspace/job/Palo-Alto-CA/Intern--Flight-Software-Integrated-Computer-Unit--ICU-_R24631",
-    "sig": "lanterisspace|intern flight software integrated computer unit icu"
+    "sig": "intuitivemachines|intern flight software integrated computer unit icu"
   },
   "https://lockheedmartin.eightfold.ai/careers/job/996478289395": {
     "title": "Software Engineer - Simulation - Intern",
@@ -83396,5 +83392,550 @@
     "title": "Analytics Intern",
     "url": "https://go.vansh.nyc/2a3",
     "sig": "universityoftexasataustin|analytics intern"
+  },
+  "https://job-boards.greenhouse.io/t2earlycareers/jobs/8494689": {
+    "title": "Analytics Intern",
+    "url": "https://job-boards.greenhouse.io/t2earlycareers/jobs/8494689",
+    "sig": "t2earlycareers|analytics intern"
+  },
+  "https://job-boards.greenhouse.io/t2earlycareers/jobs/8494690": {
+    "title": "Corporate Development Intern",
+    "url": "https://job-boards.greenhouse.io/t2earlycareers/jobs/8494690",
+    "sig": "t2earlycareers|corporate development intern"
+  },
+  "https://job-boards.greenhouse.io/t2earlycareers/jobs/8494555": {
+    "title": "ERP Systems Analyst Intern",
+    "url": "https://job-boards.greenhouse.io/t2earlycareers/jobs/8494555",
+    "sig": "t2earlycareers|erp systems analyst intern"
+  },
+  "https://job-boards.greenhouse.io/t2earlycareers/jobs/8494568": {
+    "title": "Systems Administration Intern",
+    "url": "https://job-boards.greenhouse.io/t2earlycareers/jobs/8494568",
+    "sig": "t2earlycareers|systems administration intern"
+  },
+  "https://job-boards.greenhouse.io/enfos/jobs/4469165009": {
+    "title": "Software Engineer Intern (Summer 2027)",
+    "url": "https://job-boards.greenhouse.io/enfos/jobs/4469165009",
+    "sig": "enfos|software engineer intern"
+  },
+  "https://job-boards.greenhouse.io/enfos/jobs/4547269009": {
+    "title": "Software Engineer Intern (Summer 2027)",
+    "url": "https://job-boards.greenhouse.io/enfos/jobs/4547269009",
+    "sig": "enfos|software engineer intern"
+  },
+  "https://job-boards.greenhouse.io/summer_intern_program/jobs/4505575009": {
+    "title": "2027 Summer BIM & VDC AI Automation Intern",
+    "url": "https://job-boards.greenhouse.io/summer_intern_program/jobs/4505575009",
+    "sig": "summerinternprogram|bim vdc ai automation intern"
+  },
+  "https://job-boards.greenhouse.io/summer_intern_program/jobs/4534389009": {
+    "title": "Edged Energy - 2027 Summer Infrastructure Engineering Intern",
+    "url": "https://job-boards.greenhouse.io/summer_intern_program/jobs/4534389009",
+    "sig": "summerinternprogram|edged energy infrastructure engineering intern"
+  },
+  "https://job-boards.greenhouse.io/summer_intern_program/jobs/4469006009": {
+    "title": "Endeavour Infrastructure - 2027 Summer Electrical Engineering Intern",
+    "url": "https://job-boards.greenhouse.io/summer_intern_program/jobs/4469006009",
+    "sig": "summerinternprogram|endeavour infrastructure electrical engineering intern"
+  },
+  "https://job-boards.greenhouse.io/eginterns/jobs/8770427002": {
+    "title": "Summer 2027 Software Development Intern",
+    "url": "https://job-boards.greenhouse.io/eginterns/jobs/8770427002",
+    "sig": "eginterns|software development intern"
+  },
+  "https://willisre.wd107.myworkdayjobs.com/en-us/careers/job/atlanta-us/intern---catastrophe-analytics---advisory_jr309": {
+    "title": "Intern - Catastrophe Analytics & Advisory",
+    "url": "https://willisre.wd107.myworkdayjobs.com/en-US/careers/job/Atlanta-US/Intern---Catastrophe-Analytics---Advisory_JR309",
+    "sig": "willisre|intern catastrophe analytics advisory"
+  },
+  "https://intuitivemachines.wd115.myworkdayjobs.com/en-us/lanterisspace/job/san-jose-ca/intern--v-v-infrastructure_r24639": {
+    "title": "Intern, V&V Infrastructure",
+    "url": "https://intuitivemachines.wd115.myworkdayjobs.com/en-US/lanterisspace/job/San-Jose-CA/Intern--V-V-Infrastructure_R24639",
+    "sig": "intuitivemachines|intern v v infrastructure"
+  },
+  "https://intuitivemachines.wd115.myworkdayjobs.com/en-us/lanterisspace/job/palo-alto-ca/intern--data-analytics-and-automation_r24625": {
+    "title": "Intern, Data Analytics and Automation",
+    "url": "https://intuitivemachines.wd115.myworkdayjobs.com/en-US/lanterisspace/job/Palo-Alto-CA/Intern--Data-Analytics-and-Automation_R24625",
+    "sig": "intuitivemachines|intern data analytics and automation"
+  },
+  "https://intuitivemachines.wd115.myworkdayjobs.com/en-us/lanterisspace/job/palo-alto-ca/intern--rf-communication-systems-engineering_r24616": {
+    "title": "Intern, RF Communication Systems Engineering",
+    "url": "https://intuitivemachines.wd115.myworkdayjobs.com/en-US/lanterisspace/job/Palo-Alto-CA/Intern--RF-Communication-Systems-Engineering_R24616",
+    "sig": "intuitivemachines|intern rf communication systems engineering"
+  },
+  "https://intuitivemachines.wd115.myworkdayjobs.com/en-us/lanterisspace/job/palo-alto-ca/intern--systems-engineering---1300-500-products_r24600": {
+    "title": "Intern, Systems Engineering - 1300/500 Products",
+    "url": "https://intuitivemachines.wd115.myworkdayjobs.com/en-US/lanterisspace/job/Palo-Alto-CA/Intern--Systems-Engineering---1300-500-Products_R24600",
+    "sig": "intuitivemachines|intern systems engineering 500 products"
+  },
+  "https://intuitivemachines.wd115.myworkdayjobs.com/en-us/lanterisspace/job/palo-alto-ca/intern--spacecraft-systems-integration-and-test-development_r24620": {
+    "title": "Intern, Spacecraft Systems Integration and Test Development",
+    "url": "https://intuitivemachines.wd115.myworkdayjobs.com/en-US/lanterisspace/job/Palo-Alto-CA/Intern--Spacecraft-Systems-Integration-and-Test-Development_R24620",
+    "sig": "intuitivemachines|intern spacecraft systems integration and test development"
+  },
+  "https://go.vansh.nyc/2a5": {
+    "title": "Embedded Software Engineer Intern",
+    "url": "https://go.vansh.nyc/2a5",
+    "sig": "spx|embedded software engineer intern"
+  },
+  "https://go.vansh.nyc/2a6": {
+    "title": "Software Engineer Intern, Generative AI",
+    "url": "https://go.vansh.nyc/2a6",
+    "sig": "spx|software engineer intern generative ai"
+  },
+  "https://go.vansh.nyc/2a7": {
+    "title": "Software Engineer Intern, EI Software",
+    "url": "https://go.vansh.nyc/2a7",
+    "sig": "yazaki|software engineer intern ei software"
+  },
+  "https://go.vansh.nyc/2a8": {
+    "title": "Design Automation Development Intern",
+    "url": "https://go.vansh.nyc/2a8",
+    "sig": "millerindustries|design automation development intern"
+  },
+  "https://go.vansh.nyc/2a9": {
+    "title": "Undergraduate Realtime Simulation Programmer Intern",
+    "url": "https://go.vansh.nyc/2a9",
+    "sig": "purdueuniversity|undergraduate realtime simulation programmer intern"
+  },
+  "https://go.vansh.nyc/2ab": {
+    "title": "Research Program Intern, Embedded and AI Systems",
+    "url": "https://go.vansh.nyc/2ab",
+    "sig": "mitlincolnlaboratory|research program intern embedded and ai systems"
+  },
+  "https://go.vansh.nyc/2ac": {
+    "title": "Research Program Intern, AI & Machine Learning Researcher",
+    "url": "https://go.vansh.nyc/2ac",
+    "sig": "mitlincolnlaboratory|research program intern ai machine learning researcher"
+  },
+  "https://go.vansh.nyc/2ad": {
+    "title": "Research Program Intern, Air Traffic Control Systems",
+    "url": "https://go.vansh.nyc/2ad",
+    "sig": "mitlincolnlaboratory|research program intern air traffic control systems"
+  },
+  "https://go.vansh.nyc/2ae": {
+    "title": "Research Program Intern, Homeland Sensors and Analytics",
+    "url": "https://go.vansh.nyc/2ae",
+    "sig": "mitlincolnlaboratory|research program intern homeland sensors and analytics"
+  },
+  "https://go.vansh.nyc/2af": {
+    "title": "Research Program Intern, AI and Geospatial Analysis for Natural Hazards",
+    "url": "https://go.vansh.nyc/2af",
+    "sig": "mitlincolnlaboratory|research program intern ai and geospatial analysis for natural hazards"
+  },
+  "https://go.vansh.nyc/2ag": {
+    "title": "Data Science Intern, R&T",
+    "url": "https://go.vansh.nyc/2ag",
+    "sig": "tgs|data science intern r t"
+  },
+  "https://go.vansh.nyc/2ai": {
+    "title": "Analytics Intern",
+    "url": "https://go.vansh.nyc/2ai",
+    "sig": "arrowseniorliving|analytics intern"
+  },
+  "https://go.vansh.nyc/2aj": {
+    "title": "Software Engineering Developer Intern",
+    "url": "https://go.vansh.nyc/2aj",
+    "sig": "canadiannationalrailway|software engineering developer intern"
+  },
+  "https://go.vansh.nyc/2ak": {
+    "title": "Software Engineer Intern",
+    "url": "https://go.vansh.nyc/2ak",
+    "sig": "canadiannationalrailway|software engineer intern"
+  },
+  "https://go.vansh.nyc/2al": {
+    "title": "Onboard and Network Developer Intern",
+    "url": "https://go.vansh.nyc/2al",
+    "sig": "canadiannationalrailway|onboard and network developer intern"
+  },
+  "https://go.vansh.nyc/2am": {
+    "title": "Engineering Intern, AI Software",
+    "url": "https://go.vansh.nyc/2am",
+    "sig": "hubbell|engineering intern ai software"
+  },
+  "https://go.vansh.nyc/2an": {
+    "title": "Software Engineering Intern, IoT & Device Data Analytics",
+    "url": "https://go.vansh.nyc/2an",
+    "sig": "landisgyr|software engineering intern iot device data analytics"
+  },
+  "https://go.vansh.nyc/2ap": {
+    "title": "Rig Automation Software Engineer Intern",
+    "url": "https://go.vansh.nyc/2ap",
+    "sig": "precisiondrilling|rig automation software engineer intern"
+  },
+  "https://go.vansh.nyc/2aq": {
+    "title": "Software Engineer Intern",
+    "url": "https://go.vansh.nyc/2aq",
+    "sig": "huntingtoningallsindustries|software engineer intern"
+  },
+  "https://go.vansh.nyc/2ar": {
+    "title": "Software Engineer Intern",
+    "url": "https://go.vansh.nyc/2ar",
+    "sig": "huntingtoningallsindustries|software engineer intern"
+  },
+  "https://go.vansh.nyc/2au": {
+    "title": "AI Engineer Intern",
+    "url": "https://go.vansh.nyc/2au",
+    "sig": "newyorkpowerauthority|ai engineer intern"
+  },
+  "https://go.vansh.nyc/2aw": {
+    "title": "Engineering Intern, Software",
+    "url": "https://go.vansh.nyc/2aw",
+    "sig": "hubbell|engineering intern software"
+  },
+  "https://careers.ll.mit.edu/job/lexington-summer-research-program-intern-2027,-advanced-undersea-systems-and-technology-(group-03-37)-ma-02420/1434253400/?ats=successfactors": {
+    "title": "Summer Research Program Intern - Advanced Undersea Systems and Technology Group",
+    "url": "https://careers.ll.mit.edu/job/Lexington-Summer-Research-Program-Intern-2027,-Advanced-Undersea-Systems-and-Technology-(Group-03-37)-MA-02420/1434253400/?ats=successfactors",
+    "sig": "mitlincolnlaboratory|research program intern advanced undersea systems and technology group"
+  },
+  "https://careers.ll.mit.edu/job/lexington-human-health-and-performance-systems-co-op-(january-august-2027)-group-02-24-ma-02420/1441842300/?ats=successfactors": {
+    "title": "Human Health and Performance Systems Co-op",
+    "url": "https://careers.ll.mit.edu/job/Lexington-Human-Health-and-Performance-Systems-Co-op-(January-August-2027)-Group-02-24-MA-02420/1441842300/?ats=successfactors",
+    "sig": "mitlincolnlaboratory|human health and performance systems coop"
+  },
+  "https://careers.ll.mit.edu/job/lexington-summer-research-program-intern-2027,-systems-&-architectures-(group-03-31)-ma-02420/1434252800/?ats=successfactors": {
+    "title": "Summer Research Program Intern - Systems & Architectures, Group",
+    "url": "https://careers.ll.mit.edu/job/Lexington-Summer-Research-Program-Intern-2027,-Systems-&-Architectures-(Group-03-31)-MA-02420/1434252800/?ats=successfactors",
+    "sig": "mitlincolnlaboratory|research program intern systems architectures group"
+  },
+  "https://careers.ll.mit.edu/job/lexington-summer-research-program-intern-2027,-advanced-quantum-technologies-(group-09-98)-ma-02420/1459566700/?ats=successfactors": {
+    "title": "Summer Research Program Intern - Advanced Quantum Technologies Group",
+    "url": "https://careers.ll.mit.edu/job/Lexington-Summer-Research-Program-Intern-2027,-Advanced-Quantum-Technologies-(Group-09-98)-MA-02420/1459566700/?ats=successfactors",
+    "sig": "mitlincolnlaboratory|research program intern advanced quantum technologies group"
+  },
+  "https://careers.ll.mit.edu/job/lexington-summer-research-program-intern-2027,-transportation-safety-and-resilience-(group-04-42)-ma-02420/1459974600/?ats=successfactors": {
+    "title": "Summer Research Program Intern - Transportation Safety and Resilience Group",
+    "url": "https://careers.ll.mit.edu/job/Lexington-Summer-Research-Program-Intern-2027,-Transportation-Safety-and-Resilience-(Group-04-42)-MA-02420/1459974600/?ats=successfactors",
+    "sig": "mitlincolnlaboratory|research program intern transportation safety and resilience group"
+  },
+  "https://careers.ll.mit.edu/job/lexington-summer-research-program-intern-2027,-air-traffic-control-systems-(group-04-43)-ma-02420/1434254800/?ats=successfactors": {
+    "title": "Summer Research Program Intern - Air Traffic Control Systems, Group",
+    "url": "https://careers.ll.mit.edu/job/Lexington-Summer-Research-Program-Intern-2027,-Air-Traffic-Control-Systems-(Group-04-43)-MA-02420/1434254800/?ats=successfactors",
+    "sig": "mitlincolnlaboratory|research program intern air traffic control systems group"
+  },
+  "https://job-boards.greenhouse.io/imanage/jobs/4551811009": {
+    "title": "Applied AI Intern",
+    "url": "https://job-boards.greenhouse.io/imanage/jobs/4551811009",
+    "sig": "imanage|applied ai intern"
+  },
+  "https://careers.ll.mit.edu/job/lexington-biomedical-image-processing-&-machine-learning-co-op,-(jan-aug-2027)-group-02-24-ma-02420/1450626100/?ats=successfactors": {
+    "title": "Biomedical Image Processing & Machine Learning Co-op",
+    "url": "https://careers.ll.mit.edu/job/Lexington-Biomedical-Image-Processing-&-Machine-Learning-Co-Op,-(Jan-Aug-2027)-Group-02-24-MA-02420/1450626100/?ats=successfactors",
+    "sig": "mitlincolnlaboratory|biomedical image processing machine learning coop"
+  },
+  "https://careers.ll.mit.edu/job/lexington-summer-research-program-intern-2027,-tactical-autonomy-(group-10-03)-ma-02420/1456506000/?ats=successfactors": {
+    "title": "Summer Research Program Intern - Tactical Autonomy Group",
+    "url": "https://careers.ll.mit.edu/job/Lexington-Summer-Research-Program-Intern-2027,-Tactical-Autonomy-(Group-10-03)-MA-02420/1456506000/?ats=successfactors",
+    "sig": "mitlincolnlaboratory|research program intern tactical autonomy group"
+  },
+  "https://careers.ll.mit.edu/job/lexington-summer-research-program-intern-2027,-ai-&-machine-learning-researcher-(group-05-52)-ma-02420/1438250000/?ats=successfactors": {
+    "title": "Summer Research Program Intern - AI & Machine Learning Researcher, Group",
+    "url": "https://careers.ll.mit.edu/job/Lexington-Summer-Research-Program-Intern-2027,-AI-&-Machine-Learning-Researcher-(Group-05-52)-MA-02420/1438250000/?ats=successfactors",
+    "sig": "mitlincolnlaboratory|research program intern ai machine learning researcher group"
+  },
+  "https://careers.ll.mit.edu/job/lexington-summer-research-program-intern-2027,-homeland-sensors-and-analytics-(group-45)-ma-02420/1444705100/?ats=successfactors": {
+    "title": "Summer Research Program Intern - Homeland Sensors and Analytics Group",
+    "url": "https://careers.ll.mit.edu/job/Lexington-Summer-Research-Program-Intern-2027,-Homeland-Sensors-and-Analytics-(Group-45)-MA-02420/1444705100/?ats=successfactors",
+    "sig": "mitlincolnlaboratory|research program intern homeland sensors and analytics group"
+  },
+  "https://careers.ll.mit.edu/job/lexington-summer-research-program-graduate-intern-2027,-integrated-missile-defense-technology-(group-03-36)-ma-02420/1439751400/?ats=successfactors": {
+    "title": "Research Program Graduate Intern - Integrated Missile Defense Technology Group",
+    "url": "https://careers.ll.mit.edu/job/Lexington-Summer-Research-Program-Graduate-Intern-2027,-Integrated-Missile-Defense-Technology-(Group-03-36)-MA-02420/1439751400/?ats=successfactors",
+    "sig": "mitlincolnlaboratory|research program graduate intern integrated missile defense technology group"
+  },
+  "https://careers.ll.mit.edu/job/lexington-human-health-and-performance-systems-co-op-(june-december-2027)-group-02-24-ma-02420/1448624200/?ats=successfactors": {
+    "title": "Human Health and Performance Systems Co-op - Group",
+    "url": "https://careers.ll.mit.edu/job/Lexington-Human-Health-and-Performance-Systems-Co-op-(June-December-2027)-Group-02-24-MA-02420/1448624200/?ats=successfactors",
+    "sig": "mitlincolnlaboratory|human health and performance systems coop group"
+  },
+  "https://careers.ll.mit.edu/job/lexington-summer-research-program-intern-2027,-fabrication-engineering-digital-architecture-(group-07-72)-ma-02420/1448736300/?ats=successfactors": {
+    "title": "Summer Research Program Intern - Multiple Teams",
+    "url": "https://careers.ll.mit.edu/job/Lexington-Summer-Research-Program-Intern-2027,-Fabrication-Engineering-Digital-Architecture-(Group-07-72)-MA-02420/1448736300/?ats=successfactors",
+    "sig": "mitlincolnlaboratory|research program intern multiple teams"
+  },
+  "https://careers.ll.mit.edu/job/lexington-summer-research-program-intern-2027,-embedded-and-ai-systems-(group-10-02)-ma-02420/1452673700/?ats=successfactors": {
+    "title": "Summer Research Program Intern - Embedded and AI Systems Group",
+    "url": "https://careers.ll.mit.edu/job/Lexington-Summer-Research-Program-Intern-2027,-Embedded-and-AI-Systems-(Group-10-02)-MA-02420/1452673700/?ats=successfactors",
+    "sig": "mitlincolnlaboratory|research program intern embedded and ai systems group"
+  },
+  "https://lennar.wd1.myworkdayjobs.com/early_careers/job/miami-fl-job-posting-location/intern---software-engineering_r26_0000004291": {
+    "title": "Software Engineer Intern",
+    "url": "https://lennar.wd1.myworkdayjobs.com/Early_Careers/job/Miami-FL-Job-Posting-Location/Intern---Software-Engineering_R26_0000004291",
+    "sig": "lennar|software engineer intern"
+  },
+  "https://lennar.wd1.myworkdayjobs.com/early_careers/job/miami-fl-job-posting-location/intern---data-engineering_r26_0000004248": {
+    "title": "Data Engineer Intern",
+    "url": "https://lennar.wd1.myworkdayjobs.com/Early_Careers/job/Miami-FL-Job-Posting-Location/Intern---Data-Engineering_R26_0000004248",
+    "sig": "lennar|data engineer intern"
+  },
+  "https://lennar.wd1.myworkdayjobs.com/early_careers/job/miami-fl-job-posting-location/future-builder---growth-specialist_r26_0000004516": {
+    "title": "Data Engineer Intern - Growth Specialist",
+    "url": "https://lennar.wd1.myworkdayjobs.com/Early_Careers/job/Miami-FL-Job-Posting-Location/Future-Builder---Growth-Specialist_R26_0000004516",
+    "sig": "lennar|data engineer intern growth specialist"
+  },
+  "https://lennar.wd1.myworkdayjobs.com/early_careers/job/irving-tx-greenway/intern---ai-engineering_r26_0000004288": {
+    "title": "AI Engineer Intern",
+    "url": "https://lennar.wd1.myworkdayjobs.com/Early_Careers/job/Irving-TX-Greenway/Intern---AI-Engineering_R26_0000004288",
+    "sig": "lennar|ai engineer intern"
+  },
+  "https://careers.spx.com/job/elk-grove-village-software-engineering-generative-ai-intern-illi-60007/1448606800/?ats=successfactors": {
+    "title": "Software Engineer Generative AI Intern",
+    "url": "https://careers.spx.com/job/Elk-Grove-Village-Software-Engineering-Generative-AI-Intern-Illi-60007/1448606800/?ats=successfactors",
+    "sig": "spx|software engineer generative ai intern"
+  },
+  "https://mii.wd5.myworkdayjobs.com/mitekinterns/job/greenwood-village-co-usa/software-engineering-intern--mitek-structure-_r06668-1": {
+    "title": "Software Engineer Intern",
+    "url": "https://mii.wd5.myworkdayjobs.com/MiTekInterns/job/Greenwood-Village-CO-USA/Software-Engineering-Intern--MiTek-Structure-_R06668-1",
+    "sig": "mitek|software engineer intern"
+  },
+  "https://mii.wd5.myworkdayjobs.com/mitekinterns/job/earth-city-missouri-usa/data-scientist-intern_r06666-6": {
+    "title": "Data Scientist Intern",
+    "url": "https://mii.wd5.myworkdayjobs.com/MiTekInterns/job/Earth-City-Missouri-USA/Data-Scientist-Intern_R06666-6",
+    "sig": "mitek|data scientist intern"
+  },
+  "https://mii.wd5.myworkdayjobs.com/mitekinterns/job/chesterfield-mo-usa/software-engineering-intern--mitek-production-_r06669-6": {
+    "title": "Software Engineer Intern",
+    "url": "https://mii.wd5.myworkdayjobs.com/MiTekInterns/job/Chesterfield-MO-USA/Software-Engineering-Intern--MiTek-Production-_R06669-6",
+    "sig": "mitek|software engineer intern"
+  },
+  "https://regeneron.wd1.myworkdayjobs.com/us_only_university_relations_career/job/tarrytown/xmlname-2027-summer-intern-ai-ml---data-engineering_r52560": {
+    "title": "AI/ML & Data Engineering Intern",
+    "url": "https://regeneron.wd1.myworkdayjobs.com/us_only_university_relations_career/job/TARRYTOWN/XMLNAME-2027-Summer-Intern-AI-ML---Data-Engineering_R52560",
+    "sig": "regeneronpharmaceuticals|ai ml data engineering intern"
+  },
+  "https://regeneron.wd1.myworkdayjobs.com/us_only_university_relations_career/job/rensselaer/xmlname-2027-summer-intern-data-science---digital-innovation--iops-_r51821": {
+    "title": "Data Science & Digital Innovation Intern - Industrial Operations and Product Supply",
+    "url": "https://regeneron.wd1.myworkdayjobs.com/us_only_university_relations_career/job/RENSSELAER/XMLNAME-2027-Summer-Intern-Data-Science---Digital-Innovation--IOPS-_R51821",
+    "sig": "regeneronpharmaceuticals|data science digital innovation intern industrial operations and product supply"
+  },
+  "https://regeneron.wd1.myworkdayjobs.com/us_only_university_relations_career/job/tarrytown/xmlname-2027-co-op-data-science---digital-innovation--preclinical-manufacturing---research-it-_r51031": {
+    "title": "Data Science & Digital Innovation Co-op - Preclinical Manufacturing & Research IT",
+    "url": "https://regeneron.wd1.myworkdayjobs.com/us_only_university_relations_career/job/TARRYTOWN/XMLNAME-2027-Co-op-Data-Science---Digital-Innovation--Preclinical-Manufacturing---Research-IT-_R51031",
+    "sig": "regeneronpharmaceuticals|data science digital innovation coop preclinical manufacturing research it"
+  },
+  "https://jobs.crh.com/job/atlanta-data-engineering-intern-ga-30328/1468422133/?ats=successfactors": {
+    "title": "Data Engineering Intern",
+    "url": "https://jobs.crh.com/job/Atlanta-Data-Engineering-Intern-GA-30328/1468422133/?ats=successfactors",
+    "sig": "crh|data engineering intern"
+  },
+  "https://regeneron.wd1.myworkdayjobs.com/us_only_university_relations_career/job/tarrytown/xmlname-2027-summer-intern-workplace-strategy---planning-analytics_r53154": {
+    "title": "Workplace Strategy & Planning Analytics Intern",
+    "url": "https://regeneron.wd1.myworkdayjobs.com/us_only_university_relations_career/job/TARRYTOWN/XMLNAME-2027-Summer-Intern-Workplace-Strategy---Planning-Analytics_R53154",
+    "sig": "regeneronpharmaceuticals|workplace strategy planning analytics intern"
+  },
+  "https://jobs.crh.com/job/atlanta-business-intelligence-data-analytics-intern-ga-30328/1468422333/?ats=successfactors": {
+    "title": "Business Intelligence Data Analytics Intern",
+    "url": "https://jobs.crh.com/job/Atlanta-Business-Intelligence-Data-Analytics-Intern-GA-30328/1468422333/?ats=successfactors",
+    "sig": "crh|business intelligence data analytics intern"
+  },
+  "https://regeneron.wd1.myworkdayjobs.com/us_only_university_relations_career/job/rensselaer/xmlname-2027-summer-intern-it---systems--iops-_r51822-1": {
+    "title": "IT & Systems Intern - IOPS",
+    "url": "https://regeneron.wd1.myworkdayjobs.com/us_only_university_relations_career/job/RENSSELAER/XMLNAME-2027-Summer-Intern-IT---Systems--IOPS-_R51822-1",
+    "sig": "regeneronpharmaceuticals|it systems intern iops"
+  },
+  "https://regeneron.wd1.myworkdayjobs.com/us_only_university_relations_career/job/tarrytown/xmlname-2027-summer-intern-data-analytics--dashboards---business-process-automation_r52559": {
+    "title": "Data Analytics Intern - Dashboards & Business Process Automation",
+    "url": "https://regeneron.wd1.myworkdayjobs.com/us_only_university_relations_career/job/TARRYTOWN/XMLNAME-2027-Summer-Intern-Data-Analytics--Dashboards---Business-Process-Automation_R52559",
+    "sig": "regeneronpharmaceuticals|data analytics intern dashboards business process automation"
+  },
+  "https://careers.hubbell.com/job/st_-louis-2027-summer-intern-finance-pricing-data-analytics-intern-mo-63146/1427571200/?ats=successfactors": {
+    "title": "Finance – Pricing Data Analytics Intern",
+    "url": "https://careers.hubbell.com/job/St_-Louis-2027-Summer-Intern-Finance-Pricing-Data-Analytics-Intern-MO-63146/1427571200/?ats=successfactors",
+    "sig": "hubbell|finance pricing data analytics intern"
+  },
+  "https://careers.hubbell.com/job/st_-louis-2027-summer-intern-operations-sap-data-analytics-mo-63146/1421642600/?ats=successfactors": {
+    "title": "Operations Intern - SAP Data Analytics",
+    "url": "https://careers.hubbell.com/job/St_-Louis-2027-Summer-Intern-Operations-SAP-Data-Analytics-MO-63146/1421642600/?ats=successfactors",
+    "sig": "hubbell|operations intern sap data analytics"
+  },
+  "https://careers.hubbell.com/job/st_-louis-2027-summer-intern-finance-analytics-&-reporting-mo-63146/1428998700/?ats=successfactors": {
+    "title": "Finance Intern - Analytics & Reporting",
+    "url": "https://careers.hubbell.com/job/St_-Louis-2027-Summer-Intern-Finance-Analytics-&-Reporting-MO-63146/1428998700/?ats=successfactors",
+    "sig": "hubbell|finance intern analytics reporting"
+  },
+  "https://energytransfer.wd503.myworkdayjobs.com/et/job/houston-texas/intern---power-opt_jr_2610003535-1": {
+    "title": "Power Optimization Intern",
+    "url": "https://energytransfer.wd503.myworkdayjobs.com/ET/job/Houston-Texas/Intern---Power-Opt_JR_2610003535-1",
+    "sig": "energytransferpartners|power optimization intern"
+  },
+  "https://careers.cn.ca/job/montreal-intern-stage-software-engineering-developer-d%c3%a9veloppeur-en-g%c3%a9nie-logiciel-qu%c3%a9b-h3b-2m9/608484517/?ats=successfactors": {
+    "title": "Software Engineering Intern",
+    "url": "https://careers.cn.ca/job/Montreal-Intern-Stage-Software-Engineering-Developer-D%C3%A9veloppeur-en-g%C3%A9nie-logiciel-Qu%C3%A9b-H3B-2M9/608484517/?ats=successfactors",
+    "sig": "canadiannationalrailway|software engineering intern"
+  },
+  "https://careers.chiesi.com/job/boston,-ma-intern,-data-science-&-analytics-summer-2027-ma-02108/1379730757/?ats=successfactors": {
+    "title": "Data Science & Analytics Intern",
+    "url": "https://careers.chiesi.com/job/Boston,-MA-Intern,-Data-Science-&-Analytics-Summer-2027-MA-02108/1379730757/?ats=successfactors",
+    "sig": "chiesi|data science analytics intern"
+  },
+  "https://careers.chiesi.com/job/cary,-nc-intern,-ai-analyst-summer-2027-nc/1380114157/?ats=successfactors": {
+    "title": "AI Analyst Intern",
+    "url": "https://careers.chiesi.com/job/Cary,-NC-Intern,-AI-Analyst-Summer-2027-NC/1380114157/?ats=successfactors",
+    "sig": "chiesi|ai analyst intern"
+  },
+  "https://careers.cn.ca/job/montreal-intern-stage-energy-management-network-operations-gestion-de-l'%c3%a9nergie-exploitation-du-r%c3%a9seau-queb-h3b-2m9/608466117/?ats=successfactors": {
+    "title": "Energy Management Intern - Network Operations",
+    "url": "https://careers.cn.ca/job/Montreal-Intern-Stage-Energy-Management-Network-Operations-Gestion-de-l'%C3%A9nergie-Exploitation-du-r%C3%A9seau-Queb-H3B-2M9/608466117/?ats=successfactors",
+    "sig": "canadiannationalrailway|energy management intern network operations"
+  },
+  "https://careers.cn.ca/job/edmonton-intern-productivit%c3%a9-des-wagons-exploitation-du-r%c3%a9seau-ab-t5l-4x7/608465517/?ats=successfactors": {
+    "title": "Railcar Productivity Intern - Network Operations",
+    "url": "https://careers.cn.ca/job/Edmonton-Intern-Productivit%C3%A9-des-wagons-Exploitation-du-r%C3%A9seau-AB-T5L-4X7/608465517/?ats=successfactors",
+    "sig": "canadiannationalrailway|railcar productivity intern network operations"
+  },
+  "https://opportunities.lamresearch.com/job/waltham-2027-summer-computational-software-engineering-intern-phd-ma-02451/1456206800/?ats=successfactors": {
+    "title": "Computational Software Engineering Intern",
+    "url": "https://opportunities.lamresearch.com/job/Waltham-2027-Summer-Computational-Software-Engineering-Intern-PhD-MA-02451/1456206800/?ats=successfactors",
+    "sig": "lamresearch|computational software engineering intern"
+  },
+  "https://careers.essilorluxottica.com/job/mason-eyemed-business-transformation-&-analytics-summer-2027-intern-oh-45040/1460337833/?ats=successfactors": {
+    "title": "Business Transformation & Analytics Intern",
+    "url": "https://careers.essilorluxottica.com/job/Mason-EyeMed-Business-Transformation-&-Analytics-Summer-2027-Intern-OH-45040/1460337833/?ats=successfactors",
+    "sig": "essilorluxottica|business transformation analytics intern"
+  },
+  "https://jpl.applytojob.com/apply/ytnddzokko/interactive-web-development-intern-summer-2027": {
+    "title": "Interactive / Web Development Intern",
+    "url": "https://jpl.applytojob.com/apply/ytnDdZoKkO/Interactive-Web-Development-Intern-Summer-2027",
+    "sig": "jpl|interactive web development intern"
+  },
+  "https://macomtech.csod.com/ux/ats/careersite/4/requisition/3963/application?c=macomtech": {
+    "title": "Linear Photonics Software Engineer Intern",
+    "url": "https://macomtech.csod.com/ux/ats/careersite/4/requisition/3963/application?c=macomtech",
+    "sig": "macom|linear photonics software engineer intern"
+  },
+  "https://visa.wd5.myworkdayjobs.com/visa_talent_portal/job/gb---cambridge-united-kingdom/software-engineer-intern_ref090467w-3": {
+    "title": "Software Engineer Intern",
+    "url": "https://visa.wd5.myworkdayjobs.com/Visa_Talent_Portal/job/GB---Cambridge-United-Kingdom/Software-Engineer-Intern_REF090467W-3",
+    "sig": "visa|software engineer intern"
+  },
+  "https://jobs.dayforcehcm.com/en-us/price/candidateportal/jobs/5144": {
+    "title": "Systems Assistant Intern",
+    "url": "https://jobs.dayforcehcm.com/en-US/price/CANDIDATEPORTAL/jobs/5144",
+    "sig": "priceindustries|systems assistant intern"
+  },
+  "https://intuitivemachines.wd115.myworkdayjobs.com/lanterisspace/job/san-jose-ca/intern--v-v-infrastructure_r24639": {
+    "title": "Verification and Validation Infrastructure Intern",
+    "url": "https://intuitivemachines.wd115.myworkdayjobs.com/lanterisspace/job/San-Jose-CA/Intern--V-V-Infrastructure_R24639",
+    "sig": "lanterisspacesystems|verification and validation infrastructure intern"
+  },
+  "https://jobs.precisiondrilling.com/job/calgary-data-developer-intern-ab-t2p-1g1/1458745400/?ats=successfactors": {
+    "title": "Data Developer Intern",
+    "url": "https://jobs.precisiondrilling.com/job/Calgary-Data-Developer-Intern-AB-T2P-1G1/1458745400/?ats=successfactors",
+    "sig": "precisiondrilling|data developer intern"
+  },
+  "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=d6e4c144-c430-43ec-afea-c5b61d6b649d&jobid=9200917714848_157&requisitionid=9200917714848_157": {
+    "title": "Data & Analytics Intern",
+    "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=d6e4c144-c430-43ec-afea-c5b61d6b649d&jobId=9200917714848_157&requisitionId=9200917714848_157",
+    "sig": "nationalbasketballplayersassociation|data analytics intern"
+  },
+  "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=d6e4c144-c430-43ec-afea-c5b61d6b649d&jobid=9200918090081_12&requisitionid=9200918090081_12": {
+    "title": "Player Operations, Research & Analytics Intern",
+    "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=d6e4c144-c430-43ec-afea-c5b61d6b649d&jobId=9200918090081_12&requisitionId=9200918090081_12",
+    "sig": "nationalbasketballplayersassociation|player operations research analytics intern"
+  },
+  "https://recruiting.paylocity.com/recruiting/jobs/details/4510538": {
+    "title": "Software Development Intern",
+    "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4510538",
+    "sig": "imagine|software development intern"
+  },
+  "https://careers.qinetiq.com/job/farnborough-software-engineering-year-in-industry-uki-2027-engl/1466750133/?ats=successfactors": {
+    "title": "Software Engineering Year In Industry Placement Intern",
+    "url": "https://careers.qinetiq.com/job/Farnborough-Software-Engineering-Year-In-Industry-UKI-2027-Engl/1466750133/?ats=successfactors",
+    "sig": "qinetiq|software engineering year in industry placement intern"
+  },
+  "https://selective.wd504.myworkdayjobs.com/selective_insurance_careers/job/charlotte-nc/it-information-management-summer-internship---charlotte--nc--hybrid-_jr100029": {
+    "title": "IT Data Engineering Intern",
+    "url": "https://selective.wd504.myworkdayjobs.com/selective_insurance_careers/job/Charlotte-NC/IT-Information-Management-Summer-Internship---Charlotte--NC--Hybrid-_JR100029",
+    "sig": "selectiveinsurance|it data engineering intern"
+  },
+  "https://sargentlundy.wd503.myworkdayjobs.com/sargentlundycareers/job/chicago-il/software-engineer-intern--summer-2027-_jr-2026-25889": {
+    "title": "Software Engineer Intern - Summer 2027",
+    "url": "https://sargentlundy.wd503.myworkdayjobs.com/SargentLundyCareers/job/Chicago-IL/Software-Engineer-Intern--Summer-2027-_JR-2026-25889",
+    "sig": "sargentlundy|software engineer intern"
+  },
+  "https://sargentlundy.wd503.myworkdayjobs.com/sargentlundycareers/job/chicago-il/ai---automation-intern--summer-2027-_jr-2026-25986": {
+    "title": "AI & Automation Intern",
+    "url": "https://sargentlundy.wd503.myworkdayjobs.com/SargentLundyCareers/job/Chicago-IL/AI---Automation-Intern--Summer-2027-_JR-2026-25986",
+    "sig": "sargentlundy|ai automation intern"
+  },
+  "https://sargentlundy.wd503.myworkdayjobs.com/sargentlundycareers/job/wilmington-de/ai---automation-intern--summer-2027-_jr-2026-25857": {
+    "title": "AI & Automation Intern",
+    "url": "https://sargentlundy.wd503.myworkdayjobs.com/SargentLundyCareers/job/Wilmington-DE/AI---Automation-Intern--Summer-2027-_JR-2026-25857",
+    "sig": "sargentlundy|ai automation intern"
+  },
+  "https://etcconnect.clearcompany.com/careers/jobs/536234b0-0ab5-1521-21b7-1836e5ae3bd0/apply": {
+    "title": "Software Engineer Intern",
+    "url": "https://etcconnect.clearcompany.com/careers/jobs/536234b0-0ab5-1521-21b7-1836e5ae3bd0/apply",
+    "sig": "electronictheatrecontrols|software engineer intern"
+  },
+  "https://merl.clearcompany.com/careers/jobs/0d3855f7-b4e2-8dd2-3fb1-4d579610d849/apply": {
+    "title": "Radar/Sensor Reasoning Models Intern",
+    "url": "https://merl.clearcompany.com/careers/jobs/0d3855f7-b4e2-8dd2-3fb1-4d579610d849/apply",
+    "sig": "mitsubishielectricresearchlaboratories|radar sensor reasoning models intern"
+  },
+  "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=3496665c-85f2-452a-8263-0aeb92099601&jobid=9205768640844_66&requisitionid=9205768640844_66": {
+    "title": "Software Engineer Intern",
+    "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=3496665c-85f2-452a-8263-0aeb92099601&jobId=9205768640844_66&requisitionId=9205768640844_66",
+    "sig": "ediblebrands|software engineer intern"
+  },
+  "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=3496665c-85f2-452a-8263-0aeb92099601&jobid=9205768639550_60&requisitionid=9205768639550_60": {
+    "title": "Data Analytics Intern",
+    "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=3496665c-85f2-452a-8263-0aeb92099601&jobId=9205768639550_60&requisitionId=9205768639550_60",
+    "sig": "ediblebrands|data analytics intern"
+  },
+  "https://www.paycomonline.net/v4/ats/web.php/portal/d25120971391831ba4315c705aa7abf1/jobs/424575": {
+    "title": "Data Science Intern - Summer 2027",
+    "url": "https://www.paycomonline.net/v4/ats/web.php/portal/d25120971391831ba4315c705aa7abf1/jobs/424575",
+    "sig": "greaternewyorkmutualinsurance|data science intern"
+  },
+  "https://henkel.csod.com/ux/ats/careersite/1/requisition/87716/application?c=henkel": {
+    "title": "Pricing and Analytics Intern",
+    "url": "https://henkel.csod.com/ux/ats/careersite/1/requisition/87716/application?c=henkel",
+    "sig": "henkel|pricing and analytics intern"
+  },
+  "https://linde.csod.com/ux/ats/careersite/23/requisition/33618/application?c=linde": {
+    "title": "AI/Digital Intern",
+    "url": "https://linde.csod.com/ux/ats/careersite/23/requisition/33618/application?c=linde",
+    "sig": "linde|ai digital intern"
+  },
+  "https://chartway.csod.com/ux/ats/careersite/8/requisition/2368/application?c=chartway": {
+    "title": "Data Engineering Intern",
+    "url": "https://chartway.csod.com/ux/ats/careersite/8/requisition/2368/application?c=chartway",
+    "sig": "chartwaycreditunion|data engineering intern"
+  },
+  "https://greystar.wd1.myworkdayjobs.com/campus/job/remote-michigan-remote-michigan-mi/data-engineering-intern_r0200240": {
+    "title": "Data Engineering Intern",
+    "url": "https://greystar.wd1.myworkdayjobs.com/Campus/job/Remote-Michigan-Remote-Michigan-MI/Data-Engineering-Intern_R0200240",
+    "sig": "greystarworldwide|data engineering intern"
+  },
+  "https://chartway.csod.com/ux/ats/careersite/8/requisition/2372/application?c=chartway": {
+    "title": "Core Developer Intern - Core Developer",
+    "url": "https://chartway.csod.com/ux/ats/careersite/8/requisition/2372/application?c=chartway",
+    "sig": "chartwaycreditunion|core developer intern core developer"
+  },
+  "https://greystar.wd1.myworkdayjobs.com/campus/job/remote-texas-remote-texas-tx/analytics-engineering-intern_r0201258": {
+    "title": "Analytics Engineering Intern",
+    "url": "https://greystar.wd1.myworkdayjobs.com/Campus/job/Remote-Texas-Remote-Texas-TX/Analytics-Engineering-Intern_R0201258",
+    "sig": "greystarworldwide|analytics engineering intern"
+  },
+  "https://stata.clearcompany.com/careers/jobs/9cf06e6c-aac1-5416-38fc-fce92ae5cee0/apply": {
+    "title": "Statistics Intern",
+    "url": "https://stata.clearcompany.com/careers/jobs/9cf06e6c-aac1-5416-38fc-fce92ae5cee0/apply",
+    "sig": "statacorp|statistics intern"
+  },
+  "https://medprou.csod.com/ux/ats/careersite/5/requisition/2184/application?c=medprou": {
+    "title": "Application Developer Intern",
+    "url": "https://medprou.csod.com/ux/ats/careersite/5/requisition/2184/application?c=medprou",
+    "sig": "medpro|application developer intern"
+  },
+  "https://barge.csod.com/ux/ats/careersite/4/requisition/1698/application?c=barge": {
+    "title": "Digital Data and Analytics Intern",
+    "url": "https://barge.csod.com/ux/ats/careersite/4/requisition/1698/application?c=barge",
+    "sig": "bargedesignsolutions|digital data and analytics intern"
+  },
+  "https://recruitingbypaycor.com/career/jobintroduction.action?clientid=8a7883c6974d4d5801977e889d820abb&id=8a7885a8a184742e01a1c0cf8c513fd9": {
+    "title": "Data Analytics Intern - Business Intelligence",
+    "url": "https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883c6974d4d5801977e889d820abb&id=8a7885a8a184742e01a1c0cf8c513fd9",
+    "sig": "elmington|data analytics intern business intelligence"
   }
 }
