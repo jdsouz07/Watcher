@@ -25390,12 +25390,12 @@
     "url": "https://jobs.smartrecruiters.com/RRSGroup/744000150509779"
   },
   "https://priceline.wd1.myworkdayjobs.com/en-us/priceline-collegehiring/job/new-york/software-engineering---full-stack--northeastern-co-op-_r5822": {
-    "title": "Software Engineering - Full Stack - Northeastern Co-op",
+    "title": "Software Engineering - Full Stack (Northeastern Co-op)",
     "url": "https://priceline.wd1.myworkdayjobs.com/en-US/priceline-collegehiring/job/New-York/Software-Engineering---Full-Stack--Northeastern-Co-op-_R5822",
     "sig": "priceline|software engineering full stack northeastern coop"
   },
   "https://priceline.wd1.myworkdayjobs.com/en-us/priceline-collegehiring/job/new-york/software-engineering---web-javascript--northeastern-co-op-_r5818": {
-    "title": "Software Engineering - Web/Javascript - Northeastern Co-op",
+    "title": "Software Engineering - Web/Javascript (Northeastern Co-op)",
     "url": "https://priceline.wd1.myworkdayjobs.com/en-US/priceline-collegehiring/job/New-York/Software-Engineering---Web-Javascript--Northeastern-Co-op-_R5818",
     "sig": "priceline|software engineering web javascript northeastern coop"
   },
@@ -32397,9 +32397,7 @@
         "ats": "workday",
         "ok": "2026-12-27",
         "n": 4,
-        "nz": "2026-12-27",
-        "err": "429 Client Error: Too Many Requests for url: https://arrowstreetcapital.wd5.myworkdayjobs.com/wday/cxs/arrowstreetcapital/Campus_Careers/job",
-        "ef": "2026-12-27"
+        "nz": "2026-12-27"
       },
       "NVIDIA": {
         "since": "2026-10-01",
@@ -32550,7 +32548,7 @@
         "since": "2026-10-01",
         "ats": "autodiscover",
         "ok": "2026-12-27",
-        "n": 70138,
+        "n": 70958,
         "nz": "2026-12-27"
       },
       "USAJOBS (NASA / DOE labs / NSA / federal research)": {
@@ -32577,14 +32575,14 @@
         "since": "2026-10-01",
         "ats": "github_json",
         "ok": "2026-12-27",
-        "n": 2657,
+        "n": 2660,
         "nz": "2026-12-27"
       },
       "Tracker: SimplifyJobs Summer2027 (Simplify + Pitt CSC)": {
         "since": "2026-10-01",
         "ats": "github_json",
         "ok": "2026-12-27",
-        "n": 2507,
+        "n": 2513,
         "nz": "2026-12-27"
       },
       "Tracker: NUFT Quant (auto-discovers open boards)": {
@@ -33927,9 +33925,7 @@
         "ats": "pagewatch",
         "ok": "2026-12-27",
         "n": 1,
-        "nz": "2026-12-27",
-        "err": "HTTPSConnectionPool(host='solutions.marex.com', port=443): Read timed out. (read timeout=15)",
-        "ef": "2026-12-27"
+        "nz": "2026-12-27"
       },
       "Quant SPA: Deep Blue Capital": {
         "since": "2026-10-01",
@@ -34726,7 +34722,7 @@
         "ats": "ashby",
         "token": "elevenlabs",
         "ok": "2026-12-27",
-        "n": 66,
+        "n": 64,
         "nz": "2026-12-27"
       },
       "Startup: Harvey": {
@@ -34871,7 +34867,7 @@
         "ats": "greenhouse",
         "token": "flyzipline",
         "ok": "2026-12-27",
-        "n": 251,
+        "n": 250,
         "nz": "2026-12-27"
       },
       "Startup: Physical Intelligence": {
@@ -38934,7 +38930,7 @@
   },
   "https://modmed.wd501.myworkdayjobs.com/en-us/modmed12/job/boca-raton-fl/software-engineering-intern_r5148": {
     "title": "Software Engineering Intern",
-    "url": "https://modmed.wd501.myworkdayjobs.com/en-US/modmed12/job/Boca-Raton-FL/Software-Engineering-Intern_R5148",
+    "url": "https://modmed.wd501.myworkdayjobs.com/en-US/ModMed12/job/Boca-Raton-FL/Software-Engineering-Intern_R5148",
     "sig": "modmed|software engineering intern"
   },
   "https://jobs.lever.co/genbio/7d0b5764-48ce-4d06-93d2-431742d35604": {
@@ -57838,8 +57834,8 @@
     "sig": "tecsys|intern developer"
   },
   "https://plexus.wd504.myworkdayjobs.com/en-us/plexus_careers/job/neenah-wi/intern---software-engineer--fall-2026-_r035782": {
-    "title": "Intern - Software Engineer - Summer 2027",
-    "url": "https://plexus.wd504.myworkdayjobs.com/en-US/plexus_careers/job/Neenah-WI/Intern---Software-Engineer--Fall-2026-_R035782",
+    "title": "Intern - Software Engineer (Summer 2027)",
+    "url": "https://plexus.wd504.myworkdayjobs.com/en-US/Plexus_Careers/job/Neenah-WI/Intern---Software-Engineer--Fall-2026-_R035782",
     "sig": "plexus|intern software engineer"
   },
   "https://jobs.lever.co/alice-bob/20b01abb-4357-497f-a854-40e08ce08b10": {
@@ -58983,8 +58979,8 @@
   },
   "https://boseallaboutme.wd503.myworkdayjobs.com/en-us/bose_careers/job/us-ma---framingham/software-dsp-research-engineer-co-op_r29369": {
     "title": "Software/DSP Research Engineer Co-op",
-    "url": "https://boseallaboutme.wd503.myworkdayjobs.com/en-US/bose_careers/job/US-MA---Framingham/Software-DSP-Research-Engineer-Co-op_R29369",
-    "sig": "bose|software dsp research engineer coop"
+    "url": "https://boseallaboutme.wd503.myworkdayjobs.com/en-US/Bose_Careers/job/US-MA---Framingham/Software-DSP-Research-Engineer-Co-op_R29369",
+    "sig": "boseallaboutme|software dsp research engineer coop"
   },
   "https://job-boards.greenhouse.io/schonfeld/jobs/8350719": {
     "title": "2027 Emerging Markets and Delta One Quantitative Researcher/Strat Intern",
@@ -67031,9 +67027,9 @@
     "sig": "entegris|product engineering intern"
   },
   "https://entegris.wd1.myworkdayjobs.com/en-us/entegriscareers/job/rockrimmon-colorado-springs-co/automation-and-controls-interns_req-15858-1": {
-    "title": "Automation and Controls Interns",
+    "title": "Automation and Controls Intern",
     "url": "https://entegris.wd1.myworkdayjobs.com/en-US/entegriscareers/job/Rockrimmon-Colorado-Springs-CO/Automation-and-Controls-Interns_REQ-15858-1",
-    "sig": "entegris|automation and controls interns"
+    "sig": "entegris|automation and controls intern"
   },
   "https://labcorp.wd1.myworkdayjobs.com/en-us/external/job/torrance-ca/intern---assay-development---validation_2640398": {
     "title": "Intern - Assay Development & Validation",
@@ -67676,9 +67672,9 @@
     "sig": "cai|gis software developer intern"
   },
   "https://go.vansh.nyc/1dk": {
-    "title": "Software Engineer Intern",
-    "url": "https://go.vansh.nyc/1dK",
-    "sig": "arrowstreetcapital|software engineer intern"
+    "title": "Data Engineering Intern",
+    "url": "https://go.vansh.nyc/1Dk",
+    "sig": "lutron|data engineering intern"
   },
   "https://go.vansh.nyc/1e9": {
     "title": "Technology Intern, Software Engineering",
@@ -84295,5 +84291,50 @@
     "title": "Trading Intern",
     "url": "https://careers.dare.global/jobs/8862519-trading-summer-internship-2027?ats=teamtailor",
     "sig": "dare|trading intern"
+  },
+  "https://entrust.wd1.myworkdayjobs.com/en-us/entrustcareers/job/france---paris-onfido/applied-science-intern---paris--france_r004526": {
+    "title": "Applied Science Intern - Paris, France",
+    "url": "https://entrust.wd1.myworkdayjobs.com/en-US/entrustcareers/job/France---Paris-Onfido/Applied-Science-Intern---Paris--France_R004526",
+    "sig": "entrust|applied science intern paris france"
+  },
+  "https://entrust.wd1.myworkdayjobs.com/en-us/entrustcareers/job/united-kingdom---london-onfido/applied-science-intern---london--uk_r004525": {
+    "title": "Applied Science Intern - London, UK",
+    "url": "https://entrust.wd1.myworkdayjobs.com/en-US/entrustcareers/job/United-Kingdom---London-Onfido/Applied-Science-Intern---London--UK_R004525",
+    "sig": "entrust|applied science intern london uk"
+  },
+  "https://fhlbi.wd1.myworkdayjobs.com/en-us/fhlbi_careers/job/indianapolis/analytics-engineer-intern_r645": {
+    "title": "Analytics Engineer Intern",
+    "url": "https://fhlbi.wd1.myworkdayjobs.com/en-US/FHLBI_Careers/job/Indianapolis/Analytics-Engineer-Intern_R645",
+    "sig": "fhlbi|analytics engineer intern"
+  },
+  "https://entegris.wd1.myworkdayjobs.com/en-us/entegriscareers/job/aurora-il/research-associate-intern---summer-2027_req-15864": {
+    "title": "Research Associate Intern - Summer 2027",
+    "url": "https://entegris.wd1.myworkdayjobs.com/en-US/entegriscareers/job/Aurora-IL/Research-Associate-Intern---Summer-2027_REQ-15864",
+    "sig": "entegris|research associate intern"
+  },
+  "https://selective.wd504.myworkdayjobs.com/en-us/selective_insurance_careers/job/charlotte-nc/it-information-management-summer-internship---charlotte--nc--hybrid-_jr100029": {
+    "title": "IT Data Engineering Summer Internship – Charlotte, NC (Hybrid)",
+    "url": "https://selective.wd504.myworkdayjobs.com/en-US/selective_insurance_careers/job/Charlotte-NC/IT-Information-Management-Summer-Internship---Charlotte--NC--Hybrid-_JR100029",
+    "sig": "selective|it data engineering intern charlotte nc hybrid"
+  },
+  "https://go.vansh.nyc/2bg": {
+    "title": "Data Scientist Intern",
+    "url": "https://go.vansh.nyc/2bg",
+    "sig": "mitek|data scientist intern"
+  },
+  "https://go.vansh.nyc/2bh": {
+    "title": "AI Intern",
+    "url": "https://go.vansh.nyc/2bh",
+    "sig": "mitek|ai intern"
+  },
+  "https://go.vansh.nyc/2bi": {
+    "title": "Software Engineering Intern, Structure",
+    "url": "https://go.vansh.nyc/2bi",
+    "sig": "mitek|software engineering intern structure"
+  },
+  "https://myjobs.adp.com/plymouthrock/cx/job-details?reqid=5001245042200": {
+    "title": "Data Science Intern",
+    "url": "https://myjobs.adp.com/plymouthrock/cx/job-details?reqId=5001245042200",
+    "sig": "plymouthrockassurance|data science intern"
   }
 }
