@@ -32440,7 +32440,7 @@
         "ats": "ashby",
         "token": "openai",
         "ok": "2026-12-27",
-        "n": 878,
+        "n": 877,
         "nz": "2026-12-27"
       },
       "Anthropic": {
@@ -32456,7 +32456,7 @@
         "ats": "greenhouse",
         "token": "databricks",
         "ok": "2026-12-27",
-        "n": 717,
+        "n": 716,
         "nz": "2026-12-27"
       },
       "Page: Microsoft Careers": {
@@ -32550,7 +32550,7 @@
         "since": "2026-10-01",
         "ats": "autodiscover",
         "ok": "2026-12-27",
-        "n": 69842,
+        "n": 70138,
         "nz": "2026-12-27"
       },
       "USAJOBS (NASA / DOE labs / NSA / federal research)": {
@@ -32570,14 +32570,14 @@
         "since": "2026-10-01",
         "ats": "github_md",
         "ok": "2026-12-27",
-        "n": 670,
+        "n": 693,
         "nz": "2026-12-27"
       },
       "Tracker: vanshb03 Summer2027": {
         "since": "2026-10-01",
         "ats": "github_json",
         "ok": "2026-12-27",
-        "n": 2658,
+        "n": 2657,
         "nz": "2026-12-27"
       },
       "Tracker: SimplifyJobs Summer2027 (Simplify + Pitt CSC)": {
@@ -33093,7 +33093,7 @@
         "ats": "ashby",
         "token": "kraken.com",
         "ok": "2026-12-27",
-        "n": 46,
+        "n": 47,
         "nz": "2026-12-27"
       },
       "Startup: Ramp": {
@@ -33927,7 +33927,9 @@
         "ats": "pagewatch",
         "ok": "2026-12-27",
         "n": 1,
-        "nz": "2026-12-27"
+        "nz": "2026-12-27",
+        "err": "HTTPSConnectionPool(host='solutions.marex.com', port=443): Read timed out. (read timeout=15)",
+        "ef": "2026-12-27"
       },
       "Quant SPA: Deep Blue Capital": {
         "since": "2026-10-01",
@@ -34644,7 +34646,7 @@
         "ats": "greenhouse",
         "token": "cloudflare",
         "ok": "2026-12-27",
-        "n": 541,
+        "n": 540,
         "nz": "2026-12-27"
       },
       "Cyber: Datadog": {
@@ -34676,7 +34678,7 @@
         "ats": "greenhouse",
         "token": "stripe",
         "ok": "2026-12-27",
-        "n": 721,
+        "n": 722,
         "nz": "2026-12-27"
       },
       "Startup: Mercury": {
@@ -48199,9 +48201,9 @@
     "sig": "biogen|integrated insights analytics coop nephrology"
   },
   "https://recruiting.paylocity.com/recruiting/jobs/details/3814718": {
-    "title": "Software Engineer Intern, DIADS",
+    "title": "DIADS Software Engineer Intern",
     "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/3814718",
-    "sig": "avarint|software engineer intern diads"
+    "sig": "avarint|diads software engineer intern"
   },
   "https://cisco.wd5.myworkdayjobs.com/cisco_careers/job/usa-research-triangle-park/software-consulting-engineer-i--intern--united-states_2025180": {
     "title": "Software Consulting Engineer I Intern",
@@ -48209,9 +48211,9 @@
     "sig": "cisco|software consulting engineer i intern"
   },
   "https://recruiting.paylocity.com/recruiting/jobs/details/4553481": {
-    "title": "DevOps Intern",
+    "title": "Summer Internship 2027 - DevOps",
     "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4553481",
-    "sig": "electionsystemssoftware|devops intern"
+    "sig": "electionsystemssoftware|intern devops"
   },
   "https://recruiting.paylocity.com/recruiting/jobs/details/4553447": {
     "title": "Software Development Intern",
@@ -48259,9 +48261,9 @@
     "sig": "mastercard|platform engineering intern st louis mo us"
   },
   "https://recruiting.paylocity.com/recruiting/jobs/details/4595767": {
-    "title": "Junior Full Stack Software Engineer Intern",
+    "title": "Junior Full Stack Software Engineer - Part-Time/Internship",
     "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4595767",
-    "sig": "interclypse|junior full stack software engineer intern"
+    "sig": "interclypse|junior full stack software engineer part time intern"
   },
   "https://aero.wd5.myworkdayjobs.com/external/job/el-segundo-ca/xmlname-2027-cloud-solutions-engineer---site-reliability-undergrad-intern_r016936": {
     "title": "Cloud Solutions Engineer Intern, Site Reliability",
@@ -58981,8 +58983,8 @@
   },
   "https://boseallaboutme.wd503.myworkdayjobs.com/en-us/bose_careers/job/us-ma---framingham/software-dsp-research-engineer-co-op_r29369": {
     "title": "Software/DSP Research Engineer Co-op",
-    "url": "https://boseallaboutme.wd503.myworkdayjobs.com/en-US/Bose_Careers/job/US-MA---Framingham/Software-DSP-Research-Engineer-Co-op_R29369",
-    "sig": "boseallaboutme|software dsp research engineer coop"
+    "url": "https://boseallaboutme.wd503.myworkdayjobs.com/en-US/bose_careers/job/US-MA---Framingham/Software-DSP-Research-Engineer-Co-op_R29369",
+    "sig": "bose|software dsp research engineer coop"
   },
   "https://job-boards.greenhouse.io/schonfeld/jobs/8350719": {
     "title": "2027 Emerging Markets and Delta One Quantitative Researcher/Strat Intern",
@@ -63356,9 +63358,9 @@
     "sig": "generaldynamicsmissionsystems|software engineer intern cwl"
   },
   "https://go.vansh.nyc/1nz": {
-    "title": "Software Development Intern",
-    "url": "https://go.vansh.nyc/1nZ",
-    "sig": "tyler|software development intern"
+    "title": "Junior Cybersecurity Intern",
+    "url": "https://go.vansh.nyc/1NZ",
+    "sig": "bmo|junior cybersecurity intern"
   },
   "https://go.vansh.nyc/1o1": {
     "title": "Software Engineer Intern",
@@ -66659,9 +66661,9 @@
     "sig": "humblerobotics|autonomy engineer intern data"
   },
   "https://go.vansh.nyc/1xb": {
-    "title": "Software Test Engineering Intern",
-    "url": "https://go.vansh.nyc/1Xb",
-    "sig": "generaldynamicsmissionsystems|software test engineering intern"
+    "title": "Software Engineer Intern, Simulation",
+    "url": "https://go.vansh.nyc/1XB",
+    "sig": "lockheedmartin|software engineer intern simulation"
   },
   "https://go.vansh.nyc/1xc": {
     "title": "Data Analytics Engineer Intern",
@@ -75898,7 +75900,7 @@
   "https://fireflyspace.wd115.myworkdayjobs.com/en-us/firefly/job/cedar-park-tx/internship---software-engineering---summer-2027_jr100491": {
     "title": "Internship - Software Engineering - Summer 2027",
     "url": "https://fireflyspace.wd115.myworkdayjobs.com/en-US/firefly/job/Cedar-Park-TX/Internship---Software-Engineering---Summer-2027_JR100491",
-    "sig": "fireflyaerospace|intern software engineering"
+    "sig": "fireflyspace|intern software engineering"
   },
   "https://fireflyspace.wd115.myworkdayjobs.com/en-us/firefly/job/briggs-tx/internship---systems-engineering---summer-2027_jr100494": {
     "title": "Internship - Systems Engineering - Summer 2027",
@@ -83155,9 +83157,9 @@
     "sig": "ventriloai|software engineer intern"
   },
   "https://lockheedmartin.eightfold.ai/careers/job/996478761923": {
-    "title": "Software Engineer Intern - RMS Core",
+    "title": "Software Engineering Intern",
     "url": "https://lockheedmartin.eightfold.ai/careers/job/996478761923",
-    "sig": "lockheedmartin|software engineer intern rms core"
+    "sig": "lockheedmartin|software engineering intern"
   },
   "https://jobs.dayforcehcm.com/en-us/twentysixd/esacareersite/jobs/10780": {
     "title": "Intern - Software Engineering",
@@ -83275,9 +83277,9 @@
     "sig": "lockheedmartin|software engineer intern technical space"
   },
   "https://lockheedmartin.eightfold.ai/careers/job/996478758564": {
-    "title": "Software Engineering Intern",
+    "title": "Software Engineer Intern - RMS Core",
     "url": "https://lockheedmartin.eightfold.ai/careers/job/996478758564",
-    "sig": "lockheedmartin|software engineering intern"
+    "sig": "lockheedmartin|software engineer intern rms core"
   },
   "https://ebfr.fa.us2.oraclecloud.com/hcmui/candidateexperience/en/sites/jobs/job/11713": {
     "title": "C++ Robotics Algorithm Developer Intern",
@@ -84188,5 +84190,110 @@
   "rss::95c9227349519f66": {
     "title": "Call For Applications: EDGE Fellowship Program (Up To GBP 15,000 Project Grant) - MSME Africa",
     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOV0lTSzNPTVNmN0V6SGRlVFJMNnVPNVh5dzF0ME1Gc2NWSWhGVjl1eFU4ZXM0cnlNa1VfblF5aHUzVk8tSE1MWDZ5c2tlTmpBMW5ocTM1WUJrRHhIcW1sYkpwNnpadHZqbUJMMF9yMEdoZy11d0NWWHhBSHMtVVFBUy1rdkhBZEo3bFFETzd5cmpRMDdEU3c1UlRxM3dBUUJsbjFZZXpSdkQ?oc=5"
+  },
+  "https://mfs.wd1.myworkdayjobs.com/en-us/mfs-careers/job/singapore/research-analyst-intern_mfs-231043": {
+    "title": "Equity Research Analyst Intern",
+    "url": "https://mfs.wd1.myworkdayjobs.com/en-US/MFS-Careers/job/Singapore/Research-Analyst-Intern_MFS-231043",
+    "sig": "mfs|equity research analyst intern"
+  },
+  "https://jobs.ashbyhq.com/clera/07b5eb62-a8b8-418e-87a3-b18a9201b20a": {
+    "title": "Product Engineer Intern, Mobile",
+    "url": "https://jobs.ashbyhq.com/Clera/07b5eb62-a8b8-418e-87a3-b18a9201b20a",
+    "sig": "clera|product engineer intern mobile"
+  },
+  "https://tbc.wd12.myworkdayjobs.com/en-us/c7a9d1f8-2c44-4f8b-b9e3-7d9a12e5f6ab/job/remote---us/software-engineering-internship_jr933": {
+    "title": "Software Engineering Internship",
+    "url": "https://tbc.wd12.myworkdayjobs.com/en-US/c7a9d1f8-2c44-4f8b-b9e3-7d9a12e5f6ab/job/Remote---US/Software-Engineering-Internship_JR933",
+    "sig": "tbc|software engineering intern"
+  },
+  "https://jobs.jobvite.com/tylertech/job/o5apafwo": {
+    "title": "DevOps Engineer Intern - Summer 2027",
+    "url": "https://jobs.jobvite.com/tylertech/job/o5APAfwO",
+    "sig": "tyler|devops engineer intern"
+  },
+  "https://jobs.jobvite.com/tylertech/job/ouqxafwb": {
+    "title": "Software Development Intern - Year-Round - UMaine Internship Program",
+    "url": "https://jobs.jobvite.com/tylertech/job/ouQXAfwB",
+    "sig": "tyler|software development intern year round umaine intern program"
+  },
+  "https://jobs.jobvite.com/tylertech/job/omapafwv": {
+    "title": "Software Development Intern - Summer 2027",
+    "url": "https://jobs.jobvite.com/tylertech/job/oMAPAfwv",
+    "sig": "tyler|software development intern"
+  },
+  "https://jobs.jobvite.com/tylertech/job/oqfrafwg": {
+    "title": "Software Development Intern - Summer 2027",
+    "url": "https://jobs.jobvite.com/tylertech/job/oQFRAfwG",
+    "sig": "tyler|software development intern"
+  },
+  "https://jobs.jobvite.com/tylertech/job/oavoafwd": {
+    "title": "Software Development Intern - Summer 2027",
+    "url": "https://jobs.jobvite.com/tylertech/job/oAVOAfwD",
+    "sig": "tyler|software development intern"
+  },
+  "https://gh.wd1.myworkdayjobs.com/en-us/gh/job/palo-alto-ca/software-ai-intern_r-101694-1": {
+    "title": "Software AI Intern",
+    "url": "https://gh.wd1.myworkdayjobs.com/en-US/gh/job/Palo-Alto-CA/Software-AI-Intern_R-101694-1",
+    "sig": "guardanthealth|software ai intern"
+  },
+  "https://itw.wd5.myworkdayjobs.com/en-us/external/job/remote-fl---job-posting-location-only/software-development-intern--summer-2027_jr11781": {
+    "title": "Software Development Intern- Summer 2027",
+    "url": "https://itw.wd5.myworkdayjobs.com/en-US/external/job/Remote-FL---Job-Posting-Location-Only/Software-Development-Intern--Summer-2027_JR11781",
+    "sig": "itw|software development intern"
+  },
+  "https://itw.wd5.myworkdayjobs.com/en-us/external/job/remote-tx---job-posting-location-only/software-consultant--summer-2027-intern_jr11778": {
+    "title": "Software Consultant- Summer 2027 Intern",
+    "url": "https://itw.wd5.myworkdayjobs.com/en-US/external/job/Remote-TX---Job-Posting-Location-Only/Software-Consultant--Summer-2027-Intern_JR11778",
+    "sig": "itw|software consultant intern"
+  },
+  "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=030385b6-b9d3-4793-bd14-f4571196a104&jobid=962959": {
+    "title": "Intern I - Software",
+    "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=030385b6-b9d3-4793-bd14-f4571196a104&jobId=962959",
+    "sig": "drivemedical|intern i software"
+  },
+  "https://itw.wd5.myworkdayjobs.com/en-us/external/job/remote-fl---job-posting-location-only/devops-summer-intern-2027_jr11780": {
+    "title": "DevOps Summer Intern 2027",
+    "url": "https://itw.wd5.myworkdayjobs.com/en-US/external/job/Remote-FL---Job-Posting-Location-Only/DevOps-Summer-Intern-2027_JR11780",
+    "sig": "itw|devops intern"
+  },
+  "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=030385b6-b9d3-4793-bd14-f4571196a104&jobid=962880": {
+    "title": "Intern I - Firmware - On Site",
+    "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=030385b6-b9d3-4793-bd14-f4571196a104&jobId=962880",
+    "sig": "drivemedical|intern i firmware on site"
+  },
+  "https://recruiting.paylocity.com/recruiting/jobs/details/4712052": {
+    "title": "Software Development Paid Internship",
+    "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4712052",
+    "sig": "reidpetroleum|software development paid intern"
+  },
+  "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=cbabd1ae-568b-4f70-933b-3f462f76c1b5&jobid=618480": {
+    "title": "Embedded Software Engineering Intern - Summer 2027",
+    "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=cbabd1ae-568b-4f70-933b-3f462f76c1b5&jobId=618480",
+    "sig": "hiddenlevel|embedded software engineering intern"
+  },
+  "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=cbabd1ae-568b-4f70-933b-3f462f76c1b5&jobid=618478": {
+    "title": "Full Stack Software Engineering Intern - Summer 2027",
+    "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=cbabd1ae-568b-4f70-933b-3f462f76c1b5&jobId=618478",
+    "sig": "hiddenlevel|full stack software engineering intern"
+  },
+  "https://recruiting.paylocity.com/recruiting/jobs/details/4528230": {
+    "title": "Software Intern",
+    "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4528230",
+    "sig": "intrepidcontrolsystems|software intern"
+  },
+  "https://recruiting.paylocity.com/recruiting/jobs/details/4507357": {
+    "title": "Software Design Engineer Intern - Onsite: Shakopee - MN",
+    "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4507357",
+    "sig": "kebamerica|software design engineer intern onsite shakopee mn"
+  },
+  "https://go.vansh.nyc/2bd": {
+    "title": "Research Program Intern, CI Cybersecurity, Energy Systems",
+    "url": "https://go.vansh.nyc/2bd",
+    "sig": "mitlincolnlaboratory|research program intern ci cybersecurity energy systems"
+  },
+  "https://careers.dare.global/jobs/8862519-trading-summer-internship-2027?ats=teamtailor": {
+    "title": "Trading Intern",
+    "url": "https://careers.dare.global/jobs/8862519-trading-summer-internship-2027?ats=teamtailor",
+    "sig": "dare|trading intern"
   }
 }
