@@ -24810,9 +24810,9 @@
     "sig": "guardianlife|guardian intern corporate finance risk investment reporting data analytics"
   },
   "https://ntst.wd1.myworkdayjobs.com/en-us/careers/job/overland-park-ks/software-engineer-intern--summer-2027-internship-_r015667": {
-    "title": "Software Engineer Intern (Summer 2027 Internship)",
+    "title": "Software Engineer Intern - Summer 2027 Internship",
     "url": "https://ntst.wd1.myworkdayjobs.com/en-US/careers/job/Overland-Park-KS/Software-Engineer-Intern--Summer-2027-Internship-_R015667",
-    "sig": "ntst|software engineer intern intern"
+    "sig": "netsmart|software engineer intern intern"
   },
   "https://ntst.wd1.myworkdayjobs.com/en-us/careers/job/overland-park-ks/cloud-engineer-future---summer-2027-internship-_r015668": {
     "title": "Cloud Engineer Future - Summer 2027 Internship",
@@ -26804,7 +26804,7 @@
   },
   "https://symbotic.wd504.myworkdayjobs.com/en-us/symbotic/job/usa-wilmington--ma---hq/software-engineer_r7963": {
     "title": "Intern- Software Engineer",
-    "url": "https://symbotic.wd504.myworkdayjobs.com/en-US/symbotic/job/USA-Wilmington--MA---HQ/Software-Engineer_R7963",
+    "url": "https://symbotic.wd504.myworkdayjobs.com/en-US/Symbotic/job/USA-Wilmington--MA---HQ/Software-Engineer_R7963",
     "sig": "symbotic|intern software engineer"
   },
   "https://symbotic.wd504.myworkdayjobs.com/en-us/symbotic/job/usa-wilmington--ma---hq/data-engineer_r7967": {
@@ -30243,9 +30243,9 @@
     "sig": "keenfinity|software engineering intern"
   },
   "https://job-boards.greenhouse.io/formlabsinternships/jobs/8223362": {
-    "title": "Print Pipeline Software Intern - Summer 2027",
+    "title": "Print Pipeline Software Intern (Summer 2027)",
     "url": "https://job-boards.greenhouse.io/formlabsinternships/jobs/8223362",
-    "sig": "formlabs|print pipeline software intern"
+    "sig": "formlabsinternships|print pipeline software intern"
   },
   "https://myhrabc.wd5.myworkdayjobs.com/en-us/global/job/conshohocken-pa/ai-intern_r2613670": {
     "title": "AI Intern",
@@ -32395,11 +32395,9 @@
       "Arrowstreet Capital": {
         "since": "2026-10-01",
         "ats": "workday",
-        "ok": "2026-12-26",
+        "ok": "2026-12-27",
         "n": 4,
-        "nz": "2026-12-26",
-        "err": "429 Client Error: Too Many Requests for url: https://arrowstreetcapital.wd5.myworkdayjobs.com/wday/cxs/arrowstreetcapital/Campus_Careers/job",
-        "ef": "2026-12-27"
+        "nz": "2026-12-27"
       },
       "NVIDIA": {
         "since": "2026-10-01",
@@ -32456,7 +32454,7 @@
         "ats": "greenhouse",
         "token": "databricks",
         "ok": "2026-12-27",
-        "n": 719,
+        "n": 717,
         "nz": "2026-12-27"
       },
       "Page: Microsoft Careers": {
@@ -32550,7 +32548,7 @@
         "since": "2026-10-01",
         "ats": "autodiscover",
         "ok": "2026-12-27",
-        "n": 69850,
+        "n": 70060,
         "nz": "2026-12-27"
       },
       "USAJOBS (NASA / DOE labs / NSA / federal research)": {
@@ -32577,14 +32575,14 @@
         "since": "2026-10-01",
         "ats": "github_json",
         "ok": "2026-12-27",
-        "n": 2653,
+        "n": 2659,
         "nz": "2026-12-27"
       },
       "Tracker: SimplifyJobs Summer2027 (Simplify + Pitt CSC)": {
         "since": "2026-10-01",
         "ats": "github_json",
         "ok": "2026-12-27",
-        "n": 2509,
+        "n": 2510,
         "nz": "2026-12-27"
       },
       "Tracker: NUFT Quant (auto-discovers open boards)": {
@@ -33125,7 +33123,7 @@
         "ats": "greenhouse",
         "token": "scaleai",
         "ok": "2026-12-27",
-        "n": 145,
+        "n": 150,
         "nz": "2026-12-27"
       },
       "Quant/Tech: Anyscale": {
@@ -33818,11 +33816,9 @@
       "Quant SPA: Archelon": {
         "since": "2026-10-01",
         "ats": "pagewatch",
-        "ok": "2026-12-26",
+        "ok": "2026-12-27",
         "n": 1,
-        "nz": "2026-12-26",
-        "err": "403 Client Error: Forbidden for url: https://www.archelon-group.com/",
-        "ef": "2026-12-27"
+        "nz": "2026-12-27"
       },
       "Quant SPA: Bluefin Capital Management": {
         "since": "2026-10-01",
@@ -33883,11 +33879,9 @@
       "Quant SPA: Fulcrum Asset Management": {
         "since": "2026-10-01",
         "ats": "pagewatch",
-        "ok": "2026-12-26",
+        "ok": "2026-12-27",
         "n": 1,
-        "nz": "2026-12-26",
-        "err": "403 Client Error: Forbidden for url: https://www.fulcrumasset.com/",
-        "ef": "2026-12-27"
+        "nz": "2026-12-27"
       },
       "Quant SPA: Flowdesk": {
         "since": "2026-10-01",
@@ -33915,16 +33909,16 @@
         "ats": "pagewatch",
         "ok": "2026-12-27",
         "n": 1,
-        "nz": "2026-12-27"
+        "nz": "2026-12-27",
+        "err": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
+        "ef": "2026-12-27"
       },
       "Quant SPA: All Options": {
         "since": "2026-10-01",
         "ats": "pagewatch",
-        "ok": "2026-12-26",
+        "ok": "2026-12-27",
         "n": 1,
-        "nz": "2026-12-26",
-        "err": "HTTPSConnectionPool(host='www.alloptions-international.com', port=443): Max retries exceeded with url: /careers/ (Caused by NewConnectionErr",
-        "ef": "2026-12-27"
+        "nz": "2026-12-27"
       },
       "Quant SPA: WEBB Traders": {
         "since": "2026-10-01",
@@ -33938,7 +33932,9 @@
         "ats": "pagewatch",
         "ok": "2026-12-27",
         "n": 1,
-        "nz": "2026-12-27"
+        "nz": "2026-12-27",
+        "err": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
+        "ef": "2026-12-27"
       },
       "Quant SPA: Nyenburgh": {
         "since": "2026-10-01",
@@ -34057,7 +34053,9 @@
         "ats": "pagewatch",
         "ok": "2026-12-27",
         "n": 1,
-        "nz": "2026-12-27"
+        "nz": "2026-12-27",
+        "err": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
+        "ef": "2026-12-27"
       },
       "Quant SPA: DC Energy": {
         "since": "2026-10-01",
@@ -34172,11 +34170,9 @@
       "Quant SPA: InCommodities North America": {
         "since": "2026-10-01",
         "ats": "pagewatch",
-        "ok": "2026-12-26",
+        "ok": "2026-12-27",
         "n": 1,
-        "nz": "2026-12-26",
-        "err": "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))",
-        "ef": "2026-12-27"
+        "nz": "2026-12-27"
       },
       "Quant SPA: HC Tech (HC Technologies)": {
         "since": "2026-10-01",
@@ -34526,11 +34522,9 @@
       "Quant SPA: Adaptive Financial Consulting": {
         "since": "2026-10-01",
         "ats": "pagewatch",
-        "ok": "2026-12-26",
+        "ok": "2026-12-27",
         "n": 1,
-        "nz": "2026-12-26",
-        "err": "403 Client Error: Forbidden for url: https://weareadaptive.com/careers/",
-        "ef": "2026-12-27"
+        "nz": "2026-12-27"
       },
       "Quant SPA: Beacon Platform": {
         "since": "2026-10-01",
@@ -34612,7 +34606,9 @@
         "ats": "pagewatch",
         "ok": "2026-12-27",
         "n": 1,
-        "nz": "2026-12-27"
+        "nz": "2026-12-27",
+        "err": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
+        "ef": "2026-12-27"
       },
       "Quant SPA: FlexTrade Systems": {
         "since": "2026-10-01",
@@ -34637,18 +34633,16 @@
       "Quant SPA: Geneva Trading (open positions)": {
         "since": "2026-10-01",
         "ats": "pagewatch",
-        "ok": "2026-12-26",
+        "ok": "2026-12-27",
         "n": 1,
-        "nz": "2026-12-26",
-        "err": "403 Client Error: Forbidden for url: https://www.genevatrading.com/careers-open-positions/",
-        "ef": "2026-12-27"
+        "nz": "2026-12-27"
       },
       "Cyber: Cloudflare": {
         "since": "2026-10-01",
         "ats": "greenhouse",
         "token": "cloudflare",
         "ok": "2026-12-27",
-        "n": 542,
+        "n": 541,
         "nz": "2026-12-27"
       },
       "Cyber: Datadog": {
@@ -35018,11 +35012,9 @@
       "Safety: PIBBSS Fellowship": {
         "since": "2026-11-19",
         "ats": "pagewatch",
-        "ok": "2026-12-26",
+        "ok": "2026-12-27",
         "n": 1,
-        "nz": "2026-12-26",
-        "err": "403 Client Error: Forbidden for url: https://princint.ai/",
-        "ef": "2026-12-27"
+        "nz": "2026-12-27"
       },
       "Safety: LASR Labs": {
         "since": "2026-11-19",
@@ -41484,7 +41476,7 @@
     "sig": "brevanhoward|intern program trading london"
   },
   "https://brevanhoward.wd3.myworkdayjobs.com/en-us/bh_externalcareers/job/new-york/xmlname-2027-summer-internship-program---systematic-trading-technology-software-engineer--new-york_jr101597": {
-    "title": "2027 Summer Internship Program – Systematic Trading Technology Software Engineer, New York",
+    "title": "2027 Summer Internship Program - Systematic Trading Technology Software Engineer - New York",
     "url": "https://brevanhoward.wd3.myworkdayjobs.com/en-US/bh_externalcareers/job/New-York/XMLNAME-2027-Summer-Internship-Program---Systematic-Trading-Technology-Software-Engineer--New-York_JR101597",
     "sig": "brevanhoward|intern program systematic trading technology software engineer new york"
   },
@@ -58987,8 +58979,8 @@
   },
   "https://boseallaboutme.wd503.myworkdayjobs.com/en-us/bose_careers/job/us-ma---framingham/software-dsp-research-engineer-co-op_r29369": {
     "title": "Software/DSP Research Engineer Co-op",
-    "url": "https://boseallaboutme.wd503.myworkdayjobs.com/en-US/bose_careers/job/US-MA---Framingham/Software-DSP-Research-Engineer-Co-op_R29369",
-    "sig": "bose|software dsp research engineer coop"
+    "url": "https://boseallaboutme.wd503.myworkdayjobs.com/en-US/Bose_Careers/job/US-MA---Framingham/Software-DSP-Research-Engineer-Co-op_R29369",
+    "sig": "boseallaboutme|software dsp research engineer coop"
   },
   "https://job-boards.greenhouse.io/schonfeld/jobs/8350719": {
     "title": "2027 Emerging Markets and Delta One Quantitative Researcher/Strat Intern",
@@ -67680,9 +67672,9 @@
     "sig": "cai|gis software developer intern"
   },
   "https://go.vansh.nyc/1dk": {
-    "title": "Software Engineer Intern",
-    "url": "https://go.vansh.nyc/1dK",
-    "sig": "arrowstreetcapital|software engineer intern"
+    "title": "Data Engineering Intern",
+    "url": "https://go.vansh.nyc/1Dk",
+    "sig": "lutron|data engineering intern"
   },
   "https://go.vansh.nyc/1e9": {
     "title": "Technology Intern, Software Engineering",
@@ -69315,7 +69307,7 @@
   },
   "https://lennar.wd1.myworkdayjobs.com/en-us/early_careers/job/miami-fl-job-posting-location/intern---software-engineering_r26_0000004291": {
     "title": "Intern - Software Engineering",
-    "url": "https://lennar.wd1.myworkdayjobs.com/en-US/early_careers/job/Miami-FL-Job-Posting-Location/Intern---Software-Engineering_R26_0000004291",
+    "url": "https://lennar.wd1.myworkdayjobs.com/en-US/Early_Careers/job/Miami-FL-Job-Posting-Location/Intern---Software-Engineering_R26_0000004291",
     "sig": "lennar|intern software engineering"
   },
   "https://recruiting.paylocity.com/recruiting/jobs/details/4507721": {
@@ -70684,22 +70676,22 @@
   },
   "https://lennar.wd1.myworkdayjobs.com/en-us/early_careers/job/miami-fl-job-posting-location/intern---data-engineering_r26_0000004248": {
     "title": "Intern - Data Engineering",
-    "url": "https://lennar.wd1.myworkdayjobs.com/en-US/early_careers/job/Miami-FL-Job-Posting-Location/Intern---Data-Engineering_R26_0000004248",
+    "url": "https://lennar.wd1.myworkdayjobs.com/en-US/Early_Careers/job/Miami-FL-Job-Posting-Location/Intern---Data-Engineering_R26_0000004248",
     "sig": "lennar|intern data engineering"
   },
   "https://lennar.wd1.myworkdayjobs.com/en-us/early_careers/job/irving-tx-greenway/intern---ai-engineering_r26_0000004288": {
     "title": "Intern - AI Engineering",
-    "url": "https://lennar.wd1.myworkdayjobs.com/en-US/early_careers/job/Irving-TX-Greenway/Intern---AI-Engineering_R26_0000004288",
+    "url": "https://lennar.wd1.myworkdayjobs.com/en-US/Early_Careers/job/Irving-TX-Greenway/Intern---AI-Engineering_R26_0000004288",
     "sig": "lennar|intern ai engineering"
   },
   "https://lennar.wd1.myworkdayjobs.com/en-us/early_careers/job/irving-tx-job-posting-location/intern---security-engineer_r26_0000004446": {
     "title": "Intern - Security Engineer",
-    "url": "https://lennar.wd1.myworkdayjobs.com/en-US/early_careers/job/Irving-TX-Job-Posting-Location/Intern---Security-Engineer_R26_0000004446",
+    "url": "https://lennar.wd1.myworkdayjobs.com/en-US/Early_Careers/job/Irving-TX-Job-Posting-Location/Intern---Security-Engineer_R26_0000004446",
     "sig": "lennar|intern security engineer"
   },
   "https://lennar.wd1.myworkdayjobs.com/en-us/early_careers/job/us-national/land-development-intern_r26_0000003979": {
     "title": "Land Development Intern",
-    "url": "https://lennar.wd1.myworkdayjobs.com/en-US/early_careers/job/US-National/Land-Development-Intern_R26_0000003979",
+    "url": "https://lennar.wd1.myworkdayjobs.com/en-US/Early_Careers/job/US-National/Land-Development-Intern_R26_0000003979",
     "sig": "lennar|land development intern"
   },
   "https://materialise.wd103.myworkdayjobs.com/en-us/materialise_jobs/job/kuala-lumpur/software-test-engineer_jr104716": {
@@ -71578,7 +71570,7 @@
     "sig": "dominodatalab|forward deployed engineer intern campus recruiting"
   },
   "https://job-boards.greenhouse.io/dominodatalab/jobs/7992560": {
-    "title": "Software Engineer - Intern - Campus Recruiting 2027",
+    "title": "Software Engineer, Intern - Campus Recruiting 2027",
     "url": "https://job-boards.greenhouse.io/dominodatalab/jobs/7992560",
     "sig": "dominodatalab|software engineer intern campus recruiting"
   },
@@ -84093,5 +84085,70 @@
   "health::2026-W52": {
     "title": "health report checked",
     "url": ""
+  },
+  "https://claytonhomes.wd1.myworkdayjobs.com/en-us/vanderbilt/job/maryville-tn/human-resources-internship_jr136448": {
+    "title": "Learning and Development Internship",
+    "url": "https://claytonhomes.wd1.myworkdayjobs.com/en-US/Vanderbilt/job/Maryville-TN/Human-Resources-Internship_JR136448",
+    "sig": "claytonhomes|learning and development intern"
+  },
+  "https://mtmus.wd5.myworkdayjobs.com/en-us/mtm-internships/job/huntsville/intern--body-weld-digital-systems_req003410": {
+    "title": "Intern, Body Weld Digital Systems",
+    "url": "https://mtmus.wd5.myworkdayjobs.com/en-US/MTM-Internships/job/Huntsville/Intern--Body-Weld-Digital-Systems_REQ003410",
+    "sig": "mtmus|intern body weld digital systems"
+  },
+  "https://nsminc.wd1.myworkdayjobs.com/en-us/novacore_careers/job/conshohocken-pa/it-security-intern_jr-000102": {
+    "title": "IT/Security Intern",
+    "url": "https://nsminc.wd1.myworkdayjobs.com/en-US/Novacore_Careers/job/Conshohocken-PA/IT-Security-Intern_JR-000102",
+    "sig": "nsminc|it security intern"
+  },
+  "https://job-boards.greenhouse.io/clear/jobs/8506274": {
+    "title": "Brand Protection & Security Intelligence Intern",
+    "url": "https://job-boards.greenhouse.io/clear/jobs/8506274",
+    "sig": "clear|brand protection security intelligence intern"
+  },
+  "https://job-boards.greenhouse.io/clear/jobs/8507036": {
+    "title": "Conversational AI & Member Experience Intern",
+    "url": "https://job-boards.greenhouse.io/clear/jobs/8507036",
+    "sig": "clear|conversational ai member experience intern"
+  },
+  "https://greystar.wd1.myworkdayjobs.com/en-us/campus/job/remote-south-carolina-remote-south-carolina-sc/business-systems-intern_r0202160": {
+    "title": "Business Systems Intern",
+    "url": "https://greystar.wd1.myworkdayjobs.com/en-US/Campus/job/Remote-South-Carolina-Remote-South-Carolina-SC/Business-Systems-Intern_R0202160",
+    "sig": "greystar|business systems intern"
+  },
+  "https://greystar.wd1.myworkdayjobs.com/en-us/campus/job/remote-texas-remote-texas-tx/analytics-engineering-intern_r0201258": {
+    "title": "Analytics Engineering Intern",
+    "url": "https://greystar.wd1.myworkdayjobs.com/en-US/Campus/job/Remote-Texas-Remote-Texas-TX/Analytics-Engineering-Intern_R0201258",
+    "sig": "greystar|analytics engineering intern"
+  },
+  "https://greystar.wd1.myworkdayjobs.com/en-us/campus/job/remote-michigan-remote-michigan-mi/data-engineering-intern_r0200240": {
+    "title": "Data Engineering Intern",
+    "url": "https://greystar.wd1.myworkdayjobs.com/en-US/Campus/job/Remote-Michigan-Remote-Michigan-MI/Data-Engineering-Intern_R0200240",
+    "sig": "greystar|data engineering intern"
+  },
+  "https://go.vansh.nyc/2az": {
+    "title": "Data Science and AI/Machine Learning Intern",
+    "url": "https://go.vansh.nyc/2aZ",
+    "sig": "fishbeck|data science and ai machine learning intern"
+  },
+  "https://go.vansh.nyc/2b0": {
+    "title": "AI & Automation Engineer Intern",
+    "url": "https://go.vansh.nyc/2b0",
+    "sig": "advancedassemblyproducts|ai automation engineer intern"
+  },
+  "https://go.vansh.nyc/2b1": {
+    "title": "Software Engineer Intern",
+    "url": "https://go.vansh.nyc/2b1",
+    "sig": "acs|software engineer intern"
+  },
+  "https://go.vansh.nyc/2b5": {
+    "title": "Threat Intelligence Launch Intern",
+    "url": "https://go.vansh.nyc/2b5",
+    "sig": "crowdstrike|threat intelligence launch intern"
+  },
+  "https://go.vansh.nyc/2b6": {
+    "title": "Software Development Intern",
+    "url": "https://go.vansh.nyc/2b6",
+    "sig": "spotlight|software development intern"
   }
 }
