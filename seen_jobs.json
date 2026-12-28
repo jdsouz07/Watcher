@@ -32432,7 +32432,7 @@
         "since": "2026-10-01",
         "ats": "amazon",
         "ok": "2026-12-28",
-        "n": 521,
+        "n": 522,
         "nz": "2026-12-28"
       },
       "OpenAI": {
@@ -32471,7 +32471,7 @@
         "ats": "greenhouse",
         "token": "andurilindustries",
         "ok": "2026-12-28",
-        "n": 2646,
+        "n": 2649,
         "nz": "2026-12-28"
       },
       "Palantir": {
@@ -32480,7 +32480,9 @@
         "token": "palantir",
         "ok": "2026-12-28",
         "n": 315,
-        "nz": "2026-12-28"
+        "nz": "2026-12-28",
+        "err": "HTTPSConnectionPool(host='api.lever.co', port=443): Read timed out. (read timeout=15)",
+        "ef": "2026-12-28"
       },
       "Shield AI": {
         "since": "2026-10-01",
@@ -32543,14 +32545,14 @@
         "ats": "greenhouse",
         "token": "imc",
         "ok": "2026-12-28",
-        "n": 141,
+        "n": 139,
         "nz": "2026-12-28"
       },
       "AUTO-DISCOVER (all boards found in trackers)": {
         "since": "2026-10-01",
         "ats": "autodiscover",
         "ok": "2026-12-28",
-        "n": 69879,
+        "n": 68633,
         "nz": "2026-12-28"
       },
       "USAJOBS (NASA / DOE labs / NSA / federal research)": {
@@ -32584,14 +32586,14 @@
         "since": "2026-10-01",
         "ats": "github_json",
         "ok": "2026-12-28",
-        "n": 2518,
+        "n": 2529,
         "nz": "2026-12-28"
       },
       "Tracker: NUFT Quant (auto-discovers open boards)": {
         "since": "2026-10-01",
         "ats": "nuft",
         "ok": "2026-12-28",
-        "n": 111,
+        "n": 110,
         "nz": "2026-12-28"
       },
       "Startup: YC events": {
@@ -32612,7 +32614,7 @@
         "ats": "greenhouse",
         "token": "davinciderivatives",
         "ok": "2026-12-28",
-        "n": 22,
+        "n": 21,
         "nz": "2026-12-28"
       },
       "Bessemer Fellows (relaunch detector)": {
@@ -32815,7 +32817,7 @@
         "ats": "greenhouse",
         "token": "schonfeld",
         "ok": "2026-12-28",
-        "n": 60,
+        "n": 64,
         "nz": "2026-12-28"
       },
       "Quant: Squarepoint": {
@@ -32847,7 +32849,7 @@
         "ats": "greenhouse",
         "token": "virtu",
         "ok": "2026-12-28",
-        "n": 41,
+        "n": 40,
         "nz": "2026-12-28"
       },
       "Quant: Voloridge": {
@@ -33069,7 +33071,7 @@
         "ats": "greenhouse",
         "token": "galaxydigitalservices",
         "ok": "2026-12-28",
-        "n": 59,
+        "n": 58,
         "nz": "2026-12-28"
       },
       "Quant/Tech: B2C2": {
@@ -33425,7 +33427,7 @@
         "ats": "greenhouse",
         "token": "falconx",
         "ok": "2026-12-28",
-        "n": 17,
+        "n": 16,
         "nz": "2026-12-28"
       },
       "Quant: Anchorage Digital": {
@@ -33712,7 +33714,7 @@
         "ats": "greenhouse",
         "token": "alpaca",
         "ok": "2026-12-28",
-        "n": 72,
+        "n": 71,
         "nz": "2026-12-28"
       },
       "Quant: Trumid": {
@@ -34644,7 +34646,7 @@
         "ats": "greenhouse",
         "token": "cloudflare",
         "ok": "2026-12-28",
-        "n": 541,
+        "n": 537,
         "nz": "2026-12-28"
       },
       "Cyber: Datadog": {
@@ -34652,7 +34654,7 @@
         "ats": "greenhouse",
         "token": "datadog",
         "ok": "2026-12-28",
-        "n": 375,
+        "n": 374,
         "nz": "2026-12-28"
       },
       "Startup: Figma": {
@@ -34676,7 +34678,7 @@
         "ats": "greenhouse",
         "token": "stripe",
         "ok": "2026-12-28",
-        "n": 722,
+        "n": 721,
         "nz": "2026-12-28"
       },
       "Startup: Mercury": {
@@ -34732,7 +34734,7 @@
         "ats": "ashby",
         "token": "harvey",
         "ok": "2026-12-28",
-        "n": 328,
+        "n": 326,
         "nz": "2026-12-28"
       },
       "Startup: Glean": {
@@ -34740,7 +34742,7 @@
         "ats": "greenhouse",
         "token": "gleanwork",
         "ok": "2026-12-28",
-        "n": 112,
+        "n": 111,
         "nz": "2026-12-28"
       },
       "Startup: Baseten": {
@@ -38932,7 +38934,7 @@
   },
   "https://modmed.wd501.myworkdayjobs.com/en-us/modmed12/job/boca-raton-fl/software-engineering-intern_r5148": {
     "title": "Software Engineering Intern",
-    "url": "https://modmed.wd501.myworkdayjobs.com/en-US/ModMed12/job/Boca-Raton-FL/Software-Engineering-Intern_R5148",
+    "url": "https://modmed.wd501.myworkdayjobs.com/en-US/modmed12/job/Boca-Raton-FL/Software-Engineering-Intern_R5148",
     "sig": "modmed|software engineering intern"
   },
   "https://jobs.lever.co/genbio/7d0b5764-48ce-4d06-93d2-431742d35604": {
@@ -41478,7 +41480,7 @@
     "sig": "brevanhoward|intern program trading london"
   },
   "https://brevanhoward.wd3.myworkdayjobs.com/en-us/bh_externalcareers/job/new-york/xmlname-2027-summer-internship-program---systematic-trading-technology-software-engineer--new-york_jr101597": {
-    "title": "2027 Summer Internship Program – Systematic Trading Technology Software Engineer, New York",
+    "title": "2027 Summer Internship Program - Systematic Trading Technology Software Engineer - New York",
     "url": "https://brevanhoward.wd3.myworkdayjobs.com/en-US/bh_externalcareers/job/New-York/XMLNAME-2027-Summer-Internship-Program---Systematic-Trading-Technology-Software-Engineer--New-York_JR101597",
     "sig": "brevanhoward|intern program systematic trading technology software engineer new york"
   },
@@ -54912,7 +54914,7 @@
   "https://job-boards.greenhouse.io/twosixtechnologies/jobs/6236518004": {
     "title": "Systems Software Engineering Intern",
     "url": "https://job-boards.greenhouse.io/twosixtechnologies/jobs/6236518004",
-    "sig": "twosixtechnologies|systems software engineering intern"
+    "sig": "twosix|systems software engineering intern"
   },
   "https://caresource.wd1.myworkdayjobs.com/en-us/caresource/job/remote/xmlname-2027-summer-internship-program---full-stack-ai-development-intern-1_r14181": {
     "title": "2027 Summer Internship Program - Full Stack AI Development Intern-1",
@@ -57836,8 +57838,8 @@
     "sig": "tecsys|intern developer"
   },
   "https://plexus.wd504.myworkdayjobs.com/en-us/plexus_careers/job/neenah-wi/intern---software-engineer--fall-2026-_r035782": {
-    "title": "Intern - Software Engineer - Summer 2027",
-    "url": "https://plexus.wd504.myworkdayjobs.com/en-US/plexus_careers/job/Neenah-WI/Intern---Software-Engineer--Fall-2026-_R035782",
+    "title": "Intern - Software Engineer (Summer 2027)",
+    "url": "https://plexus.wd504.myworkdayjobs.com/en-US/Plexus_Careers/job/Neenah-WI/Intern---Software-Engineer--Fall-2026-_R035782",
     "sig": "plexus|intern software engineer"
   },
   "https://jobs.lever.co/alice-bob/20b01abb-4357-497f-a854-40e08ce08b10": {
@@ -84398,5 +84400,40 @@
     "title": "Business Strategy & Analytics Intern",
     "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=035c77cb-5b5c-4e48-b858-605ab1663076&jobId=9201893862164_38&requisitionId=9201893862164_38",
     "sig": "milwaukeebucks|business strategy analytics intern"
+  },
+  "https://www.amazon.jobs/en/jobs/10563243/technical-infrastructure-program-manager-intern": {
+    "title": "Technical Infrastructure Program Manager Intern",
+    "url": "https://www.amazon.jobs/en/jobs/10563243/technical-infrastructure-program-manager-intern",
+    "sig": "amazon|technical infrastructure program manager intern"
+  },
+  "https://go.vansh.nyc/2bn": {
+    "title": "Cyber Security Intern",
+    "url": "https://go.vansh.nyc/2bn",
+    "sig": "sargentlundy|cyber security intern"
+  },
+  "https://go.vansh.nyc/2bo": {
+    "title": "Agentic AI Developer Intern",
+    "url": "https://go.vansh.nyc/2bo",
+    "sig": "appliedtechnicalservices|agentic ai developer intern"
+  },
+  "https://bmo.wd3.myworkdayjobs.com/privileged/job/toronto-on-can/software-developer--summer-2027--co-op-internship----4-months_r260031568": {
+    "title": "Software Developer Co-op Intern",
+    "url": "https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/Software-Developer--Summer-2027--Co-op-Internship----4-Months_R260031568",
+    "sig": "bankofmontreal|software developer coop intern"
+  },
+  "https://bmo.wd3.myworkdayjobs.com/campus/job/toronto-on-can/cloud-business---strategy-analytics-analyst--summer-2027--co-op-internship----4-months_r260031621-2": {
+    "title": "Cloud Business & Strategy Analytics Analyst Co-op Intern",
+    "url": "https://bmo.wd3.myworkdayjobs.com/Campus/job/Toronto-ON-CAN/Cloud-Business---Strategy-Analytics-Analyst--Summer-2027--Co-op-Internship----4-Months_R260031621-2",
+    "sig": "bankofmontreal|cloud business strategy analytics analyst coop intern"
+  },
+  "https://bmo.wd3.myworkdayjobs.com/campus/job/toronto-on-can/junior-mainframe-developer--summer-2027--co-op-internship----4-months_r260031620-2": {
+    "title": "Junior Mainframe Developer Co-op Intern",
+    "url": "https://bmo.wd3.myworkdayjobs.com/Campus/job/Toronto-ON-CAN/Junior-Mainframe-Developer--Summer-2027--Co-op-Internship----4-Months_R260031620-2",
+    "sig": "bankofmontreal|junior mainframe developer coop intern"
+  },
+  "https://bmo.wd3.myworkdayjobs.com/campus/job/toronto-on-can/data-scientist-intern--summer-2027--co-op-internship----4-months_r260032703-2": {
+    "title": "Data Scientist Intern Co-op",
+    "url": "https://bmo.wd3.myworkdayjobs.com/Campus/job/Toronto-ON-CAN/Data-Scientist-Intern--Summer-2027--Co-op-Internship----4-months_R260032703-2",
+    "sig": "bankofmontreal|data scientist intern coop"
   }
 }
