@@ -32432,7 +32432,7 @@
         "since": "2026-10-01",
         "ats": "amazon",
         "ok": "2026-12-29",
-        "n": 522,
+        "n": 525,
         "nz": "2026-12-29"
       },
       "OpenAI": {
@@ -32456,7 +32456,7 @@
         "ats": "greenhouse",
         "token": "databricks",
         "ok": "2026-12-29",
-        "n": 697,
+        "n": 690,
         "nz": "2026-12-29"
       },
       "Page: Microsoft Careers": {
@@ -32528,9 +32528,7 @@
         "ats": "pagewatch",
         "ok": "2026-12-29",
         "n": 1,
-        "nz": "2026-12-29",
-        "err": "HTTPSConnectionPool(host='careers.gatech.edu', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(h",
-        "ef": "2026-12-29"
+        "nz": "2026-12-29"
       },
       "Flow Traders": {
         "since": "2026-10-01",
@@ -32552,7 +32550,7 @@
         "since": "2026-10-01",
         "ats": "autodiscover",
         "ok": "2026-12-29",
-        "n": 69759,
+        "n": 69234,
         "nz": "2026-12-29"
       },
       "USAJOBS (NASA / DOE labs / NSA / federal research)": {
@@ -32579,14 +32577,14 @@
         "since": "2026-10-01",
         "ats": "github_json",
         "ok": "2026-12-29",
-        "n": 2689,
+        "n": 2692,
         "nz": "2026-12-29"
       },
       "Tracker: SimplifyJobs Summer2027 (Simplify + Pitt CSC)": {
         "since": "2026-10-01",
         "ats": "github_json",
         "ok": "2026-12-29",
-        "n": 2567,
+        "n": 2563,
         "nz": "2026-12-29"
       },
       "Tracker: NUFT Quant (auto-discovers open boards)": {
@@ -32682,7 +32680,7 @@
         "ats": "greenhouse",
         "token": "drweng",
         "ok": "2026-12-29",
-        "n": 137,
+        "n": 138,
         "nz": "2026-12-29"
       },
       "Quant: DV Trading": {
@@ -32746,7 +32744,7 @@
         "ats": "greenhouse",
         "token": "jumptrading",
         "ok": "2026-12-29",
-        "n": 56,
+        "n": 58,
         "nz": "2026-12-29"
       },
       "Quant: Mako Trading": {
@@ -32809,7 +32807,7 @@
         "ats": "greenhouse",
         "token": "quberesearchandtechnologies",
         "ok": "2026-12-29",
-        "n": 204,
+        "n": 205,
         "nz": "2026-12-29"
       },
       "Quant: Schonfeld": {
@@ -32833,7 +32831,7 @@
         "ats": "greenhouse",
         "token": "towerresearchcapital",
         "ok": "2026-12-29",
-        "n": 89,
+        "n": 87,
         "nz": "2026-12-29"
       },
       "Quant: Vatic Labs": {
@@ -33388,7 +33386,7 @@
         "ats": "lever",
         "token": "wintermute-trading",
         "ok": "2026-12-29",
-        "n": 21,
+        "n": 20,
         "nz": "2026-12-29"
       },
       "Quant: GSR": {
@@ -33436,9 +33434,7 @@
         "token": "anchorage",
         "ok": "2026-12-29",
         "n": 9,
-        "nz": "2026-12-29",
-        "err": "HTTPSConnectionPool(host='api.lever.co', port=443): Read timed out. (read timeout=15)",
-        "ef": "2026-12-29"
+        "nz": "2026-12-29"
       },
       "Quant: Auros": {
         "since": "2026-10-01",
@@ -33612,7 +33608,7 @@
         "ats": "lever",
         "token": "kpler",
         "ok": "2026-12-29",
-        "n": 78,
+        "n": 77,
         "nz": "2026-12-29"
       },
       "Quant: Onyx Capital Group": {
@@ -34646,7 +34642,7 @@
         "ats": "greenhouse",
         "token": "cloudflare",
         "ok": "2026-12-29",
-        "n": 536,
+        "n": 534,
         "nz": "2026-12-29"
       },
       "Cyber: Datadog": {
@@ -34654,7 +34650,7 @@
         "ats": "greenhouse",
         "token": "datadog",
         "ok": "2026-12-29",
-        "n": 375,
+        "n": 376,
         "nz": "2026-12-29"
       },
       "Startup: Figma": {
@@ -34678,7 +34674,7 @@
         "ats": "greenhouse",
         "token": "stripe",
         "ok": "2026-12-29",
-        "n": 720,
+        "n": 719,
         "nz": "2026-12-29"
       },
       "Startup: Mercury": {
@@ -34726,7 +34722,7 @@
         "ats": "ashby",
         "token": "elevenlabs",
         "ok": "2026-12-29",
-        "n": 65,
+        "n": 67,
         "nz": "2026-12-29"
       },
       "Startup: Harvey": {
@@ -34742,7 +34738,7 @@
         "ats": "greenhouse",
         "token": "gleanwork",
         "ok": "2026-12-29",
-        "n": 111,
+        "n": 112,
         "nz": "2026-12-29"
       },
       "Startup: Baseten": {
@@ -34989,9 +34985,7 @@
         "token": "metr",
         "ok": "2026-12-29",
         "n": 7,
-        "nz": "2026-12-29",
-        "err": "HTTPSConnectionPool(host='api.lever.co', port=443): Read timed out. (read timeout=15)",
-        "ef": "2026-12-29"
+        "nz": "2026-12-29"
       },
       "Safety: Apollo Research": {
         "since": "2026-11-19",
@@ -58985,8 +58979,8 @@
   },
   "https://boseallaboutme.wd503.myworkdayjobs.com/en-us/bose_careers/job/us-ma---framingham/software-dsp-research-engineer-co-op_r29369": {
     "title": "Software/DSP Research Engineer Co-op",
-    "url": "https://boseallaboutme.wd503.myworkdayjobs.com/en-US/bose_careers/job/US-MA---Framingham/Software-DSP-Research-Engineer-Co-op_R29369",
-    "sig": "bose|software dsp research engineer coop"
+    "url": "https://boseallaboutme.wd503.myworkdayjobs.com/en-US/Bose_Careers/job/US-MA---Framingham/Software-DSP-Research-Engineer-Co-op_R29369",
+    "sig": "boseallaboutme|software dsp research engineer coop"
   },
   "https://job-boards.greenhouse.io/schonfeld/jobs/8350719": {
     "title": "2027 Emerging Markets and Delta One Quantitative Researcher/Strat Intern",
@@ -61222,12 +61216,12 @@
     "sig": "zoox|software engineer intern autonomy software"
   },
   "https://jobs.lever.co/zoox/88f6cb68-1534-44af-80db-10e43c203520": {
-    "title": "Software Engineer Intern, Software Platforms & Product [Summer 2027]",
+    "title": "Software Engineer Intern - Software Platforms & Product - Summer 2027",
     "url": "https://jobs.lever.co/zoox/88f6cb68-1534-44af-80db-10e43c203520",
     "sig": "zoox|software engineer intern software platforms product"
   },
   "https://jobs.lever.co/zoox/8b32157b-ab44-4078-85ea-1d8d7b747a20": {
-    "title": "Software Engineer Intern, Software Systems [Summer 2027]",
+    "title": "Software Engineer Intern - Software Systems - Summer 2027",
     "url": "https://jobs.lever.co/zoox/8b32157b-ab44-4078-85ea-1d8d7b747a20",
     "sig": "zoox|software engineer intern software systems"
   },
@@ -62825,9 +62819,9 @@
     "sig": "arkbluecross|federal employee program developer intern"
   },
   "https://go.vansh.nyc/1lq": {
-    "title": "Software Engineer Intern",
-    "url": "https://go.vansh.nyc/1LQ",
-    "sig": "michaelsstores|software engineer intern"
+    "title": "Data Science Intern",
+    "url": "https://go.vansh.nyc/1lQ",
+    "sig": "zoox|data science intern"
   },
   "https://go.vansh.nyc/1n0": {
     "title": "Software Engineer Intern",
@@ -63430,9 +63424,9 @@
     "sig": "sharpelectronics|it ai intern"
   },
   "https://go.vansh.nyc/1ou": {
-    "title": "Perception Software Engineering Intern, Hardware Test",
-    "url": "https://go.vansh.nyc/1Ou",
-    "sig": "shield|perception software engineering intern hardware test"
+    "title": "Digital Hardware Engineering Intern",
+    "url": "https://go.vansh.nyc/1oU",
+    "sig": "viavisolutions|digital hardware engineering intern"
   },
   "https://go.vansh.nyc/1ov": {
     "title": "ArcGIS Product Engineering Intern",
@@ -70277,9 +70271,9 @@
     "sig": "pacificfusion|controls electrical engineer intern"
   },
   "https://jobs.smartrecruiters.com/resultant/744000162782371": {
-    "title": "Data & Analytics Consultant Intern - Summer 2027 (Hybrid in Indianapolis)",
+    "title": "Data & Analytics Consultant Intern",
     "url": "https://jobs.smartrecruiters.com/Resultant/744000162782371",
-    "sig": "resultant|data analytics consultant intern hybrid in indianapolis"
+    "sig": "resultant|data analytics consultant intern"
   },
   "https://job-boards.greenhouse.io/aon3d/jobs/4504702009": {
     "title": "Software Developer Intern",
@@ -75902,7 +75896,7 @@
   "https://fireflyspace.wd115.myworkdayjobs.com/en-us/firefly/job/cedar-park-tx/internship---software-engineering---summer-2027_jr100491": {
     "title": "Internship - Software Engineering - Summer 2027",
     "url": "https://fireflyspace.wd115.myworkdayjobs.com/en-US/firefly/job/Cedar-Park-TX/Internship---Software-Engineering---Summer-2027_JR100491",
-    "sig": "fireflyaerospace|intern software engineering"
+    "sig": "fireflyspace|intern software engineering"
   },
   "https://fireflyspace.wd115.myworkdayjobs.com/en-us/firefly/job/briggs-tx/internship---systems-engineering---summer-2027_jr100494": {
     "title": "Internship - Systems Engineering - Summer 2027",
@@ -84767,5 +84761,65 @@
     "title": "Software Engineer Intern",
     "url": "https://icims.pinpointhq.com/en/postings/e4ed33cf-6838-4be4-89e5-03c32a81f34b?ats=pinpointhq",
     "sig": "icims|software engineer intern"
+  },
+  "https://jobs.lever.co/woven-by-toyota/a732926c-44b0-460a-81da-e68eb4e73f02": {
+    "title": "Software Engineer, Embedded (Internship)",
+    "url": "https://jobs.lever.co/woven-by-toyota/a732926c-44b0-460a-81da-e68eb4e73f02",
+    "sig": "wovenbytoyota|software engineer embedded intern"
+  },
+  "https://jobs.lever.co/woven-by-toyota/2560d437-1b0f-4fdf-80be-c2e9a1b13296": {
+    "title": "Software Engineer, Tooling (Internship)",
+    "url": "https://jobs.lever.co/woven-by-toyota/2560d437-1b0f-4fdf-80be-c2e9a1b13296",
+    "sig": "wovenbytoyota|software engineer tooling intern"
+  },
+  "https://selfhelp.wd108.myworkdayjobs.com/en-us/self_help_careers/job/fl-jacksonville-kendall/community-engagement-strategy-and-research-intern_r-100596": {
+    "title": "Community Engagement Strategy and Research Intern",
+    "url": "https://selfhelp.wd108.myworkdayjobs.com/en-US/SELF_HELP_CAREERS/job/FL-Jacksonville-Kendall/Community-Engagement-Strategy-and-Research-Intern_R-100596",
+    "sig": "selfhelp|community engagement strategy and research intern"
+  },
+  "https://go.vansh.nyc/28p": {
+    "title": "Manufacturing Software Engineer Intern",
+    "url": "https://go.vansh.nyc/28p",
+    "sig": "veolia|manufacturing software engineer intern"
+  },
+  "https://go.vansh.nyc/2co": {
+    "title": "Embedded Software Engineering Intern",
+    "url": "https://go.vansh.nyc/2co",
+    "sig": "magmaspace|embedded software engineering intern"
+  },
+  "https://go.vansh.nyc/2cp": {
+    "title": "AI Platform Support Engineer Intern",
+    "url": "https://go.vansh.nyc/2cp",
+    "sig": "jackhenry|ai platform support engineer intern"
+  },
+  "https://go.vansh.nyc/2cq": {
+    "title": "Software Engineer Intern, Tooling",
+    "url": "https://go.vansh.nyc/2cq",
+    "sig": "wovenbytoyota|software engineer intern tooling"
+  },
+  "https://go.vansh.nyc/2cr": {
+    "title": "Software Engineer Intern, Embedded",
+    "url": "https://go.vansh.nyc/2cr",
+    "sig": "wovenbytoyota|software engineer intern embedded"
+  },
+  "https://bmo.wd3.myworkdayjobs.com/campus/job/toronto-on-can/software-developer--summer-2027--co-op-internship----12-months_r260031602-2": {
+    "title": "Software Developer Co-op Intern",
+    "url": "https://bmo.wd3.myworkdayjobs.com/Campus/job/Toronto-ON-CAN/Software-Developer--Summer-2027--Co-op-Internship----12-Months_R260031602-2",
+    "sig": "bankofmontreal|software developer coop intern"
+  },
+  "https://omers.wd3.myworkdayjobs.com/omers_external/job/head-office-toronto/student--full-stack-developer--summer-2027--4-months-_jr-8654": {
+    "title": "Full-Stack Developer Intern",
+    "url": "https://omers.wd3.myworkdayjobs.com/omers_external/job/Head-Office-Toronto/Student--Full-Stack-Developer--Summer-2027--4-Months-_JR-8654",
+    "sig": "omers|full stack developer intern"
+  },
+  "https://omers.wd3.myworkdayjobs.com/omers_external/job/toronto-ontario/student--data-engineering--analytics---ai--summer-2027--8-months-_jr-8653": {
+    "title": "Data Engineering Student Intern - Analytics & AI, 8 Months",
+    "url": "https://omers.wd3.myworkdayjobs.com/omers_external/job/Toronto-Ontario/Student--Data-Engineering--Analytics---AI--Summer-2027--8-Months-_JR-8653",
+    "sig": "omers|data engineering student intern analytics ai 8 months"
+  },
+  "https://omers.wd3.myworkdayjobs.com/omers_external/job/toronto-ontario/student--software-engineer--summer-2027--4-months-_jr-8655": {
+    "title": "Software Engineer Co-op",
+    "url": "https://omers.wd3.myworkdayjobs.com/omers_external/job/Toronto-Ontario/Student--Software-Engineer--Summer-2027--4-Months-_JR-8655",
+    "sig": "omers|software engineer coop"
   }
 }
