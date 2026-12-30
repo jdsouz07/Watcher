@@ -1,6 +1,6 @@
 # AI safety opportunities (auto-generated)
 
-_29 open item(s). Rebuilt every sweep: 2026-12-30 11:43 UTC. Includes fellowships, residencies and programs, not just internships. Program pages are listed with the date their application text last changed._
+_29 open item(s). Rebuilt every sweep: 2026-12-30 19:19 UTC. Includes fellowships, residencies and programs, not just internships. Program pages are listed with the date their application text last changed._
 
 - 2026-12-23 · [program page changed] [Pivotal Research Fellowship — check for new applications](https://www.pivotal-research.org/) · key:b27d8f8e9c33
 - 2026-12-23 · [program page changed] [Apart Research sprints — check for new applications](https://apartresearch.com/sprints) · key:00d715e7d561
