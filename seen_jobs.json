@@ -32348,7 +32348,7 @@
         "ats": "greenhouse",
         "token": "optiverus",
         "ok": "2026-12-31",
-        "n": 130,
+        "n": 127,
         "nz": "2026-12-31"
       },
       "Optiver (Campus)": {
@@ -32456,7 +32456,7 @@
         "ats": "greenhouse",
         "token": "databricks",
         "ok": "2026-12-31",
-        "n": 683,
+        "n": 684,
         "nz": "2026-12-31"
       },
       "Page: Microsoft Careers": {
@@ -32471,7 +32471,7 @@
         "ats": "greenhouse",
         "token": "andurilindustries",
         "ok": "2026-12-31",
-        "n": 2639,
+        "n": 2637,
         "nz": "2026-12-31"
       },
       "Palantir": {
@@ -32550,7 +32550,7 @@
         "since": "2026-10-01",
         "ats": "autodiscover",
         "ok": "2026-12-31",
-        "n": 69195,
+        "n": 68978,
         "nz": "2026-12-31"
       },
       "USAJOBS (NASA / DOE labs / NSA / federal research)": {
@@ -32577,14 +32577,14 @@
         "since": "2026-10-01",
         "ats": "github_json",
         "ok": "2026-12-31",
-        "n": 2725,
+        "n": 2716,
         "nz": "2026-12-31"
       },
       "Tracker: SimplifyJobs Summer2027 (Simplify + Pitt CSC)": {
         "since": "2026-10-01",
         "ats": "github_json",
         "ok": "2026-12-31",
-        "n": 2591,
+        "n": 2567,
         "nz": "2026-12-31"
       },
       "Tracker: NUFT Quant (auto-discovers open boards)": {
@@ -32736,7 +32736,7 @@
         "ats": "greenhouse",
         "token": "janestreet",
         "ok": "2026-12-31",
-        "n": 212,
+        "n": 213,
         "nz": "2026-12-31"
       },
       "Quant: Jump Trading": {
@@ -32997,7 +32997,9 @@
         "ats": "pagewatch",
         "ok": "2026-12-31",
         "n": 1,
-        "nz": "2026-12-31"
+        "nz": "2026-12-31",
+        "err": "429 Client Error: Too Many Requests for url: https://cboe.wd1.myworkdayjobs.com/External",
+        "ef": "2026-12-31"
       },
       "Quant SPA: Radix Trading": {
         "since": "2026-10-01",
@@ -34672,7 +34674,7 @@
         "ats": "greenhouse",
         "token": "stripe",
         "ok": "2026-12-31",
-        "n": 718,
+        "n": 717,
         "nz": "2026-12-31"
       },
       "Startup: Mercury": {
@@ -34728,7 +34730,7 @@
         "ats": "ashby",
         "token": "harvey",
         "ok": "2026-12-31",
-        "n": 325,
+        "n": 324,
         "nz": "2026-12-31"
       },
       "Startup: Glean": {
@@ -38928,7 +38930,7 @@
   },
   "https://modmed.wd501.myworkdayjobs.com/en-us/modmed12/job/boca-raton-fl/software-engineering-intern_r5148": {
     "title": "Software Engineering Intern",
-    "url": "https://modmed.wd501.myworkdayjobs.com/en-US/ModMed12/job/Boca-Raton-FL/Software-Engineering-Intern_R5148",
+    "url": "https://modmed.wd501.myworkdayjobs.com/en-US/modmed12/job/Boca-Raton-FL/Software-Engineering-Intern_R5148",
     "sig": "modmed|software engineering intern"
   },
   "https://jobs.lever.co/genbio/7d0b5764-48ce-4d06-93d2-431742d35604": {
@@ -51394,9 +51396,9 @@
     "sig": "coinbase|data engineer intern"
   },
   "https://go.vansh.nyc/my": {
-    "title": "Security Workflow Engineer Intern",
-    "url": "https://go.vansh.nyc/My",
-    "sig": "navyfederal|security workflow engineer intern"
+    "title": "Cyber Security Intern",
+    "url": "https://go.vansh.nyc/MY",
+    "sig": "aerospace|cyber security intern"
   },
   "https://go.vansh.nyc/ma": {
     "title": "Application Development Intern",
@@ -57832,8 +57834,8 @@
     "sig": "tecsys|intern developer"
   },
   "https://plexus.wd504.myworkdayjobs.com/en-us/plexus_careers/job/neenah-wi/intern---software-engineer--fall-2026-_r035782": {
-    "title": "Intern - Software Engineer (Summer 2027)",
-    "url": "https://plexus.wd504.myworkdayjobs.com/en-US/Plexus_Careers/job/Neenah-WI/Intern---Software-Engineer--Fall-2026-_R035782",
+    "title": "Intern - Software Engineer - Summer 2027",
+    "url": "https://plexus.wd504.myworkdayjobs.com/en-US/plexus_careers/job/Neenah-WI/Intern---Software-Engineer--Fall-2026-_R035782",
     "sig": "plexus|intern software engineer"
   },
   "https://jobs.lever.co/alice-bob/20b01abb-4357-497f-a854-40e08ce08b10": {
@@ -66920,9 +66922,9 @@
     "sig": "originbank|cybersecurity intern"
   },
   "https://go.vansh.nyc/1ys": {
-    "title": "Machine Learning Engineering Intern",
-    "url": "https://go.vansh.nyc/1ys",
-    "sig": "bask|machine learning engineering intern"
+    "title": "Technology Intern, Cybersecurity",
+    "url": "https://go.vansh.nyc/1YS",
+    "sig": "genuineparts|technology intern cybersecurity"
   },
   "https://go.vansh.nyc/1yt": {
     "title": "AI Engineering Intern",
@@ -74244,7 +74246,7 @@
   "https://arkbluecross.wd1.myworkdayjobs.com/en-us/abcbs_external_careers/job/little-rock-ar/federal-employee-program-developer-intern_r0013890": {
     "title": "Federal Employee Program Developer Intern",
     "url": "https://arkbluecross.wd1.myworkdayjobs.com/en-US/abcbs_external_careers/job/Little-Rock-AR/Federal-Employee-Program-Developer-Intern_R0013890",
-    "sig": "arkbluecross|federal employee program developer intern"
+    "sig": "arkansasbluecross|federal employee program developer intern"
   },
   "https://dairynet.wd1.myworkdayjobs.com/en-us/dpccareers/job/la-crosse-wisconsin/intern--software-engineering_jr101118": {
     "title": "Intern - Software Engineering",
@@ -75021,12 +75023,12 @@
   "https://arkbluecross.wd1.myworkdayjobs.com/en-us/abcbs_external_careers/job/little-rock-ar/data-integration-developer-intern_r0013897": {
     "title": "Data Integration Developer Intern",
     "url": "https://arkbluecross.wd1.myworkdayjobs.com/en-US/abcbs_external_careers/job/Little-Rock-AR/Data-Integration-Developer-Intern_R0013897",
-    "sig": "arkbluecross|data integration developer intern"
+    "sig": "arkansasbluecross|data integration developer intern"
   },
   "https://arkbluecross.wd1.myworkdayjobs.com/en-us/abcbs_external_careers/job/little-rock-ar/enterprise-system-team-developer-intern_r0013889": {
     "title": "Enterprise System Team Developer Intern",
     "url": "https://arkbluecross.wd1.myworkdayjobs.com/en-US/abcbs_external_careers/job/Little-Rock-AR/Enterprise-System-Team-Developer-Intern_R0013889",
-    "sig": "arkbluecross|enterprise system team developer intern"
+    "sig": "arkansasbluecross|enterprise system team developer intern"
   },
   "https://andersonsinc.wd1.myworkdayjobs.com/en-us/theandersonscareers/job/maumee-oh/infrastructure-intern---information-services--summer-2027-_r12475": {
     "title": "Infrastructure Intern - Information Services (Summer 2027)",
@@ -75224,9 +75226,9 @@
     "sig": "arkansasbluecross|data engineer intern"
   },
   "https://go.vansh.nyc/1sm": {
-    "title": "Enterprise System Team Developer Intern",
-    "url": "https://go.vansh.nyc/1Sm",
-    "sig": "arkansasbluecross|enterprise system team developer intern"
+    "title": "AI Intern",
+    "url": "https://go.vansh.nyc/1SM",
+    "sig": "mckinstry|ai intern"
   },
   "https://bankatfirst.wd1.myworkdayjobs.com/ffb/job/oh---cincinnati---pictoria-dr/intern--advance-analytics---product-delivery_r9461": {
     "title": "Advanced Analytics & Product Delivery Intern",
@@ -75894,7 +75896,7 @@
   "https://fireflyspace.wd115.myworkdayjobs.com/en-us/firefly/job/cedar-park-tx/internship---software-engineering---summer-2027_jr100491": {
     "title": "Internship - Software Engineering - Summer 2027",
     "url": "https://fireflyspace.wd115.myworkdayjobs.com/en-US/firefly/job/Cedar-Park-TX/Internship---Software-Engineering---Summer-2027_JR100491",
-    "sig": "fireflyspace|intern software engineering"
+    "sig": "fireflyaerospace|intern software engineering"
   },
   "https://fireflyspace.wd115.myworkdayjobs.com/en-us/firefly/job/briggs-tx/internship---systems-engineering---summer-2027_jr100494": {
     "title": "Internship - Systems Engineering - Summer 2027",
@@ -79772,9 +79774,9 @@
     "sig": "antunes|firmware engineering intern"
   },
   "https://go.vansh.nyc/23l": {
-    "title": "Data Analytics & Business Intelligence Intern",
-    "url": "https://go.vansh.nyc/23l",
-    "sig": "portauthoritynynj|data analytics business intelligence intern"
+    "title": "Software Development Intern",
+    "url": "https://go.vansh.nyc/23L",
+    "sig": "taleosocialsourcing|software development intern"
   },
   "https://apply.workable.com/coldquanta/j/762ca7a812/apply": {
     "title": "Software Engineer Intern",
@@ -83211,9 +83213,9 @@
     "sig": "nabors|ai center of excellence intern"
   },
   "https://go.vansh.nyc/29x": {
-    "title": "Data & AI Intern",
-    "url": "https://go.vansh.nyc/29x",
-    "sig": "daliofamilyoffice|data ai intern"
+    "title": "Core Developer Intern",
+    "url": "https://go.vansh.nyc/29X",
+    "sig": "chartwayfederalcreditunion|core developer intern"
   },
   "https://go.vansh.nyc/29z": {
     "title": "Generative Artificial Intelligence & Machine Learning Intern",
@@ -85350,5 +85352,25 @@
     "title": "Engineering Data Analytics Intern",
     "url": "https://www.governmentjobs.com/careers/iowa/jobs/5593990-0",
     "sig": "stateofiowa|engineering data analytics intern"
+  },
+  "https://go.vansh.nyc/2dk": {
+    "title": "Finance Data & Analytics Intern",
+    "url": "https://go.vansh.nyc/2dK",
+    "sig": "baird|finance data analytics intern"
+  },
+  "https://go.vansh.nyc/2dl": {
+    "title": "Embedded Software Engineer Intern",
+    "url": "https://go.vansh.nyc/2dL",
+    "sig": "nuro|embedded software engineer intern"
+  },
+  "https://jpmc.fa.oraclecloud.com/hcmui/candidateexperience/en/sites/cx_1001/job/210806793": {
+    "title": "Machine Learning Intern - NLP",
+    "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210806793",
+    "sig": "jpmorganchase|machine learning intern nlp"
+  },
+  "https://apply.careers.microsoft.com/careers/job/1970393557168603": {
+    "title": "Research Intern - Large Language Model Foundations",
+    "url": "https://apply.careers.microsoft.com/careers/job/1970393557168603",
+    "sig": "microsoft|research intern large language model foundations"
   }
 }
