@@ -32348,7 +32348,7 @@
         "ats": "greenhouse",
         "token": "optiverus",
         "ok": "2027-01-01",
-        "n": 129,
+        "n": 125,
         "nz": "2027-01-01"
       },
       "Optiver (Campus)": {
@@ -32356,7 +32356,7 @@
         "ats": "greenhouse",
         "token": "optiverprivate",
         "ok": "2027-01-01",
-        "n": 7,
+        "n": 6,
         "nz": "2027-01-01"
       },
       "Walleye (Quantic)": {
@@ -32480,7 +32480,9 @@
         "token": "palantir",
         "ok": "2027-01-01",
         "n": 315,
-        "nz": "2027-01-01"
+        "nz": "2027-01-01",
+        "err": "HTTPSConnectionPool(host='api.lever.co', port=443): Read timed out. (read timeout=15)",
+        "ef": "2027-01-01"
       },
       "Shield AI": {
         "since": "2026-10-01",
@@ -32550,7 +32552,7 @@
         "since": "2026-10-01",
         "ats": "autodiscover",
         "ok": "2027-01-01",
-        "n": 69441,
+        "n": 69469,
         "nz": "2027-01-01"
       },
       "USAJOBS (NASA / DOE labs / NSA / federal research)": {
@@ -32577,14 +32579,14 @@
         "since": "2026-10-01",
         "ats": "github_json",
         "ok": "2027-01-01",
-        "n": 2718,
+        "n": 2710,
         "nz": "2027-01-01"
       },
       "Tracker: SimplifyJobs Summer2027 (Simplify + Pitt CSC)": {
         "since": "2026-10-01",
         "ats": "github_json",
         "ok": "2027-01-01",
-        "n": 2555,
+        "n": 2540,
         "nz": "2027-01-01"
       },
       "Tracker: NUFT Quant (auto-discovers open boards)": {
@@ -32831,7 +32833,7 @@
         "ats": "greenhouse",
         "token": "towerresearchcapital",
         "ok": "2027-01-01",
-        "n": 87,
+        "n": 86,
         "nz": "2027-01-01"
       },
       "Quant: Vatic Labs": {
@@ -33117,7 +33119,7 @@
         "ats": "greenhouse",
         "token": "robinhood",
         "ok": "2027-01-01",
-        "n": 214,
+        "n": 199,
         "nz": "2027-01-01"
       },
       "Quant/Tech: Scale AI": {
@@ -33925,11 +33927,9 @@
       "Quant SPA: WEBB Traders": {
         "since": "2026-10-01",
         "ats": "pagewatch",
-        "ok": "2026-12-31",
+        "ok": "2027-01-01",
         "n": 1,
-        "nz": "2026-12-31",
-        "err": "HTTPSConnectionPool(host='solutions.marex.com', port=443): Read timed out. (read timeout=15)",
-        "ef": "2027-01-01"
+        "nz": "2027-01-01"
       },
       "Quant SPA: Deep Blue Capital": {
         "since": "2026-10-01",
@@ -34724,7 +34724,7 @@
         "ats": "ashby",
         "token": "elevenlabs",
         "ok": "2027-01-01",
-        "n": 64,
+        "n": 63,
         "nz": "2027-01-01"
       },
       "Startup: Harvey": {
@@ -34740,7 +34740,7 @@
         "ats": "greenhouse",
         "token": "gleanwork",
         "ok": "2027-01-01",
-        "n": 112,
+        "n": 111,
         "nz": "2027-01-01"
       },
       "Startup: Baseten": {
@@ -34978,7 +34978,7 @@
         "ats": "greenhouse",
         "token": "centerforartificialintelligencesafetyinc",
         "ok": "2027-01-01",
-        "n": 8,
+        "n": 9,
         "nz": "2027-01-01"
       },
       "Safety: METR": {
@@ -63931,7 +63931,7 @@
     "sig": "asml|ai intern intelligent reticle health monitoring using reduced measurement data"
   },
   "https://jobs.ashbyhq.com/regent/1da518a0-9030-48d1-a58c-15d1f88f0eaa": {
-    "title": "Mission Software Engineering Intern (Summer)",
+    "title": "Mission Software Engineering Intern - Summer",
     "url": "https://jobs.ashbyhq.com/REGENT/1da518a0-9030-48d1-a58c-15d1f88f0eaa",
     "sig": "regent|mission software engineering intern"
   },
@@ -67294,8 +67294,8 @@
     "sig": "martinmarietta|intern data scientist"
   },
   "https://martinmarietta.wd5.myworkdayjobs.com/en-us/martin_marietta_careers/job/raleigh-nc/intern--software-data-integration-engineer_jr024146": {
-    "title": "Intern, Software Data Integration Engineer",
-    "url": "https://martinmarietta.wd5.myworkdayjobs.com/en-US/Martin_Marietta_Careers/job/Raleigh-NC/Intern--Software-Data-Integration-Engineer_JR024146",
+    "title": "Intern - Software Data Integration Engineer",
+    "url": "https://martinmarietta.wd5.myworkdayjobs.com/en-US/martin_marietta_careers/job/Raleigh-NC/Intern--Software-Data-Integration-Engineer_JR024146",
     "sig": "martinmarietta|intern software data integration engineer"
   },
   "https://job-boards.greenhouse.io/minitab/jobs/8200356003": {
@@ -73391,7 +73391,7 @@
     "sig": "netic|software engineer intern"
   },
   "https://boards.greenhouse.io/robinhood/jobs/8417735?t=gh_src=&gh_jid=8417735": {
-    "title": "Software Engineering Intern, iOS (Summer 2027)",
+    "title": "Software Engineering Intern - iOS - Summer 2027",
     "url": "https://boards.greenhouse.io/robinhood/jobs/8417735?t=gh_src=&gh_jid=8417735",
     "sig": "robinhood|software engineering intern ios"
   },
@@ -82250,7 +82250,7 @@
   },
   "https://spscommerce.wd108.myworkdayjobs.com/en-us/sps/job/us-mn-minneapolis-office/software-engineer-intern_r-001689-1": {
     "title": "Software Engineer Intern",
-    "url": "https://spscommerce.wd108.myworkdayjobs.com/en-US/SPS/job/US-MN-Minneapolis-Office/Software-Engineer-Intern_R-001689-1",
+    "url": "https://spscommerce.wd108.myworkdayjobs.com/en-US/sps/job/US-MN-Minneapolis-Office/Software-Engineer-Intern_R-001689-1",
     "sig": "spscommerce|software engineer intern"
   },
   "https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8998828002": {
@@ -83580,9 +83580,9 @@
     "sig": "selectiveinsurance|it data engineering intern"
   },
   "https://go.vansh.nyc/2au": {
-    "title": "AI Engineer Intern",
-    "url": "https://go.vansh.nyc/2au",
-    "sig": "newyorkpowerauthority|ai engineer intern"
+    "title": "Software Development Intern, IT",
+    "url": "https://go.vansh.nyc/2aU",
+    "sig": "publisherscirculationfulfillment|software development intern it"
   },
   "https://go.vansh.nyc/2aw": {
     "title": "Engineering Intern, Software",
@@ -85456,13 +85456,13 @@
     "sig": "zingage|software engineer intern or coop"
   },
   "https://haemonetics.wd5.myworkdayjobs.com/en-us/hae/job/boston-ma/internship---devops--hybrid--boston-_r11353": {
-    "title": "Internship - DevOps - Hybrid - Boston",
-    "url": "https://haemonetics.wd5.myworkdayjobs.com/en-US/hae/job/Boston-MA/Internship---DevOps--Hybrid--Boston-_R11353",
+    "title": "Internship - DevOps (Hybrid, Boston)",
+    "url": "https://haemonetics.wd5.myworkdayjobs.com/en-US/HAE/job/Boston-MA/Internship---DevOps--Hybrid--Boston-_R11353",
     "sig": "haemonetics|intern devops hybrid boston"
   },
   "https://haemonetics.wd5.myworkdayjobs.com/en-us/hae/job/boston-ma/internship---r-d-software-development--hybrid--boston-_r11359": {
-    "title": "Internship - R&D Software Development - Hybrid - Boston",
-    "url": "https://haemonetics.wd5.myworkdayjobs.com/en-US/hae/job/Boston-MA/Internship---R-D-Software-Development--Hybrid--Boston-_R11359",
+    "title": "Internship - R&D Software Development (Hybrid, Boston)",
+    "url": "https://haemonetics.wd5.myworkdayjobs.com/en-US/HAE/job/Boston-MA/Internship---R-D-Software-Development--Hybrid--Boston-_R11359",
     "sig": "haemonetics|intern r d software development hybrid boston"
   },
   "https://moog.wd5.myworkdayjobs.com/en-us/moog_external_career_site/job/torrance-ca/intern--software-engineering_r-26-22102": {
@@ -85731,5 +85731,91 @@
     "title": "safety first-seen",
     "url": "",
     "first": "2027-01-01"
+  },
+  "pw::https://careers.l3harris.com/en/new-grads-and-interns::#5fecf29568bc90fe": {
+    "title": "Page changed - check Page: L3Harris (new grads & interns) (may mean applications opened)",
+    "url": "https://careers.l3harris.com/en/new-grads-and-interns"
+  },
+  "https://ngc.wd1.myworkdayjobs.com/en-us/northrop_grumman_external_site/job/united-states-california-manhattan-beach/xmlname-2027-process---product-engineer-intern---redondo-beach-ca_r10264623": {
+    "title": "2027 Process & Product Engineer Intern - Redondo Beach CA",
+    "url": "https://ngc.wd1.myworkdayjobs.com/en-US/Northrop_Grumman_External_Site/job/United-States-California-Manhattan-Beach/XMLNAME-2027-Process---Product-Engineer-Intern---Redondo-Beach-CA_R10264623",
+    "sig": "ngc|process product engineer intern redondo beach ca"
+  },
+  "https://haemonetics.wd5.myworkdayjobs.com/en-us/hae/job/boston-ma/service-org-analytics-intern--hybrid--boston-_r11354": {
+    "title": "Service Org Analytics Intern (Hybrid, Boston)",
+    "url": "https://haemonetics.wd5.myworkdayjobs.com/en-US/HAE/job/Boston-MA/Service-Org-Analytics-Intern--Hybrid--Boston-_R11354",
+    "sig": "haemonetics|service org analytics intern hybrid boston"
+  },
+  "https://haemonetics.wd5.myworkdayjobs.com/en-us/hae/job/boston-ma/internship---talent-development--hybrid--boston-_r11358": {
+    "title": "Internship - Talent Development (Hybrid, Boston)",
+    "url": "https://haemonetics.wd5.myworkdayjobs.com/en-US/HAE/job/Boston-MA/Internship---Talent-Development--Hybrid--Boston-_R11358",
+    "sig": "haemonetics|intern talent development hybrid boston"
+  },
+  "https://go.vansh.nyc/2e3": {
+    "title": "AI & Automation Engineering Intern, Software Engineering",
+    "url": "https://go.vansh.nyc/2e3",
+    "sig": "adidas|ai automation engineering intern software engineering"
+  },
+  "https://dollartree.wd5.myworkdayjobs.com/dollartreeus/job/va-chesapeake/merchandising-intern---co-op---advanced-analytics_r-379878": {
+    "title": "Merchandising Intern Co-op - Advanced Analytics",
+    "url": "https://dollartree.wd5.myworkdayjobs.com/dollartreeus/job/VA-Chesapeake/Merchandising-Intern---Co-op---Advanced-Analytics_R-379878",
+    "sig": "dollartree|merchandising intern coop advanced analytics"
+  },
+  "https://epej.fa.us2.oraclecloud.com/hcmui/candidateexperience/en/sites/churchemployment/job/379280": {
+    "title": "Software Engineer Technical Intern",
+    "url": "https://epej.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/ChurchEmployment/job/379280",
+    "sig": "churchofjesuschristoflatterdaysaints|software engineer technical intern"
+  },
+  "pw::https://www.wolve.com/careers::#80eb45de99b05744": {
+    "title": "Page changed - check Quant SPA: Wolverine Trading (may mean applications opened)",
+    "url": "https://www.wolve.com/careers"
+  },
+  "pw::https://www.wolve.com/open-positions::#5313e5bf17148de8": {
+    "title": "Page changed - check Quant SPA: Wolverine Trading (may mean applications opened)",
+    "url": "https://www.wolve.com/open-positions"
+  },
+  "pw::https://www.verition.com/::#5fecf29568bc90fe": {
+    "title": "Page changed - check Quant SPA: Verition Fund Management (may mean applications opened)",
+    "url": "https://www.verition.com/"
+  },
+  "pw::https://www.rentec.com/careers.action?jobs=true::#5313e5bf17148de8": {
+    "title": "Page changed - check Quant SPA: Renaissance Technologies (may mean applications opened)",
+    "url": "https://www.rentec.com/Careers.action?jobs=true"
+  },
+  "pw::https://campbell.com/careers/::#5313e5bf17148de8": {
+    "title": "Page changed - check Quant SPA: Campbell & Company (may mean applications opened)",
+    "url": "https://campbell.com/careers/"
+  },
+  "pw::https://www.betm.com/careers::#5fecf29568bc90fe": {
+    "title": "Page changed - check Quant SPA: Boston Energy Trading and Marketing (BETM) (may mean applications opened)",
+    "url": "https://www.betm.com/careers"
+  },
+  "pw::https://www.jainglobal.com/::#5fecf29568bc90fe": {
+    "title": "Page changed - check Quant SPA: Jain Global (may mean applications opened)",
+    "url": "https://www.jainglobal.com/"
+  },
+  "pw::https://www.quantitativebrokers.com/careers::#5fecf29568bc90fe": {
+    "title": "Page changed - check Quant SPA: Quantitative Brokers (may mean applications opened)",
+    "url": "https://www.quantitativebrokers.com/careers"
+  },
+  "pw::https://www.firstny.com/::#5fecf29568bc90fe": {
+    "title": "Page changed - check Quant SPA: First New York (FNY) (may mean applications opened)",
+    "url": "https://www.firstny.com/"
+  },
+  "pw::https://www.fortlp.com/careers::#5313e5bf17148de8": {
+    "title": "Page changed - check Quant SPA: Fort LP (may mean applications opened)",
+    "url": "https://www.fortlp.com/careers"
+  },
+  "pw::https://www.lacapm.com/careers::#5313e5bf17148de8": {
+    "title": "Page changed - check Quant SPA: Los Angeles Capital Management (may mean applications opened)",
+    "url": "https://www.lacapm.com/careers"
+  },
+  "pw::https://jlem.com/careers::#80eb45de99b05744": {
+    "title": "Page changed - check Quant SPA: Jacobs Levy Equity Management (may mean applications opened)",
+    "url": "https://jlem.com/careers"
+  },
+  "pw::https://sterlingtradingtech.com/careers::#5313e5bf17148de8": {
+    "title": "Page changed - check Quant SPA: Sterling Trading Tech (may mean applications opened)",
+    "url": "https://sterlingtradingtech.com/careers"
   }
 }
