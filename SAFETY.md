@@ -1,12 +1,11 @@
 # AI safety opportunities (auto-generated)
 
-_30 open item(s). Rebuilt every sweep: 2027-01-01 12:27 UTC. Includes fellowships, residencies and programs, not just internships. Program pages are listed with the date their application text last changed._
+_30 open item(s). Rebuilt every sweep: 2027-01-01 20:48 UTC. Includes fellowships, residencies and programs, not just internships. Program pages are listed with the date their application text last changed._
 
 - 2027-01-01 · [program page changed] [Program: Anthropic careers — check for new applications](https://www.anthropic.com/careers) · key:c597049738d5
 - 2027-01-01 · [program page changed] [BlueDot courses — check for new applications](https://bluedot.org/courses) · key:1e9dbde8182e
 - 2026-12-23 · [program page changed] [Pivotal Research Fellowship — check for new applications](https://www.pivotal-research.org/) · key:b27d8f8e9c33
 - 2026-12-23 · [program page changed] [Apart Research sprints — check for new applications](https://apartresearch.com/sprints) · key:00d715e7d561
-- 2026-12-19 · [program page changed] [AI Safety Camp — check for new applications](https://www.aisafety.camp/) · key:cbe25d2b5200
 - 2026-12-18 · [program page changed] [Program: MATS (AI alignment research) — check for new applications](https://www.matsprogram.org/) · key:df5ed99f9ccb
 - 2026-12-18 · [role] [Anthropic — Associate Applied AI, Rotational Program](https://job-boards.greenhouse.io/anthropic/jobs/5446014008) — San Francisco, CA · key:5abeb8b71414
 - 2026-12-17 · [role] [WPS Health Solutions — Data & AI Governance Analyst Intern](https://recruiting2.ultipro.com/WIS1003/JobBoard/e6da0c90-f987-63dc-99a9-fb8c9014f57e/OpportunityDetail?opportunityId=63d9146b-6588-450f-9b4f-10dd8fc1bdfc) — Madison, WI · key:3f37cafbaf09
@@ -32,3 +31,4 @@ _30 open item(s). Rebuilt every sweep: 2027-01-01 12:27 UTC. Includes fellowship
 - 2026-11-19 · [role] [Anthropic — Anthropic Fellows Program, ML Systems & Reinforcement Learning](https://job-boards.greenhouse.io/anthropic/jobs/5183051008) — London, UK; Ontario, CAN; Remote-Friendly, United States; San Francisco, CA · key:05c482cd728d
 - 2026-11-19 · [role] [Anthropic — Anthropic Fellows Program, The Anthropic Institute (Economics & Policy)](https://job-boards.greenhouse.io/anthropic/jobs/5183053008) — London, UK; Ontario, CAN; Remote-Friendly, United States; San Francisco, CA · key:49442b764f47
 - 2026-11-19 · [program page changed] [ARENA — check for new applications](https://www.arena.education/) · key:473c3ad7b840
+- 2026-11-19 · [program page changed] [AI Safety Camp — check for new applications](https://www.aisafety.camp/) · key:57a739ddd836

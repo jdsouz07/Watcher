@@ -4349,9 +4349,9 @@
     "sig": "dickssportinggoods|retail analytics intern corporate intern"
   },
   "https://dickssportinggoods.wd1.myworkdayjobs.com/en-us/dsg/job/customer-support-center/software-engineering---summer-2027-corporate-internship_202608792-1": {
-    "title": "Software Engineer Intern - Corporate Internship",
-    "url": "https://dickssportinggoods.wd1.myworkdayjobs.com/en-US/DSG/job/Customer-Support-Center/Software-Engineering---Summer-2027-Corporate-Internship_202608792-1",
-    "sig": "dickssportinggoods|software engineer intern corporate intern"
+    "title": "Software Engineering - Summer 2027 Corporate Internship",
+    "url": "https://dickssportinggoods.wd1.myworkdayjobs.com/en-US/dsg/job/Customer-Support-Center/Software-Engineering---Summer-2027-Corporate-Internship_202608792-1",
+    "sig": "dickssportinggoods|software engineering corporate intern"
   },
   "https://nxp.wd3.myworkdayjobs.com/en-us/careers/job/bucharest/devops-intern_r-10066169": {
     "title": "DevOps Intern",
@@ -22804,9 +22804,9 @@
     "sig": "elire|ai software developer intern multiple teams"
   },
   "https://egay.fa.us6.oraclecloud.com/hcmui/candidateexperience/en/sites/cx_4001/job/44449": {
-    "title": "Software Engineer Intern - Rig Technologies",
+    "title": "Software Engineering Intern",
     "url": "https://egay.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_4001/job/44449",
-    "sig": "nov|software engineer intern rig technologies"
+    "sig": "nov|software engineering intern"
   },
   "https://buildertrend.wd108.myworkdayjobs.com/external_careers/job/omaha-ne/data-engineering-intern_jr-000472": {
     "title": "Data Engineer Intern",
@@ -32471,7 +32471,7 @@
         "ats": "greenhouse",
         "token": "andurilindustries",
         "ok": "2027-01-01",
-        "n": 2637,
+        "n": 2638,
         "nz": "2027-01-01"
       },
       "Palantir": {
@@ -32480,9 +32480,7 @@
         "token": "palantir",
         "ok": "2027-01-01",
         "n": 315,
-        "nz": "2027-01-01",
-        "err": "HTTPSConnectionPool(host='api.lever.co', port=443): Read timed out. (read timeout=15)",
-        "ef": "2027-01-01"
+        "nz": "2027-01-01"
       },
       "Shield AI": {
         "since": "2026-10-01",
@@ -32530,14 +32528,16 @@
         "ats": "pagewatch",
         "ok": "2027-01-01",
         "n": 1,
-        "nz": "2027-01-01"
+        "nz": "2027-01-01",
+        "err": "HTTPSConnectionPool(host='careers.gatech.edu', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(h",
+        "ef": "2027-01-01"
       },
       "Flow Traders": {
         "since": "2026-10-01",
         "ats": "greenhouse",
         "token": "flowtraders",
         "ok": "2027-01-01",
-        "n": 42,
+        "n": 41,
         "nz": "2027-01-01"
       },
       "IMC Trading": {
@@ -32552,7 +32552,7 @@
         "since": "2026-10-01",
         "ats": "autodiscover",
         "ok": "2027-01-01",
-        "n": 69469,
+        "n": 69868,
         "nz": "2027-01-01"
       },
       "USAJOBS (NASA / DOE labs / NSA / federal research)": {
@@ -32572,7 +32572,7 @@
         "since": "2026-10-01",
         "ats": "github_md",
         "ok": "2027-01-01",
-        "n": 720,
+        "n": 724,
         "nz": "2027-01-01"
       },
       "Tracker: vanshb03 Summer2027": {
@@ -32586,7 +32586,7 @@
         "since": "2026-10-01",
         "ats": "github_json",
         "ok": "2027-01-01",
-        "n": 2540,
+        "n": 2539,
         "nz": "2027-01-01"
       },
       "Tracker: NUFT Quant (auto-discovers open boards)": {
@@ -32762,7 +32762,7 @@
         "ats": "greenhouse",
         "token": "mangroup",
         "ok": "2027-01-01",
-        "n": 55,
+        "n": 54,
         "nz": "2027-01-01"
       },
       "Quant: Marshall Wace": {
@@ -33119,7 +33119,7 @@
         "ats": "greenhouse",
         "token": "robinhood",
         "ok": "2027-01-01",
-        "n": 199,
+        "n": 201,
         "nz": "2027-01-01"
       },
       "Quant/Tech: Scale AI": {
@@ -33419,7 +33419,7 @@
         "ats": "ashby",
         "token": "wincent",
         "ok": "2027-01-01",
-        "n": 10,
+        "n": 11,
         "nz": "2027-01-01"
       },
       "Quant: FalconX": {
@@ -64996,9 +64996,9 @@
     "sig": "fg|it software engineer intern"
   },
   "https://go.vansh.nyc/1sv": {
-    "title": "Software Developer Intern",
-    "url": "https://go.vansh.nyc/1Sv",
-    "sig": "colorfuel|software developer intern"
+    "title": "Cybersecurity Intern",
+    "url": "https://go.vansh.nyc/1SV",
+    "sig": "wjdeutschsons|cybersecurity intern"
   },
   "https://go.vansh.nyc/1sx": {
     "title": "Robotics Engineer Intern",
@@ -70513,9 +70513,9 @@
     "sig": "microsoft|research intern quantum applications"
   },
   "https://ibwujb.fa.ocs.oraclecloud.com/hcmui/candidateexperience/en/sites/cx_1001/job/11324": {
-    "title": "Software Engineering Intern - AI Building",
+    "title": "Software Engineering - AI Building Intern - Summer 2027",
     "url": "https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11324",
-    "sig": "ralliant|software engineering intern ai building"
+    "sig": "ralliant|software engineering ai building intern"
   },
   "https://recruiting.ultipro.com/jew1003jewel/jobboard/1ddbeeda-8206-7c8c-a849-dd0e865383de/opportunitydetail?opportunityid=ee5ca626-0eea-4cb4-95ce-735ab0ebca6e": {
     "title": "Behavioral Analytics Intern",
@@ -79319,9 +79319,9 @@
     "sig": "superhuman|machine learning research intern"
   },
   "https://go.vansh.nyc/22o": {
-    "title": "Back-End Developer Intern",
-    "url": "https://go.vansh.nyc/22o",
-    "sig": "cohnreznick|back end developer intern"
+    "title": "CSR Intern, Health and Wellness Data and Analytics",
+    "url": "https://go.vansh.nyc/22O",
+    "sig": "wonderful|csr intern health and wellness data and analytics"
   },
   "https://go.vansh.nyc/22p": {
     "title": "Front-End Developer Intern",
@@ -82094,9 +82094,9 @@
     "sig": "savannahrivernationallaboratory|global security software engineer undergraduate intern"
   },
   "https://go.vansh.nyc/27x": {
-    "title": "Embedded Software Engineering Intern",
-    "url": "https://go.vansh.nyc/27x",
-    "sig": "idahonationallaboratory|embedded software engineering intern"
+    "title": "Software Engineer Intern, Urology",
+    "url": "https://go.vansh.nyc/27X",
+    "sig": "northwellhealth|software engineer intern urology"
   },
   "https://roche.wd3.myworkdayjobs.com/rog-a2o-gene/job/south-san-francisco/xmlname-2027-summer-intern---bioanalytical-sciences---rbio-project-management---ai-operations_202612-132140-1": {
     "title": "Bioanalytical Sciences Intern - RBIO Project Management & AI Operations",
@@ -82531,9 +82531,9 @@
     "sig": "neurocrinebiosciences|clinical solutions data engineering intern"
   },
   "https://go.vansh.nyc/28v": {
-    "title": "Cyber Software Engineer Intern",
-    "url": "https://go.vansh.nyc/28v",
-    "sig": "lockheedmartin|cyber software engineer intern"
+    "title": "Cybersecurity & Cloud and Infrastructure Consulting Intern",
+    "url": "https://go.vansh.nyc/28V",
+    "sig": "westmonroe|cybersecurity cloud and infrastructure consulting intern"
   },
   "https://go.vansh.nyc/28w": {
     "title": "Guidance, Navigation and Control (GNC) Software Intern",
@@ -85817,5 +85817,216 @@
   "pw::https://sterlingtradingtech.com/careers::#5313e5bf17148de8": {
     "title": "Page changed - check Quant SPA: Sterling Trading Tech (may mean applications opened)",
     "url": "https://sterlingtradingtech.com/careers"
+  },
+  "https://jobs.smartrecruiters.com/sapitbusinesssysteme/744000168856969": {
+    "title": "SAP iXp intern - SAP iXp China - Application Engineer Intern - CX Commerce Cloud",
+    "url": "https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000168856969",
+    "sig": "sapitbusinesssysteme|sap ixp intern sap ixp china application engineer intern cx commerce cloud"
+  },
+  "https://jobs.smartrecruiters.com/sapitbusinesssysteme/744000168797789": {
+    "title": "SAP iXp- Analytics Engineering iXp Intern ",
+    "url": "https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000168797789",
+    "sig": "sapitbusinesssysteme|sap ixp analytics engineering ixp intern"
+  },
+  "https://dollartree.wd5.myworkdayjobs.com/en-us/dollartreeus/job/va-chesapeake/business-operations-intern---store-development---project-management_r-379975": {
+    "title": "Business Operations Intern – Store Development & Project Management",
+    "url": "https://dollartree.wd5.myworkdayjobs.com/en-US/dollartreeus/job/VA-Chesapeake/Business-Operations-Intern---Store-Development---Project-Management_R-379975",
+    "sig": "dollartree|business operations intern store development project management"
+  },
+  "https://dollartree.wd5.myworkdayjobs.com/en-us/dollartreeus/job/va-chesapeake/information-systems---quality-engineering-intern_r-379960": {
+    "title": "Information Systems – Quality Engineering Intern",
+    "url": "https://dollartree.wd5.myworkdayjobs.com/en-US/dollartreeus/job/VA-Chesapeake/Information-Systems---Quality-Engineering-Intern_R-379960",
+    "sig": "dollartree|information systems quality engineering intern"
+  },
+  "https://dollartree.wd5.myworkdayjobs.com/en-us/dollartreeus/job/va-chesapeake/merchandising---inventory-analytics-intern_r-379866": {
+    "title": "Merchandising & Inventory Analytics Intern",
+    "url": "https://dollartree.wd5.myworkdayjobs.com/en-US/dollartreeus/job/VA-Chesapeake/Merchandising---Inventory-Analytics-Intern_R-379866",
+    "sig": "dollartree|merchandising inventory analytics intern"
+  },
+  "https://dollartree.wd5.myworkdayjobs.com/en-us/dollartreeus/job/va-chesapeake/merchandising-intern---co-op---assortment-planning-analytics_r-379870": {
+    "title": "Merchandising Intern & Co-Op – Assortment Planning Analytics",
+    "url": "https://dollartree.wd5.myworkdayjobs.com/en-US/dollartreeus/job/VA-Chesapeake/Merchandising-Intern---Co-Op---Assortment-Planning-Analytics_R-379870",
+    "sig": "dollartree|merchandising intern coop assortment planning analytics"
+  },
+  "https://dollartree.wd5.myworkdayjobs.com/en-us/dollartreeus/job/va-chesapeake/merchandising-intern---co-op---advanced-analytics_r-379878": {
+    "title": "Merchandising Intern & Co-op – Advanced Analytics",
+    "url": "https://dollartree.wd5.myworkdayjobs.com/en-US/dollartreeus/job/VA-Chesapeake/Merchandising-Intern---Co-op---Advanced-Analytics_R-379878",
+    "sig": "dollartree|merchandising intern coop advanced analytics"
+  },
+  "https://dollartree.wd5.myworkdayjobs.com/en-us/dollartreeus/job/va-chesapeake/real-estate-intern---property-management-data-analytics_r-379964": {
+    "title": "Real Estate Intern – Property Management Data Analytics",
+    "url": "https://dollartree.wd5.myworkdayjobs.com/en-US/dollartreeus/job/VA-Chesapeake/Real-Estate-Intern---Property-Management-Data-Analytics_R-379964",
+    "sig": "dollartree|real estate intern property management data analytics"
+  },
+  "https://job-boards.greenhouse.io/agoda/jobs/8335928": {
+    "title": "[Cooperative Internship 2027] Back-end Internship BKK",
+    "url": "https://job-boards.greenhouse.io/agoda/jobs/8335928",
+    "sig": "agoda|cooperative intern back end intern bkk"
+  },
+  "https://job-boards.greenhouse.io/agoda/jobs/8358246": {
+    "title": "[Cooperative Internship 2027] Data Platform Intern, Devops",
+    "url": "https://job-boards.greenhouse.io/agoda/jobs/8358246",
+    "sig": "agoda|cooperative intern data platform intern devops"
+  },
+  "https://job-boards.greenhouse.io/agoda/jobs/8358252": {
+    "title": "[Cooperative Internship 2027] Full-stack Internship BKK",
+    "url": "https://job-boards.greenhouse.io/agoda/jobs/8358252",
+    "sig": "agoda|cooperative intern full stack intern bkk"
+  },
+  "https://job-boards.greenhouse.io/agoda/jobs/8335941": {
+    "title": "[Cooperative Internship 2027] Infrastructure Internship BKK",
+    "url": "https://job-boards.greenhouse.io/agoda/jobs/8335941",
+    "sig": "agoda|cooperative intern infrastructure intern bkk"
+  },
+  "https://job-boards.greenhouse.io/agoda/jobs/8305482": {
+    "title": "[Cooperative Internship 2027] Security Analyst Intern, Security team",
+    "url": "https://job-boards.greenhouse.io/agoda/jobs/8305482",
+    "sig": "agoda|cooperative intern security analyst intern security team"
+  },
+  "https://job-boards.greenhouse.io/agoda/jobs/8358244": {
+    "title": "[Summer Internship 2027] Back-end Internship BKK",
+    "url": "https://job-boards.greenhouse.io/agoda/jobs/8358244",
+    "sig": "agoda|intern back end intern bkk"
+  },
+  "https://job-boards.greenhouse.io/agoda/jobs/8355555": {
+    "title": "[Summer Internship 2027] Back-end Internship BKK, GPT Tools",
+    "url": "https://job-boards.greenhouse.io/agoda/jobs/8355555",
+    "sig": "agoda|intern back end intern bkk gpt tools"
+  },
+  "https://job-boards.greenhouse.io/agoda/jobs/8335899": {
+    "title": "[Summer Internship 2027] CEG Data Analytics Intern (Bangkok Based)",
+    "url": "https://job-boards.greenhouse.io/agoda/jobs/8335899",
+    "sig": "agoda|intern ceg data analytics intern bangkok based"
+  },
+  "https://job-boards.greenhouse.io/agoda/jobs/8335927": {
+    "title": "[Summer Internship 2027] Data Platform Intern, Devops",
+    "url": "https://job-boards.greenhouse.io/agoda/jobs/8335927",
+    "sig": "agoda|intern data platform intern devops"
+  },
+  "https://job-boards.greenhouse.io/agoda/jobs/8335922": {
+    "title": "[Summer Internship 2027] Full-stack Internship BKK",
+    "url": "https://job-boards.greenhouse.io/agoda/jobs/8335922",
+    "sig": "agoda|intern full stack intern bkk"
+  },
+  "https://job-boards.greenhouse.io/agoda/jobs/8358261": {
+    "title": "[Summer Internship 2027] Infrastructure Internship BKK",
+    "url": "https://job-boards.greenhouse.io/agoda/jobs/8358261",
+    "sig": "agoda|intern infrastructure intern bkk"
+  },
+  "https://job-boards.greenhouse.io/agoda/jobs/8305510": {
+    "title": "[Summer Internship 2027] People Intern, Learning and Development",
+    "url": "https://job-boards.greenhouse.io/agoda/jobs/8305510",
+    "sig": "agoda|intern people intern learning and development"
+  },
+  "https://job-boards.greenhouse.io/agoda/jobs/8358027": {
+    "title": "[Summer Internship 2027] Supply Analytics Intern ",
+    "url": "https://job-boards.greenhouse.io/agoda/jobs/8358027",
+    "sig": "agoda|intern supply analytics intern"
+  },
+  "https://job-boards.greenhouse.io/agoda/jobs/8335924": {
+    "title": "[Summer Internship 2027] Supply Full-stack Internship BKK",
+    "url": "https://job-boards.greenhouse.io/agoda/jobs/8335924",
+    "sig": "agoda|intern supply full stack intern bkk"
+  },
+  "https://job-boards.greenhouse.io/agoda/jobs/8358028": {
+    "title": "[Summer Internship 2027] Supply Intern, Learning & Development",
+    "url": "https://job-boards.greenhouse.io/agoda/jobs/8358028",
+    "sig": "agoda|intern supply intern learning development"
+  },
+  "https://nxp.wd116.myworkdayjobs.com/en-us/careers/job/gratkorn/internship--nfc-rfid-tag-ic-validation-using-ai--f-m-d--_r-10068155": {
+    "title": "Internship: NFC/RFID tag IC validation using AI (f/m/d))",
+    "url": "https://nxp.wd116.myworkdayjobs.com/en-US/careers/job/Gratkorn/Internship--NFC-RFID-tag-IC-validation-using-AI--f-m-d--_R-10068155",
+    "sig": "nxp|intern nfc rfid tag ic validation using ai f m d"
+  },
+  "https://recruiting.paylocity.com/recruiting/jobs/details/4746207": {
+    "title": "Quality - Software Validation Internship/Co-Op",
+    "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4746207",
+    "sig": "setpointmedical|quality software validation intern coop"
+  },
+  "https://elhe.fa.us8.oraclecloud.com/hcmui/candidateexperience/en/sites/cx_1002/job/2517": {
+    "title": "Embedded Software Engineering Intern - Summer 2027",
+    "url": "https://elhe.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/2517",
+    "sig": "idahonationallaboratory|embedded software engineering intern"
+  },
+  "https://recruiting.paylocity.com/recruiting/jobs/details/456762": {
+    "title": "Software Engineer Intern",
+    "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/456762",
+    "sig": "cubrc|software engineer intern"
+  },
+  "https://colorfuel.bamboohr.com/careers/59": {
+    "title": "Software Developer Intern",
+    "url": "https://colorfuel.bamboohr.com/careers/59",
+    "sig": "colorfuel|software developer intern"
+  },
+  "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=ee890b7a-c9a4-4880-b61b-79abf60f096e&jobid=526642": {
+    "title": "Software Engineer Intern",
+    "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=ee890b7a-c9a4-4880-b61b-79abf60f096e&jobId=526642",
+    "sig": "illinoishousingdevelopmentauthority|software engineer intern"
+  },
+  "https://ibwujb.fa.ocs.oraclecloud.com/hcmui/candidateexperience/en/sites/cx_1001/job/11321": {
+    "title": "Software Platform Engineering Intern - Summer 2027",
+    "url": "https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11321",
+    "sig": "ralliant|software platform engineering intern"
+  },
+  "https://ibwujb.fa.ocs.oraclecloud.com/hcmui/candidateexperience/en/sites/cx_1001/job/11320": {
+    "title": "Software Engineering Intern - Summer 2027",
+    "url": "https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11320",
+    "sig": "ralliant|software engineering intern"
+  },
+  "https://recruiting2.ultipro.com/cal1001cala/jobboard/46b96419-fba6-4dd0-a5fa-715bdfcf845b/opportunitydetail?opportunityid=f8490955-c876-418d-9722-254f4c7306d9": {
+    "title": "Cloud Engineer Intern",
+    "url": "https://recruiting2.ultipro.com/cal1001cala/JobBoard/46b96419-fba6-4dd0-a5fa-715bdfcf845b/OpportunityDetail?opportunityId=f8490955-c876-418d-9722-254f4c7306d9",
+    "sig": "calamosinvestments|cloud engineer intern"
+  },
+  "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=b0e24f83-6e4d-492d-9d6a-bc0fea197d6a&jobid=575682": {
+    "title": "Flight Software Intern",
+    "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=b0e24f83-6e4d-492d-9d6a-bc0fea197d6a&jobId=575682",
+    "sig": "lanterisspace|flight software intern"
+  },
+  "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=b0e24f83-6e4d-492d-9d6a-bc0fea197d6a&jobid=575683": {
+    "title": "Simulation and Modeling Software Intern",
+    "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=b0e24f83-6e4d-492d-9d6a-bc0fea197d6a&jobId=575683",
+    "sig": "lanterisspace|simulation and modeling software intern"
+  },
+  "https://jobs.smartrecruiters.com/sapitbusinesssysteme/744000160967354-sap-ixp-intern-full-stack-software-engineer?oga=true": {
+    "title": "SAP iXp Intern - Full-Stack Software Engineer",
+    "url": "https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000160967354-sap-ixp-intern-full-stack-software-engineer?oga=true",
+    "sig": "sap|sap ixp intern full stack software engineer"
+  },
+  "https://lockheedmartin.eightfold.ai/careers/job/996477645419": {
+    "title": "Cyber Software Engineer Intern - Summer 2027",
+    "url": "https://lockheedmartin.eightfold.ai/careers/job/996477645419",
+    "sig": "lockheedmartin|cyber software engineer intern"
+  },
+  "https://recruiting2.ultipro.com/buc1007bucc/jobboard/7bae581a-2d4c-4084-95b1-d533dea8a3b1/opportunitydetail?opportunityid=19c620b3-f274-464d-a1bd-3ce7bb93a4a1": {
+    "title": "Software Engineering Internship - Summer 2027",
+    "url": "https://recruiting2.ultipro.com/buc1007bucc/JobBoard/7bae581a-2d4c-4084-95b1-d533dea8a3b1/OpportunityDetail?opportunityId=19c620b3-f274-464d-a1bd-3ce7bb93a4a1",
+    "sig": "buckle|software engineering intern"
+  },
+  "https://go.vansh.nyc/2e4": {
+    "title": "Merchandising Co-op, Advanced Analytics",
+    "url": "https://go.vansh.nyc/2e4",
+    "sig": "dollartree|merchandising coop advanced analytics"
+  },
+  "https://go.vansh.nyc/2e9": {
+    "title": "Cyber Security Intern",
+    "url": "https://go.vansh.nyc/2e9",
+    "sig": "appliedtechnicalservices|cyber security intern"
+  },
+  "pw::https://www.goldmansachs.com/careers/students/programs/::#bc81dfc859beb17d": {
+    "title": "Page changed - check Firm SPA: Goldman Sachs (may mean applications opened)",
+    "url": "https://www.goldmansachs.com/careers/students/programs/"
+  },
+  "pw::https://www.hudsonbaycapital.com/careers::#5313e5bf17148de8": {
+    "title": "Page changed - check Quant SPA: Hudson Bay Capital (may mean applications opened)",
+    "url": "https://www.hudsonbaycapital.com/careers"
+  },
+  "pw::https://weareadaptive.com/careers/::#5fecf29568bc90fe": {
+    "title": "Page changed - check Quant SPA: Adaptive Financial Consulting (may mean applications opened)",
+    "url": "https://weareadaptive.com/careers/"
+  },
+  "pw::https://connamara.com/::#5313e5bf17148de8": {
+    "title": "Page changed - check Quant SPA: Connamara Technologies (may mean applications opened)",
+    "url": "https://connamara.com/"
   }
 }
