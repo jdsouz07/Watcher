@@ -1,7 +1,9 @@
 # AI safety opportunities (auto-generated)
 
-_29 open item(s). Rebuilt every sweep: 2026-12-31 22:36 UTC. Includes fellowships, residencies and programs, not just internships. Program pages are listed with the date their application text last changed._
+_30 open item(s). Rebuilt every sweep: 2027-01-01 03:43 UTC. Includes fellowships, residencies and programs, not just internships. Program pages are listed with the date their application text last changed._
 
+- 2027-01-01 · [program page changed] [Program: Anthropic careers — check for new applications](https://www.anthropic.com/careers) · key:c597049738d5
+- 2027-01-01 · [program page changed] [BlueDot courses — check for new applications](https://bluedot.org/courses) · key:1e9dbde8182e
 - 2026-12-23 · [program page changed] [Pivotal Research Fellowship — check for new applications](https://www.pivotal-research.org/) · key:b27d8f8e9c33
 - 2026-12-23 · [program page changed] [Apart Research sprints — check for new applications](https://apartresearch.com/sprints) · key:00d715e7d561
 - 2026-12-19 · [program page changed] [AI Safety Camp — check for new applications](https://www.aisafety.camp/) · key:cbe25d2b5200
@@ -16,7 +18,7 @@ _29 open item(s). Rebuilt every sweep: 2026-12-31 22:36 UTC. Includes fellowship
 - 2026-11-26 · [role] [Waymo — Summer Intern - Driver Understanding and Evaluation - Large Model Evaluation](https://careers.withwaymo.com/jobs?gh_jid=8415223) — Mountain View, CA · key:7ada5b2280df
 - 2026-11-23 · [program page changed] [LASR Labs — check for new applications](https://www.lasrlabs.org/) · key:89c152486b91
 - 2026-11-21 · [program page changed] [Program: OpenAI residency — check for new applications](https://openai.com/residency/) · key:013939c2e1d7
-- 2026-11-19 · [program page changed] [Program: Anthropic careers — check for new applications](https://www.anthropic.com/careers) · key:c44e1b14f439
+- 2026-11-19 · [program page changed] [PIBBSS Fellowship — check for new applications](https://princint.ai/) · key:608d4c7efaa6
 - 2026-11-19 · [program page changed] [IAPS AI Policy Fellowship — check for new applications](https://www.iaps.ai/fellowship) · key:158032c7022c
 - 2026-11-19 · [role] [Goodfire — Research Fellow](https://job-boards.greenhouse.io/goodfire/jobs/4499053008) — San Francisco, CA · key:4d67298d8f75
 - 2026-11-19 · [program page changed] [ERA Fellowship — check for new applications](https://erafellowship.org/) · key:0f1b0836d083
@@ -25,7 +27,6 @@ _29 open item(s). Rebuilt every sweep: 2026-12-31 22:36 UTC. Includes fellowship
 - 2026-11-19 · [program page changed] [CLR opportunities — check for new applications](https://longtermrisk.org/opportunities/) · key:53b50e00792f
 - 2026-11-19 · [program page changed] [CBAI programs — check for new applications](https://www.cbai.ai/programs) · key:549bc09814d2
 - 2026-11-19 · [role] [ByteDance — Applied Research Intern - AI Safety Security - Global Tech Research Program](https://jobs.bytedance.com/en/position/7645070235035044101/detail) — San Jose, CA · key:566f845e5cb9
-- 2026-11-19 · [program page changed] [BlueDot courses — check for new applications](https://bluedot.org/courses) · key:d35a09f892ae
 - 2026-11-19 · [program page changed] [Astra Fellowship (Constellation) — check for new applications](https://www.constellation.org/programs/astra) · key:1690856618c2
 - 2026-11-19 · [role] [Anthropic — Anthropic Fellows Program, AI Safety & Security](https://job-boards.greenhouse.io/anthropic/jobs/5183044008) — London, UK; Ontario, CAN; Remote-Friendly, United States; San Francisco, CA · key:b5fc3e97bb60
 - 2026-11-19 · [role] [Anthropic — Anthropic Fellows Program, ML Systems & Reinforcement Learning](https://job-boards.greenhouse.io/anthropic/jobs/5183051008) — London, UK; Ontario, CAN; Remote-Friendly, United States; San Francisco, CA · key:05c482cd728d
