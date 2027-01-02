@@ -20099,7 +20099,7 @@
   "https://jobs.lever.co/xcimer/fee9965c-8040-4614-8fd1-10bddfe3b911": {
     "title": "Summer 2027 Internship - Computational and Software Engineering",
     "url": "https://jobs.lever.co/xcimer/fee9965c-8040-4614-8fd1-10bddfe3b911",
-    "sig": "xcimer|intern computational and software engineering"
+    "sig": "xcimerenergy|intern computational and software engineering"
   },
   "https://career-schwab.icims.com/jobs/126227/job?mobile=true&needsredirect=false": {
     "title": "Data Engineering Intern - Data Engineering",
@@ -32550,7 +32550,7 @@
         "since": "2026-10-01",
         "ats": "autodiscover",
         "ok": "2027-01-02",
-        "n": 69462,
+        "n": 68675,
         "nz": "2027-01-02"
       },
       "USAJOBS (NASA / DOE labs / NSA / federal research)": {
@@ -32577,14 +32577,14 @@
         "since": "2026-10-01",
         "ats": "github_json",
         "ok": "2027-01-02",
-        "n": 2712,
+        "n": 2711,
         "nz": "2027-01-02"
       },
       "Tracker: SimplifyJobs Summer2027 (Simplify + Pitt CSC)": {
         "since": "2026-10-01",
         "ats": "github_json",
         "ok": "2027-01-02",
-        "n": 2531,
+        "n": 2530,
         "nz": "2027-01-02"
       },
       "Tracker: NUFT Quant (auto-discovers open boards)": {
@@ -34650,7 +34650,7 @@
         "ats": "greenhouse",
         "token": "datadog",
         "ok": "2027-01-02",
-        "n": 373,
+        "n": 378,
         "nz": "2027-01-02"
       },
       "Startup: Figma": {
@@ -61216,12 +61216,12 @@
     "sig": "zoox|software engineer intern autonomy software"
   },
   "https://jobs.lever.co/zoox/88f6cb68-1534-44af-80db-10e43c203520": {
-    "title": "Software Engineer Intern, Software Platforms & Product [Summer 2027]",
+    "title": "Software Engineer Intern - Software Platforms & Product - Summer 2027",
     "url": "https://jobs.lever.co/zoox/88f6cb68-1534-44af-80db-10e43c203520",
     "sig": "zoox|software engineer intern software platforms product"
   },
   "https://jobs.lever.co/zoox/8b32157b-ab44-4078-85ea-1d8d7b747a20": {
-    "title": "Software Engineer Intern, Software Systems [Summer 2027]",
+    "title": "Software Engineer Intern - Software Systems - Summer 2027",
     "url": "https://jobs.lever.co/zoox/8b32157b-ab44-4078-85ea-1d8d7b747a20",
     "sig": "zoox|software engineer intern software systems"
   },
@@ -62819,9 +62819,9 @@
     "sig": "arkbluecross|federal employee program developer intern"
   },
   "https://go.vansh.nyc/1lq": {
-    "title": "Software Engineer Intern",
-    "url": "https://go.vansh.nyc/1LQ",
-    "sig": "michaelsstores|software engineer intern"
+    "title": "Data Science Intern",
+    "url": "https://go.vansh.nyc/1lQ",
+    "sig": "zoox|data science intern"
   },
   "https://go.vansh.nyc/1n0": {
     "title": "Software Engineer Intern",
@@ -77549,9 +77549,9 @@
     "sig": "lanterisspace|intern flight software engineering"
   },
   "https://intuitivemachines.wd115.myworkdayjobs.com/en-us/lanterisspace/job/palo-alto-ca/intern--flight-software-integrated-computer-unit--icu-_r24631": {
-    "title": "Intern - Flight Software Integrated Computer Unit - ICU",
+    "title": "Intern, Flight Software Integrated Computer Unit (ICU)",
     "url": "https://intuitivemachines.wd115.myworkdayjobs.com/en-US/lanterisspace/job/Palo-Alto-CA/Intern--Flight-Software-Integrated-Computer-Unit--ICU-_R24631",
-    "sig": "lanterisspace|intern flight software integrated computer unit icu"
+    "sig": "intuitivemachines|intern flight software integrated computer unit icu"
   },
   "https://lockheedmartin.eightfold.ai/careers/job/996478289395": {
     "title": "Software Engineer - Simulation - Intern",
@@ -86065,5 +86065,20 @@
   "pw::https://www.grouponetrading.com/careers/::#5fecf29568bc90fe": {
     "title": "Page changed - check Quant SPA: Group One Trading (may mean applications opened)",
     "url": "https://www.grouponetrading.com/careers/"
+  },
+  "https://vrtx.wd501.myworkdayjobs.com/en-us/vertex_careers/job/boston-ma/summer-intern-2027--formulation-development_req-31427": {
+    "title": "Summer Intern 2027, Formulation Development",
+    "url": "https://vrtx.wd501.myworkdayjobs.com/en-US/vertex_careers/job/Boston-MA/Summer-Intern-2027--Formulation-Development_REQ-31427",
+    "sig": "vrtx|intern formulation development"
+  },
+  "https://gresearch.wd103.myworkdayjobs.com/en-us/g-research/job/london-uk/architecture-and-innovation-software-engineering-internship_r3891": {
+    "title": "Architecture and Innovation Software Engineering Internship",
+    "url": "https://gresearch.wd103.myworkdayjobs.com/en-US/G-Research/job/London-UK/Architecture-and-Innovation-Software-Engineering-Internship_R3891",
+    "sig": "gresearch|architecture and innovation software engineering intern"
+  },
+  "https://intuitivemachines.wd115.myworkdayjobs.com/en-us/lanterisspace/job/palo-alto-ca/intern--systems-engineering_r24599": {
+    "title": "Intern, Systems Engineering",
+    "url": "https://intuitivemachines.wd115.myworkdayjobs.com/en-US/lanterisspace/job/Palo-Alto-CA/Intern--Systems-Engineering_R24599",
+    "sig": "intuitivemachines|intern systems engineering"
   }
 }
