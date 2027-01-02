@@ -1,6 +1,6 @@
 # AI safety opportunities (auto-generated)
 
-_30 open item(s). Rebuilt every sweep: 2027-01-02 01:56 UTC. Includes fellowships, residencies and programs, not just internships. Program pages are listed with the date their application text last changed._
+_30 open item(s). Rebuilt every sweep: 2027-01-02 08:58 UTC. Includes fellowships, residencies and programs, not just internships. Program pages are listed with the date their application text last changed._
 
 - 2027-01-01 · [program page changed] [Program: Anthropic careers — check for new applications](https://www.anthropic.com/careers) · key:c597049738d5
 - 2027-01-01 · [program page changed] [BlueDot courses — check for new applications](https://bluedot.org/courses) · key:1e9dbde8182e
